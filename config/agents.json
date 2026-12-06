@@ -122,7 +122,7 @@
     {
       "id": "industrie_services",
       "name": "Usines, logistique et services",
-      "query": "(factory jobs OR warehouse jobs OR food processing OR cleaning jobs OR hotel jobs) (foreign workers OR visa sponsorship OR recruitment)",
+      "query": "(factory jobs OR warehouse jobs OR food processing OR cleaning jobs OR hotel jobs) (foreign workers OR visa sponsorship OR recruitment) OR production operator OR manufacturing operative OR warehouse operative OR logistics assistant",
       "active": true,
       "additional_searches": [
         {
@@ -408,5 +408,34 @@
       "note": "Portail officiel de recherche d'emploi pour l'Angleterre, l'Écosse et le pays de Galles. Les annonces ne sont pas présumées ouvertes aux candidats résidant au Sénégal ; vérifier séparément le droit au travail et le parrainage."
     }
   ],
-  "google_news_delay_seconds": 1
+  "google_news_delay_seconds": 1,
+  "job_boards": [
+    {
+      "id": "xometry_europe",
+      "provider": "greenhouse",
+      "token": "xometryeurope",
+      "company": "Xometry Europe",
+      "agent": "industrie_services",
+      "region": "Europe",
+      "active": true
+    },
+    {
+      "id": "irca_group",
+      "provider": "lever",
+      "token": "ircagroup",
+      "company": "IRCA Group",
+      "agent": "industrie_services",
+      "region": "Europe",
+      "active": true
+    },
+    {
+      "id": "convelio",
+      "provider": "lever",
+      "token": "convelio",
+      "company": "Convelio",
+      "agent": "industrie_services",
+      "region": "Europe",
+      "active": true
+    }
+  ]
 }

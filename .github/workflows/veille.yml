@@ -50,7 +50,19 @@ jobs:
           git add data/opportunities.json reports/latest.md reports/status.json
           if ! git diff --cached --quiet; then
             git commit -m "Mise à jour automatique de la veille"
-            git push
+            # Réintègre les éventuels commits arrivés pendant la collecte.
+            # Les exécutions sont sérialisées ; cette reprise protège surtout
+            # contre un changement de code poussé pendant le traitement.
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push refusé (tentative $attempt/3), nouvelle synchronisation."
+            done
+            echo "Impossible de publier les résultats après 3 tentatives."
+            exit 1
           else
             echo "Aucun changement à enregistrer."
           fi

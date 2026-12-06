@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:39:38.713348+00:00**
-- Résultats conservés : **15**
-- Nouveaux résultats détectés : **0**
+- Dernière collecte : **2026-12-06T21:46:38.158074+00:00**
+- Résultats conservés : **22**
+- Nouveaux résultats détectés : **7**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -51,6 +51,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXBxM0ZpaTBRdXlLekFIdkEta2lnY0pLZmo4QkpLWS02eU5zQUQ1VnRaSllKZWZJQ0lHT2xUY0tOTS1xNDlsZlFlcTRwYm1sa0dpbWhGZUJ2eWozcU53TGl6YVd4djhtUWRlcU1KQm5IOVUwTVAtemw0NUQ1SWppeGNfNEw0d3FCYUZZWjlCcXMxc21jNS0tMjd6MXJJYTRsOUxYWQ?oc=5
 
+### Building a stronger Canada through a well-managed, predictable immigration system
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-11-05T21:30:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html
+
 ### ELA supports Member States in tackling disguised job placement
 - Domaine : Emploi et recrutement international
 - Éditeur : EURES — réseau européen des services de l'emploi
@@ -75,6 +83,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMixgFBVV95cUxObFltUW0xaUJ0RkdFQmFORHVLbEREVnNIdVhwWE9IS3RHV3U2OEpHV1M2YVN5bDR2OUxRb25zemFDQkJaQl9VdUMzc25xcndDMjlJTmJoNlA2SGJ0N2RfNkg4eTlqSjBkQVI3X0RxRlFVOWF2cFNTYUlMWXFzazdjbzBieU1RdUc4a0RSQl9nU2Z4RzdET1FmYmtWbmdiR3ZaYXBhSDQyaVNTS2J6WmZoR1g2cmJ3N1FPUlJGVzZabmhPZE9VM3fSAcsBQVVfeXFMT1JmNkUxNHhhcEZNeUdJUzBhLWZIc01leWYtbHZiemkwc0dCVlJubXNPaHN1WlVrRVktejFHdDFsdW1kVnhNZ19rMG9BSjR3bjNMVlFyV3NHcGVoeWk0UnBsdV8wb3NpSU5kV1Q0T2FfcWNHSkZOVmFBLUFNTGRSN1JHcUhYV0lLbnJNTUpUcDRQZ2VsZEhfSFppTW9PUTRjSFhPS0lQanNobEVsRzlOemJ4cVhlUVZ5OFVfbm1mTS1uWERia1d1OXNLeE0?oc=5
 
+### New penalties for fraudulent and unauthorized immigration and citizenship representatives
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-10-28T20:17:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html
+
 ### L'apprentissage à Sciences Po, c'est possible ! - Sciences Po
 - Domaine : Formations, études et bourses
 - Éditeur : Sciences Po
@@ -82,6 +98,38 @@
 - Date : 2026-10-22T07:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnJZS2JUYlRVV2lOSnV0LW5waUYtVmZBdENDRzR1b2VrWm5wQTlxeGpkdWVfeTJDUDZ5dmVyZ1FVUWhsdEMxOUxFZ044bGU5dTVYbTFhbHRhZVpEM0hudjhhNDFWSkhaNmZnNWpCcUJHWXB4amJBSmF4M25faXRVU3FyY09HZ3FGeFE?oc=5
+
+### Canada refocusing Express Entry on top talent that drives economic growth
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-10-16T15:02:27+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html
+
+### Minister Metlege Diab to highlight new Productivity Mega Deduction that will help businesses invest, grow, and create jobs in Canada
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-10-08T15:07:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/minister-metlege-diab-to-highlight-new-productivity-mega-deduction-that-will-help-businesses-invest-grow-and-create-jobs-in-canada.html
+
+### Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-09-29T12:33:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/canada-is-supporting-new-projects-to-promote-francophone-immigration-and-strengthen-francophone-minority-communities.html
+
+### Projects aimed at supporting Francophone minority communities
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-09-29T12:33:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/projects-aimed-at-supporting-francophone-minority-communities.html
 
 ### Spotting tomorrow’s jobs: what the 2035 skills forecast means for you
 - Domaine : Emploi et recrutement international
@@ -106,6 +154,14 @@
 - Date : 2026-09-28T07:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDJYYW01NmpidkFoYy1BeGl0azBMMVRaVlNzcE40THJ0cl9OcFV3VmxycXFXNV9Bd0lpYllHS2RNWTdpN19CbDdCZ0hvYnkwU3ZKS2ZRZHVYNHZ5OW1EWmpfSENyS3NKeF9QY0x6ckktV0psMmpCM1ZsMHZYRVdwN28wdzJZelZqX0wzU2h2RllIYXV6YlRpb3Vwc3c4Q2FXNEE?oc=5
+
+### Minister Metlege Diab to make an announcement regarding Francophone immigration in St. John’s
+- Domaine : Immigration et visas
+- Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
+- Source : institution officielle
+- Date : 2026-09-25T17:06:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/minister-metlege-diab-to-make-an-announcement-regarding-francophone-immigration-in-st-johns.html
 
 ### Procédures d’immigration: ce qui va changer au Luxembourg dès le 1er octobre - Virgule.lu
 - Domaine : Immigration et visas

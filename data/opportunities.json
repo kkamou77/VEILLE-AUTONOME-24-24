@@ -75,6 +75,21 @@
     "source_type": "news_aggregator"
   },
   {
+    "id": "95a21b9827c62134bd5a6f986ea104843c28d676169af0c305f0e4a6310c4760",
+    "title": "Building a stronger Canada through a well-managed, predictable immigration system",
+    "description": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next three years. Last year and through Budget 2025, we committed to taking back control over the immigration system and putting Canada on a trajectory to bring immigration back to sustainable levels.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-11-05T21:30:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.862469+00:00"
+  },
+  {
     "id": "b2673463df538c5a1290b197ad27ccdf43bce69c871986ba647d359c77059e0e",
     "title": "ELA supports Member States in tackling disguised job placement",
     "description": "The European Labour Authority (ELA) brought together authorities, social partners and experts from Czechia and six other Member States in Prague on 6-7 October 2026. The national event supported cooperation and the exchange of practices to improve the detection and prevention of disguised job placement.",
@@ -120,6 +135,21 @@
     "source_type": "news_aggregator"
   },
   {
+    "id": "2513f28eaa914cf09c9700a3993231e02fbef5fd9dbfae968f416787973fae49",
+    "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
+    "description": "The Government of Canada is committed to upholding the integrity of its immigration and citizenship systems and protecting applicants from fraud and exploitation. To help safeguard applicants from those who would take advantage of them, new penalties of up to $1.5 million are now in force for those who break the law when providing paid immigration or citizenship advice or representation.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-10-28T20:17:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.862579+00:00"
+  },
+  {
     "id": "61835827f9ad7817e6ea06c425cd447e3987bff2e0c897fb268a1e96807bb988",
     "title": "L'apprentissage à Sciences Po, c'est possible ! - Sciences Po",
     "description": "L'apprentissage à Sciences Po, c'est possible ! Sciences Po",
@@ -133,6 +163,66 @@
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
     "first_seen": "2026-12-06T21:20:03.233059+00:00",
     "source_type": "news_aggregator"
+  },
+  {
+    "id": "b2f7d6ac5340eb34957114dbfbc579bbf8096e8d67d39725e1e6b192487235e9",
+    "title": "Canada refocusing Express Entry on top talent that drives economic growth",
+    "description": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive economic growth.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-10-16T15:02:27+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.862662+00:00"
+  },
+  {
+    "id": "ca44551adb6b4fc01686380bb2f11f15e4c93cba96036a77872f5ab62681973a",
+    "title": "Minister Metlege Diab to highlight new Productivity Mega Deduction that will help businesses invest, grow, and create jobs in Canada",
+    "description": "The Honourable Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship, will highlight recent government changes to Canada’s business tax system, boosting Canada’s advantage as the most competitive G7 country for new business investment. A media availability will follow.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/minister-metlege-diab-to-highlight-new-productivity-mega-deduction-that-will-help-businesses-invest-grow-and-create-jobs-in-canada.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-10-08T15:07:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.862849+00:00"
+  },
+  {
+    "id": "67310defb6a1b25f77008707e136c78a44d4595fa2cf1b8d1ed652f53f3603be",
+    "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
+    "description": "Collaboration is essential to addressing Canada’s workforce needs and responding to the realities facing Francophone communities. Given the challenges posed by labour shortages and the ongoing need to attract and retain talent, Canada is joining forces with its partners and reinforcing its commitment to Francophone immigration.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/canada-is-supporting-new-projects-to-promote-francophone-immigration-and-strengthen-francophone-minority-communities.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-09-29T12:33:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.862936+00:00"
+  },
+  {
+    "id": "7ab4fff9e7fa544430051bd16bf95461297e33925c5f569ece5b83ce64e66987",
+    "title": "Projects aimed at supporting Francophone minority communities",
+    "description": "The Centre for Innovation in Francophone Immigration (CIFI) aims to integrate Francophone perspectives into immigration programs in Canada. It promotes immigration to French-speaking employers, facilitates access to programs and supports the growth of Francophone minority communities (FMCs). The CIFI supports innovative projects to reduce obstacles to immigration and offers funding to improve the promotion of FMCs internationally, the recruitment and the selection of French-speaking candidates and their support towards permanent residence. In addition, the CIFI supports projects that facilitate the collection of evidence and the implementation of research that highlights lessons learned and promising practices that can contribute to concrete solutions for an improved immigration pathway.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/projects-aimed-at-supporting-francophone-minority-communities.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-09-29T12:33:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.863068+00:00"
   },
   {
     "id": "b4e54ada060301bd878b15fd624371c30329e7660248f08e8f070d5344fa0c9f",
@@ -178,6 +268,21 @@
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
     "first_seen": "2026-12-06T21:20:03.809818+00:00",
     "source_type": "news_aggregator"
+  },
+  {
+    "id": "8e615fe64595d12b9b433c8b53678cdf749675697c1f928e68f1b6ee0ea0e2d0",
+    "title": "Minister Metlege Diab to make an announcement regarding Francophone immigration in St. John’s",
+    "description": "The Honourable Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship, will hold a press conference in St. John’s to unveil innovative projects to strengthen Francophone immigration in Newfoundland and Labrador and other Francophone minority communities outside Quebec. Minister Metlege Diab will be joined by the Honourable Lin Paddock, Minister of Jobs, Growth and Rural Development for Newfoundland and Labrador. A media availability will follow.",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/minister-metlege-diab-to-make-an-announcement-regarding-francophone-immigration-in-st-johns.html",
+    "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+    "published_at": "2026-09-25T17:06:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:46:46.863192+00:00"
   },
   {
     "id": "e33edbf59e089fece38c96e747bd84ff09825269b3b00f750518c6ef5eeb6007",

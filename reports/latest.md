@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:59:20.949032+00:00**
-- Résultats conservés : **435**
-- Nouveaux résultats détectés : **1**
+- Dernière collecte : **2026-12-06T23:02:32.280112+00:00**
+- Résultats conservés : **440**
+- Nouveaux résultats détectés : **5**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -26,12 +26,12 @@
 - Google Actualités [fr-SN] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Agriculture et travail saisonnier : **OK** — 4 résultat(s)
 - Google Actualités [it-IT] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
-- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
+- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 1 résultat(s)
 - Google Actualités [pt-PT] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Usines, logistique et services : **OK** — 5 résultat(s)
-- Google Actualités [it-IT] — Usines, logistique et services : **OK** — 19 résultat(s)
+- Google Actualités [it-IT] — Usines, logistique et services : **OK** — 22 résultat(s)
 - Google Actualités [es-ES] — Usines, logistique et services : **OK** — 19 résultat(s)
 - Google Actualités [pt-PT] — Usines, logistique et services : **OK** — 30 résultat(s)
 - Google Actualités [de-DE] — Usines, logistique et services : **OK** — 1 résultat(s)
@@ -42,7 +42,7 @@
 - Google Actualités [pt-PT] — Formations, études et bourses : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Formations, études et bourses : **OK** — 2 résultat(s)
 - Google Actualités [fr-SN] — Financements et appels à projets : **OK** — 4 résultat(s)
-- Google Actualités [en-US] — Financements et appels à projets : **OK** — 29 résultat(s)
+- Google Actualités [en-US] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [it-IT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [es-ES] — Financements et appels à projets : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 29 résultat(s)
@@ -226,6 +226,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVdhSnNOS1k3amY3TnRpcVkzSENPMklTNEc5dEdXNktubXVsNFdrYklDNFF4WVJUb1ZRNHpIallaS0NBOU1YR3NnNGFISjFIblU1SU9UbC1WeW5rallyODY4aEZoSW5GeGRzMjlrZ0NmOFdlMnpjX3ZRbE14OW1xbjA4V1NFMDdISVhUYmE2WU1FMGZ6bk5aMTNfeURuYWZmU0toZWZycE9MMWVvUzkzUjBLQjRJdDRubW5DX2YyNDJwMS04TnkxWGRDSExRLWtlb2ltWjhZdnh3a3VsTjNmQ2JDT1ppdi1PUW12Y2VsWQ?oc=5
 
+### Erasmus+ 2027 Opportunities for Zimbabwe and Sub-Saharan Africa: New Funding Calls for Organisations and Institutions - Global South Opportunities
+- Domaine : Financements et appels à projets
+- Éditeur : Global South Opportunities
+- Source : agrégateur de presse
+- Date : 2026-12-05T03:03:29+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMid0FVX3lxTE1BSUp4RzRsZmVVd01TS3hHSXdvT1pKUUJFT3BfclRaSFd6eGlFakhHRWN3bk9rVmFrSjM1bENKdllQUGVaTE1XODNabXQ1S18xSldkZkpOVk1WQXF1ZUZ2NXViaEdLSDhVd3NGLS14eXE2cTJwUlFn?oc=5
+
 ### 1ª Retificação - Auxiliar de Guarda-Vidas Temporário – Processo Seletivo Prazo Determinado – Abertura: Edital 002/25 - Prefeitura de Ubatuba
 - Domaine : Financements et appels à projets
 - Éditeur : Prefeitura de Ubatuba
@@ -287,7 +295,7 @@
 - Éditeur : lentepubblica.it
 - Source : agrégateur de presse
 - Date : 2026-12-04T08:34:43+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFNnUW83ZWdDWE1JajBRMmZkc1kzbDRNNnB2Tk1aUlNhOEVKZEd0ZTdmWkhFMURzSkQ2NHdTWkxHSHI0Z0hOTms5aGF6OTFjdWdPdk14UXBxUl9qNHFKTHlQQnBENXY0WVNhdHpjdmwzckpHVURlOVIyZ3MtdGlJS2h6cjI2U05lcldFLTUwVENkUl9uQTZpZDh2YUZtWm45cXl3bmVOamwyYjlRVVN0X2VvbTI1Zw?oc=5
 
 ### Concorso Allievi Finanzieri GdF 2026: bando pubblicato da 1640 posti – Per civili e Militari - Concorsando.it
@@ -897,14 +905,6 @@
 - Date : 2026-11-24T08:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMilwJBVV95cUxOWEM0WEg3OFFIRzRteUh4Q1Etd2YwZ2NDdTkxemY1ZVpBUVFuNzVmTHgweGhuSXhLV2ppUGpkaTFQazBLVU9vVUQ1OWNIb0hBQXVXbXhKNnZwdmE5ZmgtMVFNLTVncXBSRkc1bjQ5dWZNRU9JUmRONjMtRVU0eFpZUzgyS0tEWkhKQy1mSk9sRFQ1cXc3YWNxczlXTm9BQ2RSMW5mWWlHN0hrandWYy12RkJuazViVER1WjUzQlZkSFR4dEJ4a0lPVTlHaDFQUl9tRmZMUUNaTnVIMkE3cUlvcnp6TmVnUHZwN2ZpNUN0aWxCQnh4R2tNNHZrSGdVVTMyT0hQOVpxV1hCNDdVY3U3ZWFFaEJndm_SAbICQVVfeXFMT0pidEdmcVlnWDZiQ2Zqb3kyWlhZLV9pUHlyT1ZVTlFLVS1NN1lUQ3NpX0drU1Fkd19ROVVhUzFuNlFrbi1EcnRxSmRoZE0tZUhpZEdISW9XN1pvQkdPMDBqMy1MVjU0NTNhWGsyOTRQcmR4M0tOMGQwc1ZuOFpzTUxvb3BOV2pUTFJuSDh1MjdjRElMdE40TEdJeUtVRDVYSlptblZ5V3h1RkJaZ0N5TUJQU2wybG1fcXlKWG1tZnZtYXJHS1JSZER4MzEwVnhmQ0NvVEoyVm9WeVhuamd4SmtCcTUxV1plRHpwazBZbnlaMmdDYWdRY05MZWYxWFpqVXcxTnpkSDZXZWVMdmlJS1NwZFpoQWNvSEQ3Z3hMekVfRDhQaVhwaHFBRVVHZzdOQXV3?oc=5
-
-### Borse di studio Bogliasco 2027 per artisti presso il Centro Studi Ligure per 1 mese - Scambieuropei
-- Domaine : Formations, études et bourses
-- Éditeur : Scambieuropei
-- Source : agrégateur de presse
-- Date : 2026-11-24T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMib0FVX3lxTE9MU3hFekE4YnNYZmF0b3JCWUpkdUlRZmxqV0h2VExRbFFPRTZvQ2N5cXgyV1ctSzF1QXpiNHdpZG1VZ1B5d1RUR2pGX0g0YUkyVjdkS1JudG1ZTERyWDRfa0hyRXh4RUwwemt0Q3ZtVQ?oc=5
 
 ## Erreurs de collecte
 

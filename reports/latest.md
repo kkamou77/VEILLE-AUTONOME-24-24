@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:37:50.308968+00:00**
+- Dernière collecte : **2026-12-06T21:39:20.301753+00:00**
 - Résultats conservés : **15**
-- Nouveaux résultats détectés : **5**
+- Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -32,7 +32,7 @@
 - Éditeur : EURES — réseau européen des services de l'emploi
 - Source : institution officielle
 - Date : 2026-11-26T14:26:49+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://eures.europa.eu/job-offer-really-safe-how-spot-quality-job-you-sign-2026-11-09_en
 
 ### Loi immigration et Circulaire Retailleau : quelles mesures ? - Juritravail
@@ -56,7 +56,7 @@
 - Éditeur : EURES — réseau européen des services de l'emploi
 - Source : institution officielle
 - Date : 2026-10-30T09:11:02+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.ela.europa.eu/en/news/ela-supports-member-states-tackling-disguised-job-placement
 
 ### Your insider guide to landing an EU job
@@ -64,7 +64,7 @@
 - Éditeur : EURES — réseau européen des services de l'emploi
 - Source : institution officielle
 - Date : 2026-10-30T09:09:33+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://eures.europa.eu/your-insider-guide-landing-eu-job-2026-09-23_en
 
 ### Titre de séjour, travail des étrangers : ce qui change à compter du 30 octobre 2026 - Démarches Administratives
@@ -88,7 +88,7 @@
 - Éditeur : EURES — réseau européen des services de l'emploi
 - Source : institution officielle
 - Date : 2026-09-28T12:45:17+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://eures.europa.eu/spotting-tomorrows-jobs-what-2035-skills-forecast-means-you-2026-09-15_en
 
 ### Jobseekers know your rights in the age of AI hiring
@@ -96,7 +96,7 @@
 - Éditeur : EURES — réseau européen des services de l'emploi
 - Source : institution officielle
 - Date : 2026-09-28T12:44:10+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://eures.europa.eu/jobseekers-know-your-rights-age-ai-hiring-2026-08-27_en
 
 ### L'Allemagne lance un troisième appel à projets hydrogène international de 30 M€ - energynews.pro

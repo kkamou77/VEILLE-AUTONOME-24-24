@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-06T21:52:58.450434+00:00",
+  "last_run_utc": "2026-12-06T21:53:16.559171+00:00",
   "agents_configured": 8,
   "new_items": 0,
   "history_items": 25,
@@ -10,91 +10,91 @@
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Emploi et recrutement international",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Google Actualités — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "EURES — réseau européen des services de l'emploi",
       "source_type": "official_rss",
       "status": "OK",
       "items": 5,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Autorité européenne du travail (ELA) — appels et financements",
       "source_type": "official_rss",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
       "source_type": "official_rss",
       "status": "OK",
       "items": 7,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Home Office — Gouvernement du Royaume-Uni",
       "source_type": "official_rss",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     },
     {
       "source": "Service Public — Administration française",
       "source_type": "official_rss",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:52:58.450434+00:00"
+      "checked_at": "2026-12-06T21:53:16.559171+00:00"
     }
   ],
   "official_sources_ok": 5,

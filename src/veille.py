@@ -359,10 +359,11 @@ def main() -> int:
         "execution": "GitHub Actions scheduled/best-effort",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    try:
-        send_email(report, len(new_ids))
-    except Exception as exc:
-        print(f"Échec de l'alerte e-mail : {exc}", file=sys.stderr)
+    if os.getenv("DISABLE_EMAIL") != "1":
+        try:
+            send_email(report, len(new_ids))
+        except Exception as exc:
+            print(f"Échec de l'alerte e-mail : {exc}", file=sys.stderr)
 
     print(f"Collecte terminée : {len(new_ids)} nouveau(x), {len(ordered)} conservé(s), {len(errors)} erreur(s).")
     return 0

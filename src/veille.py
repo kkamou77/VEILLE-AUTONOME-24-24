@@ -68,6 +68,68 @@ def explicit_deadline(text: str) -> date | None:
     return None
 
 
+
+def is_relevant(agent_id: str, title: str, description: str) -> bool:
+    """Écarte les articles d'actualité générale sans signal concret d'opportunité."""
+    text = clean_text(f"{title} {description}").casefold()
+    exclusions = (
+        "tendances du marché", "croissance du marché", "rapport de marché",
+        "présidentielle", "programme électoral", "grossesse", "diabète",
+        "crise carcérale", "peines alternatives", "cashback", "car wash",
+        "intervenants dévoilés", "lauréats", "laureats", "a remporté",
+    )
+    if any(term in text for term in exclusions):
+        return False
+
+    signals = {
+        "immigration_visas": (
+            "visa", "immigration", "work permit", "permis de travail",
+            "titre de séjour", "titre de sejour", "travailleur étranger",
+            "travailleurs étrangers", "foreign worker", "sponsorship",
+            "recrutement international", "réglementation", "reglementation",
+            "circulaire", "nouvelle mesure",
+        ),
+        "emploi_international": (
+            "recrutement", "recrute", "job", "emploi", "hiring", "vacancy",
+            "worker", "travailleur", "poste à pourvoir", "offre d'emploi",
+            "work permit", "visa sponsorship",
+        ),
+        "agriculture_saisonnier": (
+            "saisonnier", "seasonal", "agriculture", "agricole", "farm worker",
+            "harvest", "récolte", "recolte", "greenhouse", "ouvrier agricole",
+            "travail agricole",
+        ),
+        "industrie_services": (
+            "factory job", "warehouse job", "food processing", "cleaning job",
+            "hotel job", "logistique", "recrutement", "recrute", "offre d'emploi",
+            "emploi", "worker", "poste à pourvoir",
+        ),
+        "formation_etudes": (
+            "scholarship", "bourse", "formation professionnelle",
+            "formation gratuite", "apprentissage", "apprenticeship",
+            "stage", "internship", "admission", "appel à candidatures",
+            "appel a candidatures", "candidature",
+        ),
+        "financements_projets": (
+            "grant", "funding", "appel à projets", "appel a projets",
+            "subvention", "financement", "call for proposals",
+            "candidature", "date limite",
+        ),
+        "programmes_publics": (
+            "appel à candidatures", "appel a candidatures", "candidature",
+            "inscription", "recrutement", "concours", "aide publique",
+            "programme d'aide", "programme d’aide", "bourse", "formation",
+            "appel à projets", "appel a projets",
+        ),
+        "voyage_mobilite": (
+            "visa", "mobilité", "mobilite", "mobility programme",
+            "mobility program", "relocation", "work permit",
+            "permis de travail", "recrutement international",
+            "seasonal work", "programme de mobilité",
+        ),
+    }
+    return any(term in text for term in signals.get(agent_id, ()))
+
 def item_id(link: str, title: str, publisher: str) -> str:
     base = link.strip() or f"{title}|{publisher}"
     return hashlib.sha256(base.encode("utf-8")).hexdigest()
@@ -94,6 +156,8 @@ def collect_agent(agent: dict, region: str, language: str, max_age_days: int) ->
         publisher = clean_text(publisher_node.text if publisher_node is not None else "")
         published = parse_date(node.findtext("pubDate"))
         if not title or not link:
+            continue
+        if not is_relevant(agent["id"], title, description):
             continue
         if published:
             published_dt = datetime.fromisoformat(published)

@@ -1,9 +1,9 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:51:14.569181+00:00**
+- Dernière collecte : **2026-12-06T21:51:46.575604+00:00**
 - Résultats conservés : **25**
 - Nouveaux résultats détectés : **0**
-- Sources en erreur : **0**
+- Sources en erreur : **2**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
@@ -16,7 +16,7 @@
 - Google Actualités — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités — Formations, études et bourses : **OK** — 3 résultat(s)
-- Google Actualités — Financements et appels à projets : **OK** — 3 résultat(s)
+- Google Actualités — Financements et appels à projets : **ERREUR** — 0 résultat(s)
 - Google Actualités — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
 - EURES — réseau européen des services de l'emploi : **OK** — 5 résultat(s)
@@ -24,6 +24,7 @@
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
 - Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
 - Service Public — Administration française : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Ministero dell'Interno — Immigrazione (Italie) : **ERREUR** — 0 résultat(s)
 
 ## Dernières pistes récentes
 
@@ -229,7 +230,8 @@
 
 ## Erreurs de collecte
 
-Aucune erreur signalée.
+- Financements et appels à projets (Google Actualités): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28grant%20OR%20funding%20opportunity%20OR%20appel%20%C3%A0%20projets%20OR%20subvention%20OR%20financement%29%20%28international%20OR%20Africa%20OR%20Senegal%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Ministero dell'Interno — Immigrazione (Italie): ParseError: not well-formed (invalid token): line 16, column 34
 
 ## Portée actuelle
 

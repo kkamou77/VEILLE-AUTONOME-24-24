@@ -10,7 +10,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 
 - GitHub Actions lance une collecte planifiée toutes les 30 minutes (aux minutes 17 et 47 de chaque heure, UTC).
 - Les huit domaines sont recherchés via Google Actualités RSS.
-- Des flux RSS institutionnels vérifiés complètent la veille : EURES (emploi et mobilité européens) et l’Autorité européenne du travail (appels et financements).
+- Des flux institutionnels vérifiés complètent la veille : EURES (emploi et mobilité européens), l’Autorité européenne du travail (appels et financements) et IRCC (immigration et permis de travail au Canada). Le parseur accepte RSS et Atom.
 - Chaque piste indique si elle vient d’un flux institutionnel ou d’un agrégateur de presse ; une source institutionnelle ne signifie pas que l’offre est ouverte aux candidats du Sénégal.
 - Chaque résultat conserve son titre, sa date, son lien, son éditeur et la catégorie de veille.
 - Les éléments sont classés prudemment « À CONFIRMER ». Le système ne prétend pas vérifier automatiquement l'éligibilité, l'existence d'un visa ou la fiabilité d'une offre.
@@ -21,7 +21,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 - GitHub Actions est un ordonnanceur de tâches, pas un serveur permanent. Les déclenchements planifiés peuvent être retardés ou ignorés en période de forte charge.
 - Dans un dépôt public, GitHub peut désactiver les planifications après 60 jours sans activité du dépôt. Le workflow écrit un état à chaque passage pour maintenir une activité normale, mais cela ne garantit pas l'absence de panne.
 - Les pages et offres originales doivent toujours être ouvertes et vérifiées avant toute candidature ou paiement.
-- La couverture officielle reste partielle et principalement européenne ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
+- La couverture officielle reste partielle (Union européenne et Canada) ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
 - La lecture de Gmail n'est pas activée dans cette première version. Elle nécessite une connexion OAuth sécurisée distincte.
 - Les alertes e-mail sortantes sont facultatives et nécessitent de configurer des secrets GitHub. Ne jamais publier de mot de passe ou de clé dans le dépôt.
 

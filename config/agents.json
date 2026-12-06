@@ -79,6 +79,13 @@
       "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Immigration,%20Refugees%20and%20Citizenship%20Canada",
       "active": true,
       "max_items": 30
+    },
+    {
+      "publisher": "Home Office — Gouvernement du Royaume-Uni",
+      "agent": "immigration_visas",
+      "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=home-office",
+      "active": true,
+      "max_items": 30
     }
   ]
 }

@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:29:03.300957+00:00**
+- Dernière collecte : **2026-12-06T21:32:49.409209+00:00**
 - Résultats conservés : **34**
-- Nouveaux résultats détectés : **2**
+- Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -134,7 +134,7 @@
 - Domaine : Voyage et mobilité
 - Éditeur : Leral.net
 - Date : 2026-10-22T07:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSWF0VnpWQ1pZeFY3VnVsUXZYZUlnV0N5Qjl2bDFmVVB3ZjR1OVBzWDBEaDJpVklTMEhoWWVRamJBV1pDa19OYURReG5ILXpvTFBLOGxjaGhZcXMxdVVRek8wblNJWjNqMk9oN0pDNUFubEVGZDJERl9rU0l2YWJBT0ZpaERST2VoQUtHU3pIUDZ0ZFJ3Z3VQaTlia3EyQ1ZYV1RSV0pqdHB2bGo2aWhmYnh6NEd1SzdOeUgzaGVmSUZDdUdnUFV1VjlTT2o1YVhuUnc?oc=5
 
 ### [Appel à candidatures] PhD Erasmus+ Programme d'échange en Europe (Semestre de printemps 2027) - Sciences Po
@@ -225,7 +225,7 @@
 - Domaine : Voyage et mobilité
 - Éditeur : Senego.com
 - Date : 2026-09-24T07:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUNlck5QY3MwNVlLSlVPUG5vN21GcWIxeHdKdGQ1cTV0ellEVzE1SXJHZW5KalY3a1hxNnlEcmo5eUN5WmFSR0lBRlV1eTlmb0FCQkFIZ1ZISG5rZHl0VlpEcVdDU3R0S3UwRGFncGo3dnRacE9wLXlVVXY4MjFRcGF4TUtfazZ0THJaclhWQnY5X2tEbERRUmJ2SS1xLWJJRkN6WjFmaFEzV01RdDlacW5tV3drbHo5cWJWV1ZB?oc=5
 
 ### 𝘼𝙋𝙋𝙀𝙇 𝘼̀ 𝘾𝘼𝙉𝘿𝙄𝘿𝘼𝙏𝙐𝙍𝙀𝙎/ 𝙁𝙚𝙨𝙩𝙞𝙫𝙖𝙡𝙨 𝙙’𝘼𝙛𝙧𝙞𝙦𝙪𝙚 𝙙𝙚 𝙡’𝙊𝙪𝙚𝙨𝙩 - EEAS

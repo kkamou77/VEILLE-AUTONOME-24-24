@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:47:55.086463+00:00**
+- Dernière collecte : **2026-12-06T21:48:18.529469+00:00**
 - Résultats conservés : **25**
-- Nouveaux résultats détectés : **3**
+- Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -32,7 +32,7 @@
 - Éditeur : Home Office — Gouvernement du Royaume-Uni
 - Source : institution officielle
 - Date : 2026-11-26T15:07:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.gov.uk/government/news/how-the-government-has-gripped-the-migration-system-in-6-charts
 
 ### Is that job offer really safe? How to spot a quality job before you sign
@@ -48,7 +48,7 @@
 - Éditeur : Home Office — Gouvernement du Royaume-Uni
 - Source : institution officielle
 - Date : 2026-11-19T15:04:40+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.gov.uk/government/news/home-secretary-welcomes-new-migration-advisory-committee-chair
 
 ### Home Secretary's landmark immigration reforms clear latest hurdle
@@ -56,7 +56,7 @@
 - Éditeur : Home Office — Gouvernement du Royaume-Uni
 - Source : institution officielle
 - Date : 2026-11-18T12:41:46+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.gov.uk/government/news/home-secretarys-landmark-immigration-reforms-clear-latest-hurdle
 
 ### Loi immigration et Circulaire Retailleau : quelles mesures ? - Juritravail

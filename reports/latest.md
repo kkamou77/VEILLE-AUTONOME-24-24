@@ -1,9 +1,9 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:15:08.932155+00:00**
+- Dernière collecte : **2026-12-06T22:16:09.223490+00:00**
 - Résultats conservés : **30**
-- Nouveaux résultats détectés : **5**
-- Sources en erreur : **1**
+- Nouveaux résultats détectés : **0**
+- Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
@@ -24,7 +24,7 @@
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
 - Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
 - Service Public — Administration française : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream) : **ERREUR** — 0 résultat(s)
+- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream) : **OK_SANS_RESULTAT** — 0 résultat(s)
 
 ## Portails officiels à consulter directement
 
@@ -68,7 +68,7 @@
 - Éditeur : Bladi.net
 - Source : agrégateur de presse
 - Date : 2026-12-05T15:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTdyOTBpb25UcXIxbzZzdGVqa1FUS0hHcl9sWERMMnV6OGUwbzV6VldoVkQtYmt3TkVzaHNsd3M1bGE5eHM4ajhLVE5EUXV4OVNGLTZBN3dkdER5RnlWV29TZ09maWhMQmZqMmVqdnpiTkpzcmJoUWY4MVVZSnpXalo1a2pEWXgtSTlBMGJCQ3ExYzRicFVTVDJNY1pGVXpuRmlDYzFXenJBQQ?oc=5
 
 ### 60 bourses et opportunités de stage dans des entreprises internationales pour les étudiants en pharmacie. - Vietnam.vn
@@ -124,7 +124,7 @@
 - Éditeur : Gentside
 - Source : agrégateur de presse
 - Date : 2026-11-18T08:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi3gFBVV95cUxQekF3SjhEakQ5Sm9tSjFtdDcwNFktd3I5VEQtRjZldkhvMmV6eVhwZFlWZ2RBVUJzLWt0OXpJOGVWbVh6V2RtMnJPRmR3RGttSDlQQS1sNG1MaEM0NjcyWXdvX0ZwSzhuVnRmSWd1OVVobE5aOFZTTnhJd2d3OFRLaGpBeTZLSjZPbnRRXzBHME9aUUxVLTV5LVJXdjRqdGNfaHZHeG9rejY1aW41QWlfWTV3bENDVG1zOTJ0Z25HX2pTVU94ajE3UU1aTUtJUnU3UmRRQWEtazR6RHp3M2c?oc=5
 
 ### Loi immigration et Circulaire Retailleau : quelles mesures ? - Juritravail
@@ -172,7 +172,7 @@
 - Éditeur : AEF info
 - Source : agrégateur de presse
 - Date : 2026-10-30T07:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMixgFBVV95cUxNLXdsQkVhSkdLN1NLNWhvbWFlSXQ0YVNmQ0xob0JIdW1yelVnanZaYjdCaTNDa1UwUXdEbEU0aGVTUm1hSWxNYkxSNDVCY0dkMkh3d2NhUFd5X2NFODVKRkIyZDRsdlMxYW5iX1oxS0hUdVljbXZjQ1pSQzU1Vk5SQ3NqV2pNVWg1cnoyV0dWczFEZUI2WWNEOFRjQkJQQUhzekNsbVh1em9QREg3TlU1TDBSZ1ZMVnBqZG95MEVOTHhWUkQ3cHc?oc=5
 
 ### Titre de séjour, travail des étrangers : ce qui change à compter du 30 octobre 2026 - Démarches Administratives
@@ -196,7 +196,7 @@
 - Éditeur : Gavroche Thaïlande
 - Source : agrégateur de presse
 - Date : 2026-10-23T07:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMickFVX3lxTE50ME8ybVNhdFNXVzNvOTU3WnpGQTBGdUdublBENVlHZzNSUmFoQi1BU1puUnNVSlpLR1oyTUxYODYtVjVFSVNKT2diRl91MnpDdmU0ZzEtR0hueDgxRHVLNWJ4VnNmbDB1SGx0S3lRV0RMZw?oc=5
 
 ### L'apprentissage à Sciences Po, c'est possible ! - Sciences Po
@@ -300,12 +300,12 @@
 - Éditeur : YOP L-FRII
 - Source : agrégateur de presse
 - Date : 2026-09-13T22:59:56+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzFTcklaMENUM3FHemhfV2l5empaM0dSRFRObFlSbzZZRE9uZXM3UGI1V3RtSmhSaTU1VlRrQS1XQWg4LWxKMXFScTFaOVR3aXB3Y0ctTDJXLXhPQUhLTDNaRi1nQW1UY3hvMjR1SkNTWUFtbVdrU21adTdnRk1hU0llVVVtVEZXWXZsYThWd3hEeTJRclVKdndBY3VUUGJZUkpUdFNtY25pS2M2bGdzMV91Qk5RSm5rSlFGZWRfRkFoRHVlU2pja2E1ZU1RenAt?oc=5
 
 ## Erreurs de collecte
 
-- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream): HTTPError: 400 Client Error: Bad Request for url: https://jobstream.api.jobtechdev.se/feed
+Aucune erreur signalée.
 
 ## Portée actuelle
 

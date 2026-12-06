@@ -1,6 +1,6 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:50:15.902919+00:00**
+- Dernière collecte : **2026-12-06T21:50:54.791466+00:00**
 - Résultats conservés : **25**
 - Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
@@ -23,6 +23,7 @@
 - Autorité européenne du travail (ELA) — appels et financements : **OK_SANS_RESULTAT** — 0 résultat(s)
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
 - Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
+- Service Public — Administration française : **OK_SANS_RESULTAT** — 0 résultat(s)
 
 ## Dernières pistes récentes
 

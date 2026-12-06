@@ -250,7 +250,7 @@ def jobstream_feed_window(last_run: str | None, now: datetime | None = None) -> 
     if end.tzinfo is None:
         end = end.replace(tzinfo=timezone.utc)
     end = end.astimezone(timezone.utc)
-    start = end - timedelta(days=7)
+    start = end - timedelta(days=1)
     if last_run:
         try:
             previous = datetime.fromisoformat(last_run.replace("Z", "+00:00"))

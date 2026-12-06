@@ -1,395 +1,390 @@
 {
-  "last_run_utc": "2026-12-06T22:21:10.432037+00:00",
+  "last_run_utc": "2026-12-06T22:22:28.088234+00:00",
   "source_watermarks": {
-    "arbetsformedlingen_jobstream": "2026-12-06T22:21:10.432037+00:00"
+    "arbetsformedlingen_jobstream": "2026-12-06T22:22:28.088234+00:00"
   },
   "agents_configured": 8,
-  "new_items": 310,
-  "history_items": 340,
-  "errors": [
-    "Google Actualités [en-US] — Emploi et recrutement international: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28international%20recruitment%20OR%20jobs%20abroad%20OR%20foreign%20workers%20OR%20overseas%20jobs%29%20%28employer%20OR%20hiring%20OR%20vacancy%29&hl=en&gl=US&ceid=US%3Aen",
-    "Google Actualités [pt-PT] — Emploi et recrutement international: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(emprego+no+exterior+OR+recrutamento+internacional+OR+trabalhadores+estrangeiros+OR+vagas)+(empregador+OR+contrata%C3%A7%C3%A3o)&hl=pt-PT&gl=PT&ceid=PT:pt-150"
-  ],
+  "new_items": 21,
+  "history_items": 361,
+  "errors": [],
   "sources": [
     {
       "source": "Google Actualités [fr-SN] — Immigration et visas",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 7,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Immigration et visas",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 30,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Immigration et visas",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 20,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Immigration et visas",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 30,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Immigration et visas",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 5,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Immigration et visas",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 8,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Emploi et recrutement international",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Emploi et recrutement international",
       "source_type": "news_aggregator",
-      "status": "ERREUR",
-      "items": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28international%20recruitment%20OR%20jobs%20abroad%20OR%20foreign%20workers%20OR%20overseas%20jobs%29%20%28employer%20OR%20hiring%20OR%20vacancy%29&hl=en&gl=US&ceid=US%3Aen",
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "status": "OK",
+      "items": 19,
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Emploi et recrutement international",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 2,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Emploi et recrutement international",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 16,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Emploi et recrutement international",
       "source_type": "news_aggregator",
-      "status": "ERREUR",
-      "items": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(emprego+no+exterior+OR+recrutamento+internacional+OR+trabalhadores+estrangeiros+OR+vagas)+(empregador+OR+contrata%C3%A7%C3%A3o)&hl=pt-PT&gl=PT&ceid=PT:pt-150",
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "status": "OK",
+      "items": 1,
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Emploi et recrutement international",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 2,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 5,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 7,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 19,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 30,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 1,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 16,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 13,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 1,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 29,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 24,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 29,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 8,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 1,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [fr-SN] — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [en-US] — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 1,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [it-IT] — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [es-ES] — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [pt-PT] — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 1,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Google Actualités [de-DE] — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "EURES — réseau européen des services de l'emploi",
       "source_type": "official_rss",
       "status": "OK",
       "items": 5,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Autorité européenne du travail (ELA) — appels et financements",
       "source_type": "official_rss",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
       "source_type": "official_rss",
       "status": "OK",
       "items": 7,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Home Office — Gouvernement du Royaume-Uni",
       "source_type": "official_rss",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Service Public — Administration française",
       "source_type": "official_rss",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     },
     {
       "source": "Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream)",
       "source_type": "official_job_feed",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T22:21:10.432037+00:00"
+      "checked_at": "2026-12-06T22:22:28.088234+00:00"
     }
   ],
   "official_sources_ok": 6,

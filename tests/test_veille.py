@@ -46,6 +46,27 @@ class RelevanceFilterTests(unittest.TestCase):
     def test_accepts_work_visa_update(self):
         self.assertTrue(is_relevant("immigration_visas", "Nouvelles règles de permis de travail", ""))
 
+    def test_official_job_feed_is_labelled_as_official_in_report(self):
+        report = make_report(
+            [{
+                "title": "Betongarbetare till byggprojekt",
+                "category": "Emploi international",
+                "publisher": "Arbetsförmedlingen / JobTech",
+                "source_type": "official_job_feed",
+                "published_at": "2026-12-06T10:30:00+00:00",
+                "status": "À CONFIRMER",
+                "id": "jobtech-123",
+                "url": "https://arbetsformedlingen.se/platsbanken/annonser/123",
+            }],
+            set(),
+            [],
+            "2026-12-06T22:00:00+00:00",
+            90,
+            [],
+        )
+        self.assertIn("institution officielle", report)
+        self.assertNotIn("agrégateur de presse", report)
+
     def test_report_shows_source_health(self):
         report = make_report(
             [],

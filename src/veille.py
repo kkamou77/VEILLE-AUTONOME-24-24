@@ -300,7 +300,7 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
             f"### {item['title']}",
             f"- Domaine : {item['category']}",
             f"- Éditeur : {item['publisher']}",
-            f"- Source : {'institution officielle' if item.get('source_type') == 'official_rss' else 'agrégateur de presse'}",
+            f"- Source : {'institution officielle' if str(item.get('source_type', '')).startswith('official_') else 'agrégateur de presse'}",
             f"- Date : {item.get('published_at') or 'Non précisée'}",
             f"- Statut : **{item['status']}**" + (" — nouvelle détection" if item["id"] in new_ids else ""),
             f"- Lien : {item['url']}",

@@ -36,6 +36,13 @@ class RelevanceFilterTests(unittest.TestCase):
             "The Home Office explains its migration policy."
         ))
 
+    def test_accepts_italian_decreto_flussi_announcement(self):
+        self.assertTrue(is_relevant(
+            "immigration_visas",
+            "Decreto Flussi 2027: quote per lavoratori stranieri",
+            "Nulla osta per lavoro stagionale e permesso di soggiorno."
+        ))
+
     def test_accepts_work_visa_update(self):
         self.assertTrue(is_relevant("immigration_visas", "Nouvelles règles de permis de travail", ""))
 

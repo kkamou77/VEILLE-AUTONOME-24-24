@@ -160,7 +160,7 @@ def parse_rss_content(content: bytes, agent: dict, max_age_days: int, publisher_
             title = clean_text(node.findtext(f"{atom_ns}title"))
             links = node.findall(f"{atom_ns}link")
             alternate = next((entry for entry in links if entry.get("rel", "alternate") == "alternate"), None)
-            link_node = alternate or (links[0] if links else None)
+            link_node = alternate if alternate is not None else (links[0] if links else None)
             link = (link_node.get("href", "") if link_node is not None else "").strip()
             description = clean_text(
                 node.findtext(f"{atom_ns}summary")

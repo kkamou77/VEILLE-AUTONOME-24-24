@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-06T21:46:58.922897+00:00",
+  "last_run_utc": "2026-12-06T21:47:55.086463+00:00",
   "agents_configured": 8,
-  "new_items": 0,
-  "history_items": 22,
+  "new_items": 3,
+  "history_items": 25,
   "errors": [],
   "gmail_monitoring": "disabled",
   "execution": "GitHub Actions scheduled/best-effort"

@@ -30,6 +30,21 @@
     "source_type": "news_aggregator"
   },
   {
+    "id": "e364817f7d870ffadafff2a6bc44e259b53d850ca359168b950b34779a185441",
+    "title": "How the government has gripped the migration system in 6 charts",
+    "description": "Six charts showing the government’s progress over 2 years in reducing migration, small boat crossings and asylum pressures, while increasing returns.",
+    "url": "https://www.gov.uk/government/news/how-the-government-has-gripped-the-migration-system-in-6-charts",
+    "publisher": "Home Office — Gouvernement du Royaume-Uni",
+    "published_at": "2026-11-26T15:07:00+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:48:05.445418+00:00"
+  },
+  {
     "id": "853aa87f8095fa05c29be185cb9b29696edd81251422d7985af0eea4703f7ff2",
     "title": "Is that job offer really safe? How to spot a quality job before you sign",
     "description": "You’ve got a job offer – but is it secure? With nearly one in five EU jobs classed as vulnerable, here’s how to read the fine print, check the warning signs and search smarter with EURES.",
@@ -43,6 +58,36 @@
     "source_type": "official_rss",
     "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
     "first_seen": "2026-12-06T21:37:57.833438+00:00"
+  },
+  {
+    "id": "2c6302b8ac6625fd3b0f5c127b9c04b18d1a3617531ee9b4819d59c71361e3c0",
+    "title": "Home Secretary welcomes new Migration Advisory Committee chair",
+    "description": "Professor Jackline Wahba OBE appointed chair of the Migration Advisory Committee (MAC).",
+    "url": "https://www.gov.uk/government/news/home-secretary-welcomes-new-migration-advisory-committee-chair",
+    "publisher": "Home Office — Gouvernement du Royaume-Uni",
+    "published_at": "2026-11-19T15:04:40+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:48:05.445634+00:00"
+  },
+  {
+    "id": "9e1bbc29d83f9ca42747add123b9273e482c21a9df2285e57b93c54afcb75908",
+    "title": "Home Secretary's landmark immigration reforms clear latest hurdle",
+    "description": "The Immigration and Asylum Bill has passed its third reading in the House of Commons.",
+    "url": "https://www.gov.uk/government/news/home-secretarys-landmark-immigration-reforms-clear-latest-hurdle",
+    "publisher": "Home Office — Gouvernement du Royaume-Uni",
+    "published_at": "2026-11-18T12:41:46+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:48:05.445798+00:00"
   },
   {
     "id": "2b514ca9fcbe82ef2f3ff8bf3ea918a3e7a6066f3dc65eaf792bb2f5ea8854d4",

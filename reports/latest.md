@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:46:58.922897+00:00**
-- Résultats conservés : **22**
-- Nouveaux résultats détectés : **0**
+- Dernière collecte : **2026-12-06T21:47:55.086463+00:00**
+- Résultats conservés : **25**
+- Nouveaux résultats détectés : **3**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -27,6 +27,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDdaWXAwNUtEVGFWLUFaNi1mZXkwbi1JRUFyaGU4NHdHYXI4eEFYLWN3dGM1MEkxcnlWQnRXVFlKYkF6ZnFKdVNJSEFQdzlMNm14YjdQOFdNNVpvaDlLS2o5akprb3I5ajVoUlh3b3FFMWx6empJcWwyOHhIbUxRc3RUbjdGcW1TcUkxQ1NqcUcwN2VuRk43QWZEbmZ5MzFjR0RqYVo4dw?oc=5
 
+### How the government has gripped the migration system in 6 charts
+- Domaine : Immigration et visas
+- Éditeur : Home Office — Gouvernement du Royaume-Uni
+- Source : institution officielle
+- Date : 2026-11-26T15:07:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.gov.uk/government/news/how-the-government-has-gripped-the-migration-system-in-6-charts
+
 ### Is that job offer really safe? How to spot a quality job before you sign
 - Domaine : Emploi et recrutement international
 - Éditeur : EURES — réseau européen des services de l'emploi
@@ -34,6 +42,22 @@
 - Date : 2026-11-26T14:26:49+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://eures.europa.eu/job-offer-really-safe-how-spot-quality-job-you-sign-2026-11-09_en
+
+### Home Secretary welcomes new Migration Advisory Committee chair
+- Domaine : Immigration et visas
+- Éditeur : Home Office — Gouvernement du Royaume-Uni
+- Source : institution officielle
+- Date : 2026-11-19T15:04:40+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.gov.uk/government/news/home-secretary-welcomes-new-migration-advisory-committee-chair
+
+### Home Secretary's landmark immigration reforms clear latest hurdle
+- Domaine : Immigration et visas
+- Éditeur : Home Office — Gouvernement du Royaume-Uni
+- Source : institution officielle
+- Date : 2026-11-18T12:41:46+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://www.gov.uk/government/news/home-secretarys-landmark-immigration-reforms-clear-latest-hurdle
 
 ### Loi immigration et Circulaire Retailleau : quelles mesures ? - Juritravail
 - Domaine : Immigration et visas

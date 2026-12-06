@@ -12,6 +12,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 - Les huit domaines sont recherchés via Google Actualités RSS.
 - Des flux institutionnels vérifiés complètent la veille : EURES (emploi et mobilité européens), l’Autorité européenne du travail (appels et financements) et IRCC (immigration et permis de travail au Canada) Home Office (annonces migratoires du Royaume-Uni). Le parseur accepte RSS et Atom.
 - Chaque piste indique si elle vient d’un flux institutionnel ou d’un agrégateur de presse ; une source institutionnelle ne signifie pas que l’offre est ouverte aux candidats du Sénégal.
+- Le rapport et `reports/status.json` indiquent désormais l’état de chaque source : `OK`, `OK_SANS_RESULTAT` ou `ERREUR`, avec le nombre de résultats.
 - Chaque résultat conserve son titre, sa date, son lien, son éditeur et la catégorie de veille.
 - Les éléments sont classés prudemment « À CONFIRMER ». Le système ne prétend pas vérifier automatiquement l'éligibilité, l'existence d'un visa ou la fiabilité d'une offre.
 - Les résultats et le dernier rapport sont conservés dans `data/` et `reports/`.

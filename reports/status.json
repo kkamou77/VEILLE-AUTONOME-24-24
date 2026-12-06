@@ -1,11 +1,9 @@
 {
-  "last_run_utc": "2026-12-06T21:48:51.080424+00:00",
+  "last_run_utc": "2026-12-06T21:49:20.081734+00:00",
   "agents_configured": 8,
   "new_items": 0,
   "history_items": 25,
-  "errors": [
-    "Beehive — Gouvernement de Nouvelle-Zélande (portefeuille Immigration): HTTPError: 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/taxonomy/term/6730/feed"
-  ],
+  "errors": [],
   "gmail_monitoring": "disabled",
   "execution": "GitHub Actions scheduled/best-effort"
 }

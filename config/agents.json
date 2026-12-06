@@ -2,6 +2,7 @@
   "language": "fr",
   "region": "SN",
   "max_items_per_agent": 30,
+  "max_age_days": 90,
   "history_limit": 2500,
   "agents": [
     {

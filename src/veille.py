@@ -247,7 +247,7 @@ def load_history() -> dict[str, dict]:
         return {}
 
 
-def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int) -> str:
+def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int, source_health: list[dict]) -> str:
     lines = [
         "# Rapport de veille automatisée",
         "",
@@ -260,9 +260,14 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
         "",
         f"- Période de fraîcheur retenue : **{max_age_days} jours**",
         "",
-        "## Dernières pistes récentes",
+        "## État des sources",
         "",
     ]
+    for source in source_health:
+        lines.append(
+            f"- {source['source']} : **{source['status']}** — {source['items']} résultat(s)"
+        )
+    lines.extend(["", "## Dernières pistes récentes", ""])
     newest = sorted(items, key=lambda x: x.get("published_at") or x.get("first_seen") or "", reverse=True)
     if not newest:
         lines.append("Aucune piste récente trouvée dans la période retenue.")
@@ -307,6 +312,7 @@ def main() -> int:
     history = load_history()
     new_ids: set[str] = set()
     errors: list[str] = []
+    source_health: list[dict] = []
     checked_at = datetime.now(timezone.utc).isoformat()
 
     agents = [agent for agent in config.get("agents", []) if agent.get("active", False)]
@@ -330,10 +336,25 @@ def main() -> int:
             agent["max_items"] = max_items
             found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"), max_age_days)
             merge_found(found)
+            source_health.append({
+                "source": f"Google Actualités — {agent['name']}",
+                "source_type": "news_aggregator",
+                "status": "OK" if found else "OK_SANS_RESULTAT",
+                "items": len(found),
+                "checked_at": checked_at,
+            })
             print(f"{agent['id']} (Google Actualités): {len(found)} résultat(s)")
         except Exception as exc:
             message = f"{agent.get('name', agent.get('id', 'Agent'))} (Google Actualités): {type(exc).__name__}: {exc}"
             errors.append(message)
+            source_health.append({
+                "source": f"Google Actualités — {agent.get('name', agent.get('id', 'Agent'))}",
+                "source_type": "news_aggregator",
+                "status": "ERREUR",
+                "items": 0,
+                "error": f"{type(exc).__name__}: {exc}",
+                "checked_at": checked_at,
+            })
             print(message, file=sys.stderr)
 
     for feed in config.get("official_feeds", []):
@@ -341,10 +362,25 @@ def main() -> int:
             if feed.get("active", True) and feed.get("agent") in agents_by_id:
                 found = collect_official_feed(feed, agents_by_id, max_age_days, max_items)
                 merge_found(found)
+                source_health.append({
+                    "source": feed["publisher"],
+                    "source_type": "official_rss",
+                    "status": "OK" if found else "OK_SANS_RESULTAT",
+                    "items": len(found),
+                    "checked_at": checked_at,
+                })
                 print(f"{feed['publisher']} (flux officiel): {len(found)} résultat(s)")
         except Exception as exc:
             message = f"{feed.get('publisher', feed.get('url', 'Flux officiel'))}: {type(exc).__name__}: {exc}"
             errors.append(message)
+            source_health.append({
+                "source": feed.get("publisher", feed.get("url", "Flux officiel")),
+                "source_type": "official_rss",
+                "status": "ERREUR",
+                "items": 0,
+                "error": f"{type(exc).__name__}: {exc}",
+                "checked_at": checked_at,
+            })
             print(message, file=sys.stderr)
 
     max_age_days = int(config.get("max_age_days", 90))
@@ -369,7 +405,7 @@ def main() -> int:
         reverse=True,
     )[: int(config.get("history_limit", 2500))]
     HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    report = make_report(ordered, new_ids, errors, checked_at, max_age_days)
+    report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health)
     LATEST_PATH.write_text(report, encoding="utf-8")
     STATUS_PATH.write_text(json.dumps({
         "last_run_utc": checked_at,
@@ -377,6 +413,9 @@ def main() -> int:
         "new_items": len(new_ids),
         "history_items": len(ordered),
         "errors": errors,
+        "sources": source_health,
+        "official_sources_ok": sum(1 for source in source_health if source["source_type"] == "official_rss" and source["status"] in ("OK", "OK_SANS_RESULTAT")),
+        "official_sources_errors": sum(1 for source in source_health if source["source_type"] == "official_rss" and source["status"] == "ERREUR"),
         "gmail_monitoring": "disabled",
         "execution": "GitHub Actions scheduled/best-effort",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

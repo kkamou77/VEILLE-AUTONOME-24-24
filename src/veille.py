@@ -433,7 +433,7 @@ def main() -> int:
                 merge_found(found)
                 source_health.append({
                     "source": feed["publisher"],
-                    "source_type": "official_rss",
+                    "source_type": feed.get("source_type", "official_rss"),
                     "status": "OK" if found else "OK_SANS_RESULTAT",
                     "items": len(found),
                     "checked_at": checked_at,
@@ -444,7 +444,7 @@ def main() -> int:
             errors.append(message)
             source_health.append({
                 "source": feed.get("publisher", feed.get("url", "Flux officiel")),
-                "source_type": "official_rss",
+                "source_type": feed.get("source_type", "official_rss"),
                 "status": "ERREUR",
                 "items": 0,
                 "error": f"{type(exc).__name__}: {exc}",

@@ -164,7 +164,7 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertEqual(window["date"], "2026-12-06T21:30:00")
         self.assertEqual(window["updated-before-date"], "2026-12-06T22:30:00")
 
-    def test_jobstream_window_caps_long_outage_to_seven_days(self):
+    def test_jobstream_window_caps_long_outage_to_one_day(self):
         now = datetime(2026, 12, 6, 22, 30, tzinfo=timezone.utc)
         window = jobstream_feed_window("2026-11-01T00:00:00+00:00", now)
         self.assertEqual(window["date"], "2026-12-05T22:30:00")

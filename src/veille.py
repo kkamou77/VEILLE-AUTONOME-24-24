@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Collecte prudente de flux Google Actualités RSS par domaine de veille."""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import json
+import os
+import re
+import smtplib
+import sys
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, timezone
+from email.message import EmailMessage
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import quote
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_PATH = ROOT / "config" / "agents.json"
+DATA_DIR = ROOT / "data"
+REPORT_DIR = ROOT / "reports"
+HISTORY_PATH = DATA_DIR / "opportunities.json"
+LATEST_PATH = REPORT_DIR / "latest.md"
+STATUS_PATH = REPORT_DIR / "status.json"
+TIMEOUT = 25
+HEADERS = {"User-Agent": "Veille-Autonome-24-24/1.0 (RSS monitoring)"}
+
+
+def clean_text(value: str | None) -> str:
+    if not value:
+        return ""
+    value = re.sub(r"<[^>]+>", " ", value)
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
+
+
+def parse_date(value: str | None) -> str:
+    if not value:
+        return ""
+    try:
+        parsed = parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc).isoformat()
+    except (TypeError, ValueError, OverflowError):
+        return ""
+
+
+def explicit_deadline(text: str) -> date | None:
+    """Ne détecte une échéance que si elle est explicitement annoncée."""
+    patterns = [
+        r"(?:deadline|date limite|closing date|apply by|closes on|candidatures? jusqu'au)\D{0,35}(\d{4}-\d{2}-\d{2})",
+        r"(?:deadline|date limite|closing date|apply by|closes on|candidatures? jusqu'au)\D{0,35}(\d{1,2}/\d{1,2}/\d{4})",
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, text, flags=re.IGNORECASE)
+        if match:
+            raw = match.group(1)
+            try:
+                if "-" in raw:
+                    return date.fromisoformat(raw)
+                day, month, year = (int(part) for part in raw.split("/"))
+                return date(year, month, day)
+            except ValueError:
+                continue
+    return None
+
+
+def item_id(link: str, title: str, publisher: str) -> str:
+    base = link.strip() or f"{title}|{publisher}"
+    return hashlib.sha256(base.encode("utf-8")).hexdigest()
+
+
+def collect_agent(agent: dict, region: str, language: str) -> list[dict]:
+    query = agent["query"]
+    url = (
+        "https://news.google.com/rss/search?q=" + quote(query)
+        + "&hl=" + quote(language)
+        + "&gl=" + quote(region)
+        + "&ceid=" + quote(f"{region}:{language}")
+    )
+    response = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+    response.raise_for_status()
+    root = ET.fromstring(response.content)
+    found = []
+    for node in root.findall("./channel/item")[: int(agent.get("max_items", 30))]:
+        title = clean_text(node.findtext("title"))
+        link = (node.findtext("link") or "").strip()
+        description = clean_text(node.findtext("description"))
+        publisher_node = node.find("source")
+        publisher = clean_text(publisher_node.text if publisher_node is not None else "")
+        published = parse_date(node.findtext("pubDate"))
+        if not title or not link:
+            continue
+        deadline = explicit_deadline(f"{title} {description}")
+        status = "EXPIRÉ" if deadline and deadline < date.today() else "À CONFIRMER"
+        found.append({
+            "id": item_id(link, title, publisher),
+            "title": title,
+            "description": description[:1200],
+            "url": link,
+            "publisher": publisher or "Éditeur non identifié",
+            "published_at": published,
+            "category": agent["name"],
+            "agent": agent["id"],
+            "deadline_detected": deadline.isoformat() if deadline else None,
+            "status": status,
+            "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
+            "first_seen": datetime.now(timezone.utc).isoformat(),
+        })
+    return found
+
+
+def load_history() -> dict[str, dict]:
+    if not HISTORY_PATH.exists():
+        return {}
+    try:
+        raw = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
+        return {item["id"]: item for item in raw if isinstance(item, dict) and item.get("id")}
+    except (json.JSONDecodeError, OSError, TypeError):
+        return {}
+
+
+def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str) -> str:
+    lines = [
+        "# Rapport de veille automatisée",
+        "",
+        f"- Dernière collecte : **{checked_at}**",
+        f"- Résultats conservés : **{len(items)}**",
+        f"- Nouveaux résultats détectés : **{len(new_ids)}**",
+        f"- Sources en erreur : **{len(errors)}**",
+        "",
+        "> Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.",
+        "",
+        "## Nouveautés de cette collecte",
+        "",
+    ]
+    newest = [item for item in items if item["id"] in new_ids]
+    newest.sort(key=lambda x: x.get("published_at") or x.get("first_seen") or "", reverse=True)
+    if not newest:
+        lines.append("Aucune nouvelle publication détectée.")
+    for item in newest[:100]:
+        lines.extend([
+            f"### {item['title']}",
+            f"- Domaine : {item['category']}",
+            f"- Éditeur : {item['publisher']}",
+            f"- Date : {item.get('published_at') or 'Non précisée'}",
+            f"- Statut : **{item['status']}**",
+            f"- Lien : {item['url']}",
+            "",
+        ])
+    lines.extend(["## Erreurs de collecte", ""])
+    lines.extend([f"- {error}" for error in errors] or ["Aucune erreur signalée."])
+    lines.extend(["", "## Portée actuelle", "", "La collecte couvre les huit domaines configurés dans config/agents.json. Gmail n'est pas connecté. Aucun message n'est lu, aucune candidature n'est envoyée et aucun paiement n'est effectué.", ""])
+    return "\n".join(lines)
+
+
+def send_email(report: str, new_count: int) -> None:
+    user = os.getenv("SMTP_USER")
+    password = os.getenv("SMTP_PASSWORD")
+    recipient = os.getenv("ALERT_EMAIL_TO")
+    if not (user and password and recipient and new_count > 0):
+        return
+    message = EmailMessage()
+    message["Subject"] = f"Veille autonome : {new_count} nouvelle(s) piste(s)"
+    message["From"] = user
+    message["To"] = recipient
+    message.set_content(report)
+    with smtplib.SMTP("smtp.gmail.com", 587, timeout=25) as server:
+        server.starttls()
+        server.login(user, password)
+        server.send_message(message)
+
+
+def main() -> int:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    history = load_history()
+    new_ids: set[str] = set()
+    errors: list[str] = []
+    checked_at = datetime.now(timezone.utc).isoformat()
+
+    for agent in config.get("agents", []):
+        if not agent.get("active", False):
+            continue
+        try:
+            found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"))
+            for item in found:
+                if item["id"] not in history:
+                    new_ids.add(item["id"])
+                    history[item["id"]] = item
+                else:
+                    old = history[item["id"]]
+                    old["status"] = item["status"]
+                    old["deadline_detected"] = item["deadline_detected"]
+            print(f"{agent['id']}: {len(found)} résultat(s)")
+        except Exception as exc:
+            message = f"{agent.get('name', agent.get('id', 'Agent'))}: {type(exc).__name__}: {exc}"
+            errors.append(message)
+            print(message, file=sys.stderr)
+
+    ordered = sorted(
+        history.values(),
+        key=lambda x: x.get("published_at") or x.get("first_seen") or "",
+        reverse=True,
+    )[: int(config.get("history_limit", 2500))]
+    HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    report = make_report(ordered, new_ids, errors, checked_at)
+    LATEST_PATH.write_text(report, encoding="utf-8")
+    STATUS_PATH.write_text(json.dumps({
+        "last_run_utc": checked_at,
+        "agents_configured": len(config.get("agents", [])),
+        "new_items": len(new_ids),
+        "history_items": len(ordered),
+        "errors": errors,
+        "gmail_monitoring": "disabled",
+        "execution": "GitHub Actions scheduled/best-effort",
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    try:
+        send_email(report, len(new_ids))
+    except Exception as exc:
+        print(f"Échec de l'alerte e-mail : {exc}", file=sys.stderr)
+
+    print(f"Collecte terminée : {len(new_ids)} nouveau(x), {len(ordered)} conservé(s), {len(errors)} erreur(s).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

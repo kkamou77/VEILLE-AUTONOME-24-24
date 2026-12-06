@@ -3,7 +3,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
-from src.veille import is_relevant, parse_date, parse_rss_content
+from src.veille import is_relevant, make_report, parse_date, parse_rss_content
 
 
 class RelevanceFilterTests(unittest.TestCase):
@@ -38,6 +38,22 @@ class RelevanceFilterTests(unittest.TestCase):
 
     def test_accepts_work_visa_update(self):
         self.assertTrue(is_relevant("immigration_visas", "Nouvelles règles de permis de travail", ""))
+
+    def test_report_shows_source_health(self):
+        report = make_report(
+            [],
+            set(),
+            [],
+            "2026-12-06T21:00:00+00:00",
+            90,
+            [
+                {"source": "IRCC officiel", "status": "OK", "items": 7},
+                {"source": "Source test", "status": "ERREUR", "items": 0},
+            ],
+        )
+        self.assertIn("## État des sources", report)
+        self.assertIn("IRCC officiel : **OK** — 7 résultat(s)", report)
+        self.assertIn("Source test : **ERREUR** — 0 résultat(s)", report)
 
     def test_parses_iso8601_date(self):
         parsed = parse_date("2026-12-06T10:30:00Z")

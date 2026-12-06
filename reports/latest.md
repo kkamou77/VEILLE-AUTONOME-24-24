@@ -1,9 +1,9 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:48:18.529469+00:00**
+- Dernière collecte : **2026-12-06T21:48:51.080424+00:00**
 - Résultats conservés : **25**
 - Nouveaux résultats détectés : **0**
-- Sources en erreur : **0**
+- Sources en erreur : **1**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
@@ -213,7 +213,7 @@
 
 ## Erreurs de collecte
 
-Aucune erreur signalée.
+- Beehive — Gouvernement de Nouvelle-Zélande (portefeuille Immigration): HTTPError: 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/taxonomy/term/6730/feed
 
 ## Portée actuelle
 

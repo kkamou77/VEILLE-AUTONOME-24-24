@@ -9,49 +9,305 @@
       "id": "immigration_visas",
       "name": "Immigration et visas",
       "query": "(visa OR immigration OR work permit OR titre de séjour OR permis de travail) (recrutement OR programme OR demande OR ouverture)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(work visa OR immigration OR work permit OR foreign workers) (recruitment OR applications OR government programme)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(visto di lavoro OR immigrazione OR permesso di lavoro OR lavoratori stranieri) (assunzioni OR domande OR decreto flussi)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(visado de trabajo OR inmigración OR permiso de trabajo OR trabajadores extranjeros) (contratación OR solicitudes OR programa)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(visto de trabalho OR imigração OR autorização de trabalho OR trabalhadores estrangeiros) (recrutamento OR candidaturas OR programa)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(Arbeitsvisum OR Einwanderung OR Arbeitserlaubnis OR ausländische Arbeitskräfte) (Einstellung OR Bewerbung OR Programm)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "emploi_international",
       "name": "Emploi et recrutement international",
       "query": "(recrutement international OR jobs abroad OR foreign workers OR travailleurs étrangers) (employer OR employer sponsorship OR recrutement)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(international recruitment OR jobs abroad OR foreign workers OR overseas jobs) (employer OR hiring OR vacancy)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(lavoro all'estero OR reclutamento internazionale OR lavoratori stranieri OR offerte di lavoro) (assunzione OR datore di lavoro)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(empleo en el extranjero OR contratación internacional OR trabajadores extranjeros OR ofertas de empleo) (empleador OR contratación)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(emprego no exterior OR recrutamento internacional OR trabalhadores estrangeiros OR vagas) (empregador OR contratação)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(Arbeit im Ausland OR internationale Rekrutierung OR ausländische Arbeitskräfte OR Stellenangebote) (Arbeitgeber OR Einstellung)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "agriculture_saisonnier",
       "name": "Agriculture et travail saisonnier",
       "query": "(seasonal farm workers OR agriculture saisonnière OR récolte OR greenhouse jobs) (visa OR work permit OR recruitment)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(seasonal farm work OR agricultural workers OR harvest jobs OR greenhouse jobs) (recruitment OR visa)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(lavoro stagionale OR agricoltura OR raccolta OR lavoratori agricoli) (assunzioni OR visto)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(trabajo agrícola OR trabajo de temporada OR cosecha OR trabajadores agrícolas) (contratación OR visado)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(trabalho agrícola OR trabalho sazonal OR colheita OR trabalhadores agrícolas) (recrutamento OR visto)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(Landwirtschaft OR Saisonarbeit OR Erntehelfer OR landwirtschaftliche Arbeiter) (Einstellung OR Visum)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "industrie_services",
       "name": "Usines, logistique et services",
       "query": "(factory jobs OR warehouse jobs OR food processing OR cleaning jobs OR hotel jobs) (foreign workers OR visa sponsorship OR recruitment)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(factory jobs OR warehouse jobs OR food processing OR cleaning OR hotel jobs) (foreign workers OR recruitment)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(lavoro in fabbrica OR magazzino OR logistica OR pulizie OR hotel OR cucina) (assunzioni OR lavoratori)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(trabajo en fábrica OR almacén OR logística OR limpieza OR hotel OR cocina) (contratación OR trabajadores)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(trabalho em fábrica OR armazém OR logística OR limpeza OR hotel OR cozinha) (contratação OR trabalhadores)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(Fabrikarbeit OR Lagerarbeit OR Logistik OR Reinigung OR Hotel OR Küche) (Einstellung OR Arbeitskräfte)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "formation_etudes",
       "name": "Formations, études et bourses",
       "query": "(scholarship OR formation professionnelle OR vocational training OR études internationales OR apprenticeship) (application OR 2027 OR programme)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(international scholarships OR vocational training OR apprenticeship OR study abroad) (applications OR 2027)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(borse di studio OR formazione professionale OR apprendistato OR studi all'estero) (candidature OR 2027)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(becas internacionales OR formación profesional OR aprendizaje OR estudiar en el extranjero) (solicitudes OR 2027)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(bolsas de estudo OR formação profissional OR aprendizagem OR estudar no estrangeiro) (candidaturas OR 2027)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(internationale Stipendien OR Berufsausbildung OR Ausbildung OR Auslandsstudium) (Bewerbung OR 2027)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "financements_projets",
       "name": "Financements et appels à projets",
       "query": "(grant OR funding opportunity OR appel à projets OR subvention OR financement) (international OR Africa OR Senegal)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(international grants OR funding opportunity OR call for proposals) (Africa OR Senegal OR international)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(finanziamenti OR bando OR sovvenzioni OR progetti) (candidature OR scadenza)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(subvenciones OR financiación OR convocatoria de proyectos OR ayudas) (solicitudes OR plazo)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(financiamento OR edital OR subsídios OR projetos) (candidaturas OR prazo)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(Fördermittel OR Finanzierung OR Ausschreibung OR Projektförderung) (Bewerbung OR Frist)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "programmes_publics",
       "name": "Programmes publics et annonces officielles",
       "query": "(government programme OR ministry announcement OR appel à candidatures OR concours OR aide publique) (Senegal OR Africa OR Europe)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(government programme OR public programme OR ministry announcement OR public call) (applications OR eligibility)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(programma pubblico OR bando pubblico OR concorso OR iscrizioni) (candidature OR requisiti)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(programa público OR convocatoria pública OR concurso OR inscripción) (solicitudes OR requisitos)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(programa público OR edital público OR concurso OR inscrições) (candidaturas OR requisitos)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(öffentliches Programm OR öffentliche Ausschreibung OR Wettbewerb OR Anmeldung) (Bewerbung OR Voraussetzungen)",
+          "active": true
+        }
+      ]
     },
     {
       "id": "voyage_mobilite",
       "name": "Voyage et mobilité",
       "query": "(mobility programme OR travel programme OR visa application OR relocation programme) (Africa OR Senegal OR Europe)",
-      "active": true
+      "active": true,
+      "additional_searches": [
+        {
+          "language": "en",
+          "region": "US",
+          "query": "(mobility programme OR relocation programme OR work visa OR international mobility) (Africa OR Senegal OR Europe)",
+          "active": true
+        },
+        {
+          "language": "it",
+          "region": "IT",
+          "query": "(programma di mobilità OR visto di lavoro OR trasferimento OR mobilità internazionale) (Africa OR Senegal OR Europa)",
+          "active": true
+        },
+        {
+          "language": "es",
+          "region": "ES",
+          "query": "(programa de movilidad OR visado de trabajo OR traslado OR movilidad internacional) (África OR Senegal OR Europa)",
+          "active": true
+        },
+        {
+          "language": "pt",
+          "region": "PT",
+          "query": "(programa de mobilidade OR visto de trabalho OR mudança OR mobilidade internacional) (África OR Senegal OR Europa)",
+          "active": true
+        },
+        {
+          "language": "de",
+          "region": "DE",
+          "query": "(Mobilitätsprogramm OR Arbeitsvisum OR Umzug OR internationale Mobilität) (Afrika OR Senegal OR Europa)",
+          "active": true
+        }
+      ]
     }
   ],
   "gmail_monitoring": {

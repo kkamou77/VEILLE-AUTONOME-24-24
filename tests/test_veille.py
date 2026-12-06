@@ -3,10 +3,27 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
-from src.veille import is_relevant, jobstream_feed_window, make_report, parse_date, parse_rss_content
+from src.veille import configured_search_profiles, is_relevant, jobstream_feed_window, make_report, parse_date, parse_rss_content
 
 
 class RelevanceFilterTests(unittest.TestCase):
+    def test_configured_search_profiles_include_default_and_global_languages(self):
+        agent = {"query": "French and English query", "additional_searches": [
+            {"language": "en", "region": "US", "query": "English query", "active": True},
+            {"language": "it", "region": "IT", "query": "Italian query", "active": True},
+            {"language": "de", "region": "DE", "query": "Inactive query", "active": False},
+        ]}
+        profiles = configured_search_profiles(agent, "SN", "fr")
+        self.assertEqual(len(profiles), 3)
+        self.assertEqual(profiles[0], {"language": "fr", "region": "SN", "query": "French and English query"})
+        self.assertEqual(profiles[1]["query"], "English query")
+        self.assertEqual(profiles[2]["language"], "it")
+
+    def test_accepts_multilingual_employment_terms(self):
+        self.assertTrue(is_relevant("emploi_international", "Ofertas de empleo para trabajadores extranjeros", ""))
+        self.assertTrue(is_relevant("emploi_international", "Vagas para trabalhadores estrangeiros", ""))
+        self.assertTrue(is_relevant("emploi_international", "Stellenangebote für ausländische Arbeitskräfte", ""))
+
     def test_accepts_job_offer(self):
         self.assertTrue(is_relevant("emploi_international", "Recrutement de travailleurs étrangers", ""))
 

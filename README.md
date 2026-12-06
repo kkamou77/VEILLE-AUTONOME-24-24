@@ -9,7 +9,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 ## Fonctionnement
 
 - GitHub Actions lance une collecte planifiée toutes les 30 minutes (aux minutes 17 et 47 de chaque heure, UTC).
-- Les huit domaines sont recherchés via Google Actualités RSS.
+- Les huit domaines sont recherchés via Google Actualités RSS en français (Sénégal) et avec des requêtes complémentaires en anglais (États-Unis), italien (Italie), espagnol (Espagne), portugais (Portugal) et allemand (Allemagne). Les résultats sont dédoublonnés entre langues.
 - Des flux institutionnels vérifiés complètent la veille : JobTech / Arbetsförmedlingen (offres d'emploi suédoises via le flux JobStream incrémental, licence CC0 et accès public), EURES (emploi et mobilité européens), l’Autorité européenne du travail (appels et financements), IRCC (immigration et permis de travail au Canada), Home Office (annonces migratoires du Royaume-Uni) et Service Public (actualités administratives françaises).
 - Le parseur accepte RSS et Atom. Les mots-clés de recherche incluent les termes italiens du Decreto Flussi, mais le flux du ministère italien n'est pas activé : son adresse actuelle ne renvoie pas un XML exploitable.
 - Chaque piste indique si elle vient d’un flux institutionnel ou d’un agrégateur de presse ; une source institutionnelle ne signifie pas que l’offre est ouverte aux candidats du Sénégal.

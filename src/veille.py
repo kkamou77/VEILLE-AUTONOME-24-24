@@ -91,7 +91,7 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
         "immigration_visas": (
             "visa", "immigration", "work permit", "permis de travail",
             "titre de séjour", "titre de sejour", "travailleur étranger",
-            "travailleurs étrangers", "foreign worker", "migration", "migrant",
+            "travailleurs étrangers", "foreign worker", "migration", "migrant", "visado de trabajo", "permiso de trabajo", "inmigración", "trabajadores extranjeros", "visto de trabalho", "autorização de trabalho", "imigração", "trabalhadores estrangeiros", "arbeitsvisum", "arbeitserlaubnis", "aufenthaltstitel", "einwanderung", "ausländische arbeitskräfte",
             "immigrazione", "decreto flussi", "lavoratori stranieri",
             "nulla osta", "permesso di soggiorno", "lavoro stagionale",
             "ingresso per lavoro", "quote di ingresso", "sponsorship",
@@ -104,29 +104,29 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
             "byggnadsarbetare", "betongarbetare", "armerare", "formbyggare",
             "murare", "lagerarbetare", "städare", "jordbruk", "säsongsarbete",
             "köksbiträde", "livsmedelsarbetare", "svetsare",
-            "work permit", "visa sponsorship",
+            "work permit", "visa sponsorship", "empleo", "contratación", "vacantes", "oferta de empleo", "emprego", "recrutamento", "vagas", "oferta de emprego", "stellenangebot", "beschäftigung", "rekrutierung",
         ),
         "agriculture_saisonnier": (
             "saisonnier", "seasonal", "agriculture", "agricole", "farm worker",
             "harvest", "récolte", "recolte", "greenhouse", "ouvrier agricole",
-            "travail agricole",
+            "travail agricole", "trabajo agrícola", "trabajo de temporada", "cosecha", "trabajadores agrícolas", "trabalho agrícola", "trabalho sazonal", "colheita", "trabalhadores agrícolas", "landwirtschaft", "saisonarbeit", "erntehelfer", "landarbeiter",
         ),
         "industrie_services": (
             "factory job", "warehouse job", "food processing", "cleaning job",
             "hotel job", "logistique", "recrutement", "recrute", "offre d'emploi",
-            "emploi", "worker", "poste à pourvoir",
+            "emploi", "worker", "poste à pourvoir", "trabajo en fábrica", "almacén", "logística", "limpieza", "hotel", "cocina", "trabalho em fábrica", "armazém", "logística", "limpeza", "cozinha", "fabrikarbeit", "lagerarbeit", "reinigung", "lebensmittelproduktion",
         ),
         "formation_etudes": (
             "scholarship", "bourse", "formation professionnelle",
             "formation gratuite", "apprentissage", "apprenticeship",
             "stage", "internship", "admission", "appel à candidatures",
-            "appel a candidatures", "candidature",
+            "appel a candidatures", "candidature", "beca", "formación profesional", "aprendizaje", "bolsa de estudos", "formação profissional", "aprendizagem", "stipendium", "berufsausbildung", "ausbildung",
         ),
         "financements_projets": (
-            "grant", "funding", "appel à projets", "appel a projets",
+            "grant", "funding", "appel à projets", "appel a projets", "programa público", "convocatoria pública", "inscripción", "edital público", "inscrições", "öffentliches programm", "öffentliche ausschreibung",
             "subvention", "financement", "call for proposals",
             "call for expression of interest", "call for applications",
-            "call for interest", "open call", "appel à manifestation d'intérêt",
+            "call for interest", "open call", "subvención", "financiación", "convocatoria de proyectos", "financiamento", "edital", "subsídios", "fördermittel", "ausschreibung", "projektförderung", "appel à manifestation d'intérêt",
             "appel a manifestation d'interet", "candidature", "date limite",
         ),
         "programmes_publics": (
@@ -139,7 +139,7 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
             "visa", "mobilité", "mobilite", "mobility programme",
             "mobility program", "relocation", "work permit",
             "permis de travail", "recrutement international",
-            "seasonal work", "programme de mobilité",
+            "seasonal work", "programme de mobilité", "programa de movilidad", "visado de trabajo", "movilidad internacional", "programa de mobilidade", "visto de trabalho", "mobilidade internacional", "mobilitätsprogramm", "arbeitsvisum", "internationale mobilität",
         ),
     }
     return any(term in text for term in signals.get(agent_id, ()))
@@ -216,6 +216,14 @@ def parse_rss_content(content: bytes, agent: dict, max_age_days: int, publisher_
             "first_seen": datetime.now(timezone.utc).isoformat(),
         })
     return found
+
+
+def configured_search_profiles(agent: dict, default_region: str, default_language: str) -> list[dict]:
+    profiles = [{"language": default_language, "region": default_region, "query": agent["query"]}]
+    for profile in agent.get("additional_searches", []):
+        if profile.get("active", True) and profile.get("query") and profile.get("language") and profile.get("region"):
+            profiles.append({"language": profile["language"], "region": profile["region"], "query": profile["query"]})
+    return profiles
 
 
 def collect_agent(agent: dict, region: str, language: str, max_age_days: int) -> list[dict]:
@@ -397,30 +405,36 @@ def main() -> int:
                 old["source_type"] = item.get("source_type", old.get("source_type", "news_aggregator"))
 
     for agent in agents:
-        try:
-            agent["max_items"] = max_items
-            found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"), max_age_days)
-            merge_found(found)
-            source_health.append({
-                "source": f"Google Actualités — {agent['name']}",
-                "source_type": "news_aggregator",
-                "status": "OK" if found else "OK_SANS_RESULTAT",
-                "items": len(found),
-                "checked_at": checked_at,
-            })
-            print(f"{agent['id']} (Google Actualités): {len(found)} résultat(s)")
-        except Exception as exc:
-            message = f"{agent.get('name', agent.get('id', 'Agent'))} (Google Actualités): {type(exc).__name__}: {exc}"
-            errors.append(message)
-            source_health.append({
-                "source": f"Google Actualités — {agent.get('name', agent.get('id', 'Agent'))}",
-                "source_type": "news_aggregator",
-                "status": "ERREUR",
-                "items": 0,
-                "error": f"{type(exc).__name__}: {exc}",
-                "checked_at": checked_at,
-            })
-            print(message, file=sys.stderr)
+        profiles = configured_search_profiles(agent, config.get("region", "SN"), config.get("language", "fr"))
+        for profile in profiles:
+            label = f"{profile['language']}-{profile['region']}"
+            source_label = f"Google Actualités [{label}] — {agent['name']}"
+            try:
+                search_agent = dict(agent)
+                search_agent["query"] = profile["query"]
+                search_agent["max_items"] = max_items
+                found = collect_agent(search_agent, profile["region"], profile["language"], max_age_days)
+                merge_found(found)
+                source_health.append({
+                    "source": source_label,
+                    "source_type": "news_aggregator",
+                    "status": "OK" if found else "OK_SANS_RESULTAT",
+                    "items": len(found),
+                    "checked_at": checked_at,
+                })
+                print(f"{agent['id']} [{label}] (Google Actualités): {len(found)} résultat(s)")
+            except Exception as exc:
+                message = f"{source_label}: {type(exc).__name__}: {exc}"
+                errors.append(message)
+                source_health.append({
+                    "source": source_label,
+                    "source_type": "news_aggregator",
+                    "status": "ERREUR",
+                    "items": 0,
+                    "error": f"{type(exc).__name__}: {exc}",
+                    "checked_at": checked_at,
+                })
+                print(message, file=sys.stderr)
 
     for feed in config.get("official_feeds", []):
         try:

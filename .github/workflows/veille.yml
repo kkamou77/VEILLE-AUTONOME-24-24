@@ -33,6 +33,9 @@ jobs:
       - name: Installer les dépendances
         run: pip install -r requirements.txt
 
+      - name: Vérifier les filtres de pertinence
+        run: python -m unittest discover -s tests -v
+
       - name: Exécuter les agents de veille
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}

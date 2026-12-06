@@ -133,7 +133,7 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
             "travail agricole", "agricoltura", "lavoro stagionale", "raccolta", "lavoratori agricoli", "braccianti", "trabajo agrícola", "trabajo de temporada", "cosecha", "trabajadores agrícolas", "trabalho agrícola", "trabalho sazonal", "colheita", "trabalhadores agrícolas", "landwirtschaft", "saisonarbeit", "erntehelfer", "landarbeiter",
         ),
         "industrie_services": (
-            "factory job", "warehouse job", "food processing", "cleaning job",
+            "factory job", "warehouse job", "warehouse operative", "production operator", "production worker", "manufacturing operative", "packing operative", "food production operative", "machine operator", "food processing", "cleaning job", "cleaner", "housekeeper", "kitchen assistant",
             "hotel job", "logistique", "recrutement", "recrute", "offre d'emploi",
             "emploi", "worker", "poste à pourvoir", "fabbrica", "magazzino", "logistica", "pulizie", "hotel", "cucina", "lavoro in fabbrica", "industria alimentare", "trabajo en fábrica", "almacén", "logística", "limpieza", "hotel", "cocina", "trabalho em fábrica", "armazém", "logística", "limpeza", "cozinha", "fabrikarbeit", "lagerarbeit", "reinigung", "lebensmittelproduktion",
         ),

@@ -1,5 +1,20 @@
 [
   {
+    "id": "45b1fcbe804fc498c046cced4f3e1de3233fbba2d8bcb625a27250cc39af2c4d",
+    "title": "Bando energia in Friuli-Venezia Giulia: scadenza il 29 dicembre e nuova misura per chi ha già investito - Diario FVG",
+    "description": "Bando energia in Friuli-Venezia Giulia: scadenza il 29 dicembre e nuova misura per chi ha già investito Diario FVG",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44bEtYTmljODhPVFpLYlp6MkNCNjJmNmhpWUZQMUU3bFBOa3FMU2ZIelp3U2hLTTctQVl5bDRzMDVYbW1BbDNXcFIyd1IzT0g3LWRUM3JZVU8yTGVTOE9UcjZyVTlpOUNTMEUwZXVrQzE4UENsREE?oc=5",
+    "publisher": "Diario FVG",
+    "published_at": "2026-12-06T16:45:29+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454575+00:00"
+  },
+  {
     "id": "6e942375cfdbd7fd9cbc10ddc732d0984b0a7bf669f21b9c41c7c973fb6d79b2",
     "title": "Estas son las ofertas de empleo para camioneros brasileños en Europa - Diario de Transporte",
     "description": "Estas son las ofertas de empleo para camioneros brasileños en Europa Diario de Transporte",
@@ -58,6 +73,36 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:11.464239+00:00"
+  },
+  {
+    "id": "cc5bec6c7f23bd917b52353dc677ded59842e421c75e397e82bc8e7101de879e",
+    "title": "Trapani: il Consorzio Universitario promuove tre borse di studi per il master UniPa in Difesa e Sicurezza - TP24.it",
+    "description": "Trapani: il Consorzio Universitario promuove tre borse di studi per il master UniPa in Difesa e Sicurezza TP24.it",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZUhsSW5zYVBnczF3dDQtTTF4MWp6OVNsXzdOSDY1eEVHWDdETlpJMkVPLWt2Z1FUTjZjRmJkU0VvMC1QTm5ULTNlTXlubkFxYVRGVVZiTzM3S3BjNTI1SXM1MDdJbDB0TGxja1Y5RE4yeDN2WC14UXdvbElhOGltRGcwcW1vX0VaTERrUWp5ajB1ejZqLTEwWGhRQUpqOC03VUVlZkc2WUFNSzVtSHA4YkJ3N09rZlNtX2JGTnh1WmNtajRHX3NrWVN2QjFqNHFvM0JPT2lsWDAxQ0pzRWNLM1dDMzZ1OHJn?oc=5",
+    "publisher": "TP24.it",
+    "published_at": "2026-12-06T10:03:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.310220+00:00"
+  },
+  {
+    "id": "9fee59373080853817eb227ab39f10ddfda80d36893d00414142cb517b855a4a",
+    "title": "Denmark to open new work permit scheme for Indians from January 2027 - The Economic Times",
+    "description": "Denmark to open new work permit scheme for Indians from January 2027 The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFFFTjIyaEhvUDdVX2pqdUtnZVhXRUlOUVh5d2xEdE5QOVNVemZTckFUTWh3MzdSNzV5VUZsU2hRRVJ3YWFjdWNnbW5ld3VYTGlyVHQxaG9zYVVjdXhqTU5zOTFrbXh1VDBURnNqZldGaTNIUF9ZWUhGS0JNWTJDcGh6QVktRVhfSTU2WHU2TWRUTk9MaVN0dDdpUmRzZW9hUVpscWNlNXVyanFJMWJ0OXkwUWt0LW9SVmVDMWtzZTF1dWVhU2EyZjNnb9IB0AFBVV95cUxPUkp4VnI5elgwT0IzMnZlZ0ozRVZYa28weFk2Wm5MbUFTRGQ0RE9QM3B2ZnhhUkdyX3RVekEwRUdMTDlDQUo1Q1JTZTY0SjFpM2E4QlJucUEybmlzeHRVTk1DNVVjVEo4QzZGVU45SU1fbGlNOHNkTmZzVFdPRFRTQWxhVWdoUUl2Q3cycEVJdjFRbFZxdkFBb3hPQ0RKcHJrSDJGdDIyWi02ekZGZm5DQTU1bnRTZVNKcjR4X0ZYcnhURENEMFcwRW1mRzhtcWYt?oc=5",
+    "publisher": "The Economic Times",
+    "published_at": "2026-12-06T05:18:02+00:00",
+    "category": "Immigration et visas",
+    "agent": "immigration_visas",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:24:51.069361+00:00"
   },
   {
     "id": "2bdde083752daee83674f1b80f499c566d5ca4180cdc13bf00a61b81e190dac3",
@@ -165,6 +210,21 @@
     "first_seen": "2026-12-06T22:21:20.976973+00:00"
   },
   {
+    "id": "e73b8cc2e4604eba17cdbad4456ab6ef3726325f6920192628dd94fb49d63b74",
+    "title": "Mobilità internazionale, oltre 2 milioni per la formazione e i tirocini all’estero degli studenti trentini - Ufficio Stampa della Provincia autonoma di Trento",
+    "description": "Mobilità internazionale, oltre 2 milioni per la formazione e i tirocini all’estero degli studenti trentini Ufficio Stampa della Provincia autonoma di Trento",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVdhSnNOS1k3amY3TnRpcVkzSENPMklTNEc5dEdXNktubXVsNFdrYklDNFF4WVJUb1ZRNHpIallaS0NBOU1YR3NnNGFISjFIblU1SU9UbC1WeW5rallyODY4aEZoSW5GeGRzMjlrZ0NmOFdlMnpjX3ZRbE14OW1xbjA4V1NFMDdISVhUYmE2WU1FMGZ6bk5aMTNfeURuYWZmU0toZWZycE9MMWVvUzkzUjBLQjRJdDRubW5DX2YyNDJwMS04TnkxWGRDSExRLWtlb2ltWjhZdnh3a3VsTjNmQ2JDT1ppdi1PUW12Y2VsWQ?oc=5",
+    "publisher": "Ufficio Stampa della Provincia autonoma di Trento",
+    "published_at": "2026-12-05T08:00:00+00:00",
+    "category": "Voyage et mobilité",
+    "agent": "voyage_mobilite",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:53.692883+00:00"
+  },
+  {
     "id": "9654e34b4938644fedb62b88b1baf3e210fa5aa88338a8d3290a2d21a411d662",
     "title": "1ª Retificação - Auxiliar de Guarda-Vidas Temporário – Processo Seletivo Prazo Determinado – Abertura: Edital 002/25 - Prefeitura de Ubatuba",
     "description": "1ª Retificação - Auxiliar de Guarda-Vidas Temporário – Processo Seletivo Prazo Determinado – Abertura: Edital 002/25 Prefeitura de Ubatuba",
@@ -268,6 +328,36 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:28.311626+00:00"
+  },
+  {
+    "id": "0ac49d4df7bfcfb0050be94e213480f2aae6daa5d8761a3554ba94702822cf79",
+    "title": "Concorso Allievi Finanzieri GdF 2026: bando pubblicato da 1640 posti – Per civili e Militari - Concorsando.it",
+    "description": "Concorso Allievi Finanzieri GdF 2026: bando pubblicato da 1640 posti – Per civili e Militari Concorsando.it",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GcW1qVm91c2ViMEM5TjNuX0ZYMU5Tc05DQnVqOUp6TTd4ZXRrRHo4Wi1QYS04THlhRWZhbW5BRVAzVjBySDhMR2hXVmFrdGRHdUhKWUZ2UElaWGd1YnZMcjMxT0M5cXJmbFNYeUdWM0tBUUZuenE1LQ?oc=5",
+    "publisher": "Concorsando.it",
+    "published_at": "2026-12-04T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454951+00:00"
+  },
+  {
+    "id": "1afc3350bc763846fc736442e27d4c4ffbce94591b1ed6a220f253d2be95a491",
+    "title": "Cultura Cresce 2027, bando Invitalia: fino all'80% al Sud - Incentivimpresa",
+    "description": "Cultura Cresce 2027, bando Invitalia: fino all'80% al Sud Incentivimpresa",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3FjdVFqcWhtWGtXeXY4bzdBNEpqSHdTbGhpM01oN05uRE1sSVdXQldsQjVOZmUxUk41ZG1Vc2JwRGhjU2gyeVZORk5QQXFjYjRXSG95bkxINHBoYVBjV2thc01hMlpZSU9iZmdEam1Gdzd0dXhsc2VBZXF5eGxLRUpMVVV5V2cyanVmczROTXZwQkZ2ZzA1QW9n?oc=5",
+    "publisher": "Incentivimpresa",
+    "published_at": "2026-12-04T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455246+00:00"
   },
   {
     "id": "1d9d261943a1cb2a5ffcf38eaed891bb12148b1f9a0970fdbde1452f155f95ce",
@@ -375,6 +465,21 @@
     "first_seen": "2026-12-06T22:21:21.625061+00:00"
   },
   {
+    "id": "a18bc6498c5a2f79a3ea7a4add9dfccb3c103cb44e26989f2ad3d176d1f8513d",
+    "title": "Lavoratori stranieri, formazione all’estero: online la nuova dashboard sui programmi di ingresso fuori quota - Stranieri in Italia",
+    "description": "Lavoratori stranieri, formazione all’estero: online la nuova dashboard sui programmi di ingresso fuori quota Stranieri in Italia",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQzFscUhIYW43OTllc1o1M3RyaWlfTmRUaGRHeWVvcjJkSHBTc0l5NUNHeDlJMFRjSEtBOHRCWmFJd0ZMVVIxaEdDNmVIdXJnQ0NDOU9mZjhmaHJFNndhMlBZQklWblZDNFJNQVZiUzZhblpLcEIxVGRHU2dnejhxNjhJNzdGTndtR0VQeUVGZjFNWmI0S0RIM3QtVkxJUTJsNmpUVHduZHQ1X1hCek1RQU0xdm9pZ3RhcjdtZllOQU1oWTQ4SVhRR3hOVl9JS1JsZkJoajYtRkFOWllrSnc?oc=5",
+    "publisher": "Stranieri in Italia",
+    "published_at": "2026-12-03T10:39:52+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.093308+00:00"
+  },
+  {
     "id": "75f78357ed8dc7179a90e76ca0e2ac4cc918120139429426a3ab4d17ddeebb69",
     "title": "La Justicia declara nulo el despido de 41 trabajadores del Hotel Magec Park de Puerto de la Cruz - Atlántico Hoy",
     "description": "La Justicia declara nulo el despido de 41 trabajadores del Hotel Magec Park de Puerto de la Cruz Atlántico Hoy",
@@ -388,6 +493,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:20.977056+00:00"
+  },
+  {
+    "id": "0d9ddb9de68b0f7a47ee75cb8f1cf88322b23401709d72f642986da585c8ff7f",
+    "title": "Concorso Infermieri Veneto Azienda Zero 2026: 792 posti in arrivo a tempo indeterminato, delibera approvata - Concorsando.it",
+    "description": "Concorso Infermieri Veneto Azienda Zero 2026: 792 posti in arrivo a tempo indeterminato, delibera approvata Concorsando.it",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDZGRXV6Z0ZfRGI4OVMwdERpQTROSXJHMC1ZUnZjazJhU0MtSEx0NTJLaFFOQm1LaWRsMWdwc1ROYl93T2JlUGkxREwtUFNTZHB0ZmExTVREeE5XUm1DN0lrY2NHRkEwRW5qdnNyNFRFNnZ3azJtbmd4dmZoLWRSQzNSVQ?oc=5",
+    "publisher": "Concorsando.it",
+    "published_at": "2026-12-03T08:43:01+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455596+00:00"
   },
   {
     "id": "3f1ebdbf3d64a89a801cf76f0fdf410ba40f6eea0c03cd6dd622ad068b7de40e",
@@ -435,6 +555,21 @@
     "first_seen": "2026-12-06T22:21:22.948839+00:00"
   },
   {
+    "id": "8aad6bfe393d548768738530312be268988600374a65ecfc705be1529db63ef9",
+    "title": "1°Bando | Tirocini curricolari Comune di Trento 2027 - Trento Giovani",
+    "description": "1°Bando | Tirocini curricolari Comune di Trento 2027 Trento Giovani",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHliLTdOWURZRTQ5aFNhRlp3eEJnTnZXaFlFV01tUVBSSjhwUTVmdjBaVkNWOGRrUnAtUmFBdElfZTFHQ3N6MTRRSjhucnRVYzBQYmpucXlvaVp5S2xwaGdjcG9yWmlnR19EUnlieXo3d3BsSVU0dWkwNTRITXh3a1pscjQwTkF5V01mazlOSVZ0VmpDcjRnUldiQzJqWlNZeTZn?oc=5",
+    "publisher": "Trento Giovani",
+    "published_at": "2026-12-03T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454618+00:00"
+  },
+  {
     "id": "7b472ec04fc9672918108f268dd32aa26bc762a44499935814a2d6a6151ce153",
     "title": "Spain Announces New Hiring Rules and 88,000 Work Visa Slots for Foreign Workers - Yen News",
     "description": "Spain Announces New Hiring Rules and 88,000 Work Visa Slots for Foreign Workers Yen News",
@@ -480,6 +615,21 @@
     "first_seen": "2026-12-06T22:21:28.311117+00:00"
   },
   {
+    "id": "bec9797fd0af572b46d066ca9305c679d44060b2f6d19f4326daba2ebacd31b6",
+    "title": "Online il bando per la partecipazione alla Thematic Week di Mantovarchitettura 2027 - Scadenza per invio abstract: 24 gennaio - https://www.unesco.it/it/",
+    "description": "Online il bando per la partecipazione alla Thematic Week di Mantovarchitettura 2027 - Scadenza per invio abstract: 24 gennaio https://www.unesco.it/it/",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb2Nld1E2Tlh0OUpEdzI2VmZPZ1hfc2hXcmFJb0xUWUhVeWp1SjV2S3UyNHplTzR0NXEwYUlkczdwbFluTEoxR1RDNWxkaHA2dmt0cE1rVFJYT19RTnpLWnV5bFAwblRYUW1qYk5mZ2hENktYWVdSVjF1cGJCMXFwaEF2WHQ2aU1zWXdNSER6aXJkTENuOS1VZWZtY0Nibm1zQkxZMHVfOVZ6R0xMTzNLSDBYcHo4b3l2dlRmOVV5VkxOVHlsRUlWUm1STDRFMHZ4SktvMk1wc1I4QTR3OXQxSVZRcnBlRXVO?oc=5",
+    "publisher": "https://www.unesco.it/it/",
+    "published_at": "2026-12-02T14:31:57+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454685+00:00"
+  },
+  {
     "id": "fc9635e92d7ed5ecf19c995eb4a96c0d3c1ac2df1e928f28143d563af90f29d2",
     "title": "02.12.2026 EDITAL DE DESCLASSIFICAÇÃO POR MOTIVO DE COMPARECIMENTO PARA FINS DE EXAMES MEDICOS ADMISSIONAIS NO PRAZO ESTABELECIDO NO EDITAL DE CONVOCAÇÃO PROCESSO SELETIVO 01/2025 - Prefeitura de Cubatão",
     "description": "02.12.2026 EDITAL DE DESCLASSIFICAÇÃO POR MOTIVO DE COMPARECIMENTO PARA FINS DE EXAMES MEDICOS ADMISSIONAIS NO PRAZO ESTABELECIDO NO EDITAL DE CONVOCAÇÃO PROCESSO SELETIVO 01/2025 Prefeitura de Cubatão",
@@ -523,6 +673,36 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:15.159409+00:00"
+  },
+  {
+    "id": "330e760b12ca8caa18f8f046a97565c1c2eed4abe650260b4827923e0fd9bbce",
+    "title": "Nuovo concorso docenti, abilitazione entro il 31 dicembre 2026? La scadenza potrebbe slittare. Pillole di Question Time - Orizzonte Scuola Notizie",
+    "description": "Nuovo concorso docenti, abilitazione entro il 31 dicembre 2026? La scadenza potrebbe slittare. Pillole di Question Time Orizzonte Scuola Notizie",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWDlOWmN4MXRSX1huUTdINUpPNWROcS1RbWY2RmJSdEFCakVxUlRKVDJqWlktUGYzckNYYVUzWi1ZQ1VsQ2xET1VHckxBbW9OTndoeUROdzBJbXczSFNVNnl2aDE5Z1EwUXV4WnR4Zm95bXkxNEtrcVdOSlFvZEg2NUhRN1NuMWN0eGc2RGZrb296RUVZam1qT1dHMi1jcnJ2dDFNM09JdVJEOThtY3FiVVVzakFjVUNvYjE3TTM4MmwtYlNmVzRINE8yWloweG84Q1VUOHA1a1pXX0FvMzU1QnpR?oc=5",
+    "publisher": "Orizzonte Scuola Notizie",
+    "published_at": "2026-12-02T11:24:49+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455304+00:00"
+  },
+  {
+    "id": "c0ba710646b1329ef660bd67215fe63128f9abc841db90ad684637fb600c0455",
+    "title": "Piano Casa, a giorni il bando per il recupero degli alloggi di edilizia residenziale pubblica - Edilportale",
+    "description": "Piano Casa, a giorni il bando per il recupero degli alloggi di edilizia residenziale pubblica Edilportale",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHVsRWhIZE9HeDRULXJuaGZUMnZ2bTFva0FrdjVza1ZMc21wcno1VzBRSE4zVHA1NlM1M21qSFVtc1lSWFVFdEpkTUI3WERBU3NNM2plUWVXN1BadnBUekd0OWlNYlRDY19Ja0FYWHdVUWVhaUxCV1RlSWpXWVpRQUhOYmlhWDdWcnZ1aG50Ym1FeTU2M3pfWkFIVXJ2bW5nMzV2MFppQm9DR3NnQ0hxMDlnOFdQZ9IBuwFBVV95cUxQd3cxV3JoNVhJRFpPWVM2VnFOcE1jT2ktNl9pVklVbDRQalhHdVZfaDJGOThqZldraEtNQ2RCR2xmR3FyRTY2MzFKaWVKX0hxYm4xVEYzbWstQnNzNjVBT1lSd0JPZEFxUHppVTBvOUhoMmxLRVpsZUpyOWZIUmJjNzRZVFZwV1Q5Y0tJcUx0U0lqXzczV21LOHM5VmpGTlhZNXlaVlpDcjBjNzE0TTJfTFlBeXVCbmJYQU9v?oc=5",
+    "publisher": "Edilportale",
+    "published_at": "2026-12-02T11:07:51+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454368+00:00"
   },
   {
     "id": "b5c6e401e3d29c1b1fb9fe3cde8e4fdfff2983e3a69d620a433b313002caef68",
@@ -615,6 +795,21 @@
     "first_seen": "2026-12-06T22:21:34.284256+00:00"
   },
   {
+    "id": "14f6f0e645369daa05ec2be54c7c715086f4f9746e01cb9bb60bc063f95dc761",
+    "title": "«Energia allo sviluppo»: scadenza prorogata e finanziamenti per i veicoli - Comune di Riva del Garda",
+    "description": "«Energia allo sviluppo»: scadenza prorogata e finanziamenti per i veicoli Comune di Riva del Garda",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUN4T2FQbHNkbHFJZktmbzRWajMyRVV2X2VGTUhZRUNVUFdjTEpfM3ZPS3pDYVZfVVFhUjhJZnprRHZEUng5Nm1abjBlRmt6VDkzMndQel9RcDBnZkpQc3hlNnMzT2lsMnpId3RZUVpESnhxcldhdXAxRFlJenZ6QUprWUdzNE1EcVFIQ2xsQy1lbGhGdEhxZUprZ0tOWXJCQ0Y0cEp4QkZndlEtV2RaMnh0ekpROXFsaERid0NPbUU?oc=5",
+    "publisher": "Comune di Riva del Garda",
+    "published_at": "2026-12-01T23:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454222+00:00"
+  },
+  {
     "id": "3ed67559a49307a46b8222685a951997546ce3a6f09ad5b7f38b730330fac11a",
     "title": "Territori di Mutualità. Educazione finanziaria. ITASolidale ETS apre le candidature per 4 progetti - LaMiaFinanza",
     "description": "Territori di Mutualità. Educazione finanziaria. ITASolidale ETS apre le candidature per 4 progetti LaMiaFinanza",
@@ -628,6 +823,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:26.475256+00:00"
+  },
+  {
+    "id": "a0aca06f50387189cce430c441917373dfed4d4a154d1d4b8c2fab63ee542946",
+    "title": "Terza edizione del Bando vEIColo: online gli esiti della seconda scadenza - Cassa Depositi e Prestiti",
+    "description": "Terza edizione del Bando vEIColo: online gli esiti della seconda scadenza Cassa Depositi e Prestiti",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzJpb1FveFFkSEFvdzJuLXJRZHVoWUYtclVoYnFSM3oxdEtsUmUycFNEdUlMR19HZ0dpaFh3VWJOYTBmdWxBLW5oaWU2c250YTVNckVyQXdDRG5lNkpRQ1FFajJmaFVFWmtBdWE0X25IbmZmMU5reVN0VjcxM050emVYXzF3UXdqUi01cmxTYTdUX0d5VTJieWM1SlhDbHZTQkZwX19VWFRGQQ?oc=5",
+    "publisher": "Cassa Depositi e Prestiti",
+    "published_at": "2026-12-01T16:35:15+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455543+00:00"
   },
   {
     "id": "e39909b6563fb2c62cabc75fc2d3659a8eca40d5ef4d6d227e53b01f2fb7e423",
@@ -645,6 +855,36 @@
     "first_seen": "2026-12-06T22:21:28.310418+00:00"
   },
   {
+    "id": "fefb4863ed0d019927cfd8d895f8fa6554efd8443e57de6fe372f2dcdc4b254a",
+    "title": "Bando \"Energia allo Sviluppo\": scadenza al 30 gennaio 2027 e apertura ai finanziamenti per i veicoli - Ufficio Stampa della Provincia autonoma di Trento",
+    "description": "Bando \"Energia allo Sviluppo\": scadenza al 30 gennaio 2027 e apertura ai finanziamenti per i veicoli Ufficio Stampa della Provincia autonoma di Trento",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEhjQ0ZJXzRXcl81dHR4dzhLUjNpSlhfRk51a18tcmZYQVlTdk5WWWpXLWp1MHhuS2lya2VoLU1Xd3dWSlVCLWp6UlZSdXZtalJRRVRzMnhKak1tRWtOZ0E1ZzBDR1lqX3ZjQ09nQXpLSVlJVEhWckNCWFR4WWx0VnRWVjlTdnNBQmVUNVFiU0NWX0VTTjZCenN6UlZsRFA5WmlEemFQaV95ZXVVWmI4R3ZVT19KVlk3UWNSSkVmd3FjMzdtVGg5NHVkajNIN01nX0tpR0ViYXZ3NmNUOE80VlJKcy0?oc=5",
+    "publisher": "Ufficio Stampa della Provincia autonoma di Trento",
+    "published_at": "2026-12-01T15:17:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454294+00:00"
+  },
+  {
+    "id": "ee5781bff895c00f2412685ff8556747825c277f96fd4d925bccba2d4ae4cf03",
+    "title": "Assunzioni agevolate in agricoltura, dal 1° dicembre incentivi solo con offerta pubblicata su Siisl - OmniTrattore.it",
+    "description": "Assunzioni agevolate in agricoltura, dal 1° dicembre incentivi solo con offerta pubblicata su Siisl OmniTrattore.it",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTUI4S3FnemdKbWVWZVFpSkNuVTdqakZFT1FjMnhkRUs0RVFsaFlBa0xTLXBvaFpXemNRaEhTUTJaWkNCY0ZyNlBpZWtnbnJZcjJVQzBvUXRPWW9OVjNFaEg2c2RuQ3VGYVM2VTZGRWlYWUYzTk5QMjdyQzhUTWI2d2xzOEVaUFlxZG0w?oc=5",
+    "publisher": "OmniTrattore.it",
+    "published_at": "2026-12-01T12:53:46+00:00",
+    "category": "Agriculture et travail saisonnier",
+    "agent": "agriculture_saisonnier",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:09.852113+00:00"
+  },
+  {
     "id": "e8973d42dece3279332242dd73ad1b7ae81d994ef976d9a54486be6fea4a8679",
     "title": "Trabalhadores temporários iniciam atividades na Sesurb para reforçar limpeza na temporada - Município de Praia Grande",
     "description": "Trabalhadores temporários iniciam atividades na Sesurb para reforçar limpeza na temporada Município de Praia Grande",
@@ -658,6 +898,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:21.625471+00:00"
+  },
+  {
+    "id": "b4ecb376fe12ee5b5ef3610bf4363c887c79957a1907576e231b0cfa0c5ffed9",
+    "title": "Terza edizione del Bando vEIColo: online gli esiti della seconda scadenza - Fondazione Cariplo",
+    "description": "Terza edizione del Bando vEIColo: online gli esiti della seconda scadenza Fondazione Cariplo",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFVDT1V6cXU3OU53R2prUXdUZWNxOXM5RTluMEZhS2VEeGdQNkxLcGZxQkJhS1lVSnZuSXNWZndtUXRaV2hqZnJ0elFLTzA5RnVqMFhIakJ1ekJTVjZBTlBuZFFreHk0SEVPcU95Zl93N01jQXV3TnNXX3V2MEtqVktMM2dvbUlXVmF5UkNSdEIwSzNTVkxSS1ZscVNoYWRIanZ3cldoLXZZdw?oc=5",
+    "publisher": "Fondazione Cariplo",
+    "published_at": "2026-12-01T10:37:24+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454514+00:00"
   },
   {
     "id": "f3eeb799df0f8ae097ca332d6d5f2ff419747acd686c9ec8944b117903f70eae",
@@ -750,6 +1005,21 @@
     "first_seen": "2026-12-06T22:22:38.716417+00:00"
   },
   {
+    "id": "bbefb6b3771fac38db65028864ec6a27efc945afb196862d24efe679b1aa9387",
+    "title": "Bando CRUI per 22 tirocini curriculari al Quirinale - scadenza domande 9/12/2026 - Informagiovani Parma",
+    "description": "Bando CRUI per 22 tirocini curriculari al Quirinale - scadenza domande 9/12/2026 Informagiovani Parma",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY0hiSDV5V1Q4N1diY29jRjJ1TmdHZy1KMUVXNUozTzVxTlI3bHZMczNBdjJPSmRISzhQdThtQ1I4ZzVPX1VWay15aDFqU3N1dVdEU3NPZVByaUVZNkc2RXdHVnFaT2RQbThOQWc5aHNoWXlQNXNLNXgwMmVqajRnNi1Va3lib19SXzNtV3NBVk41el83TVl1WmtSSUlTdkVQenl4N054T2xFUXlHZ1hiTXZsRFN6VzhtZzMySHpfNkNPMk5McU5ieFgyWWJfLXZjSGhObjJ4cFdSSXF3OVZvbU8tMXZxcWhK?oc=5",
+    "publisher": "Informagiovani Parma",
+    "published_at": "2026-11-30T09:39:37+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455133+00:00"
+  },
+  {
     "id": "b019c72bc6f8b679d734b4a5248459576119ed4b81b586b5324069b2d82bb64b",
     "title": "Green Card por empleo: qué cambios propone el Departamento de Trabajo para el trámite PERM - Clarin.com",
     "description": "Green Card por empleo: qué cambios propone el Departamento de Trabajo para el trámite PERM Clarin.com",
@@ -793,6 +1063,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:22:38.716503+00:00"
+  },
+  {
+    "id": "6871d39a5f6b25750d22141b732ffaf1f095546fe787255f2c171d8383ce7c40",
+    "title": "Culture Moves Europe: programma di mobilità lavorativa in Europa per artisti - Scambieuropei",
+    "description": "Culture Moves Europe: programma di mobilità lavorativa in Europa per artisti Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEhnMXVVLXNEenRUbnhtSXdpemZ0bnhycDM3ZFc1OWl0aHlsQzVNTVNCVzZOdHgyVl93X3ZYVHVGWGdrUlBXR2x4QWdZS09hMG1TdlhRZm13WmdyNlJtMHRreEJpcjZqTTJtSzVZeUlCWE5YOFpqM1dZdE54SEd2UW04bjFQdw?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "category": "Voyage et mobilité",
+    "agent": "voyage_mobilite",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:53.693119+00:00"
   },
   {
     "id": "2be1f34248f579922d661c467e484c4d8343c85175610b231cbfefaf1e5cc1c7",
@@ -853,6 +1138,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:25.947786+00:00"
+  },
+  {
+    "id": "b80c3715a47043d3371ba5bed1db02f7601d38542b1b0ebc67e530ac7d17e8b7",
+    "title": "Otto per mille, bando Cultura e Scienza: la scadenza e i requisiti - Sky TG24",
+    "description": "Otto per mille, bando Cultura e Scienza: la scadenza e i requisiti Sky TG24",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmtlUndMdDBwMWRuMkFWX2hBbUtCTW1pVl8zR0tFQzZTSkZpczZCNG8zSnhzS05zbXhSMjZkWXI3NU9jUHlENDM4U2t3NkFQRW1JLW1VNmpNQm9aWlg2RW9YVWtpQmV4TmZfVDl4QTJFczJqUHJLc2FxOERBNDVWZzBnRXpiOGtTTllOQWNweURUSV9XQjBLS00wQQ?oc=5",
+    "publisher": "Sky TG24",
+    "published_at": "2026-11-28T05:51:22+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454884+00:00"
   },
   {
     "id": "9b59ce48b655da7957a4f798a9d6cf7fcd83199bf7ec779fb54d1dc4df0d672f",
@@ -928,6 +1228,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:26.475540+00:00"
+  },
+  {
+    "id": "09aac011ba8960ab056835e9c974dcb0e2c280c975039b806efe2e96cf57f447",
+    "title": "Voucher percorsi studio all'estero in paesi UE o Regno Unito a.s. 2027/2028 FSE+ - Provincia autonoma di Trento",
+    "description": "Voucher percorsi studio all'estero in paesi UE o Regno Unito a.s. 2027/2028 FSE+ Provincia autonoma di Trento",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZU1QbmhVTW9xTlBiU1pabWpveHhuZUNOc3l6TEFmcHpRZTNkYVFOQVNKa3JSckVRRF83b3JZN2VyUzdnUDYtY09NR0FXQkk4VEZPd2dvZHVSSUptSXdnNTVBWWx6aTdBWHh5bDNGZ2RQWDRNaERUR2Q0VDRncXpMdmlSYVFtcUNyY2o1bWNHLS1GajZta29DWHRHajZHRUx0RHlRZmFyOXUyQVU0LS1fc1pMTVFWQQ?oc=5",
+    "publisher": "Provincia autonoma di Trento",
+    "published_at": "2026-11-26T15:31:52+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308045+00:00"
   },
   {
     "id": "e364817f7d870ffadafff2a6bc44e259b53d850ca359168b950b34779a185441",
@@ -1035,6 +1350,21 @@
     "first_seen": "2026-12-06T22:21:28.312269+00:00"
   },
   {
+    "id": "4676c3744cc9498ad2157d5cc49bdd2097e89af8b028e76715fb890abf5cff42",
+    "title": "Randstad cerca 4.000 lavoratori per Natale: opportunità in Gdo, logistica e ristorazione - Industria Italiana",
+    "description": "Randstad cerca 4.000 lavoratori per Natale: opportunità in Gdo, logistica e ristorazione Industria Italiana",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMk9VdkpHcG9XUVh4SmZ4dlp4c2JJRHcyZlBHMjhHZWxhVnJ2Y3pOZG1lX211RHNvWmxQd3dUN25FbFhyOWRRdVo5bGVidUZaOGJfWThMUzdPdjhkbzdVeWdjaWJ1WW5pOEhKZGhGamJrTmFlZnRxc0dNelVTRXlMbzVUQ0tvNlFmWDZQTnQzeUNpbzFVWWRr?oc=5",
+    "publisher": "Industria Italiana",
+    "published_at": "2026-11-25T08:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.548783+00:00"
+  },
+  {
     "id": "274c7e64f54538509a92a091cb8a130321e44124b89d79e5ba6fe6a2472bdba6",
     "title": "VIDEO | Ministerio de Trabajo anuncia empleos en Canadá con visas de hasta un año - elsalvador.com",
     "description": "VIDEO | Ministerio de Trabajo anuncia empleos en Canadá con visas de hasta un año elsalvador.com",
@@ -1110,6 +1440,51 @@
     "first_seen": "2026-12-06T22:21:20.977640+00:00"
   },
   {
+    "id": "62ce9fa6fdf070b1d7d50f3925cb3b449c3cc97d44f048f89835f12bd96160ce",
+    "title": "Borse di studio Bogliasco 2027 per artisti presso il Centro Studi Ligure per 1 mese - Scambieuropei",
+    "description": "Borse di studio Bogliasco 2027 per artisti presso il Centro Studi Ligure per 1 mese Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MU3hFekE4YnNYZmF0b3JCWUpkdUlRZmxqV0h2VExRbFFPRTZvQ2N5cXgyV1ctSzF1QXpiNHdpZG1VZ1B5d1RUR2pGX0g0YUkyVjdkS1JudG1ZTERyWDRfa0hyRXh4RUwwemt0Q3ZtVQ?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-11-24T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308449+00:00"
+  },
+  {
+    "id": "04f05c1af28e31921715e6e14fe3db0a9bf2e8306fbb38d8c81e60bc1012e63a",
+    "title": "59ª Premio Paganini, prorogata al 10 dicembre la scadenza del Bando - Il Giornale della Musica",
+    "description": "59ª Premio Paganini, prorogata al 10 dicembre la scadenza del Bando Il Giornale della Musica",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGFkQWpjMXZJbDk3YndsMkthOXAzMHhmX1hjTFhOd3pyRy11cHJUazFMcVQ0UF9JV3A1OGFzSzlHR0RKNGlsZVRCdktjOXYzaUtkVzBhb0JPMzJXYzhnNFNWVjVneWc0cVRpNWlUdENSSmxYdUhMR2ZuMDgwNE1QbTVPblRMRW13ZVNrN1hIUkd5ei1zZWdYbmFYTjk0OWJPU25pNC1WSVFBaGFrbnA0RFBR?oc=5",
+    "publisher": "Il Giornale della Musica",
+    "published_at": "2026-11-24T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455706+00:00"
+  },
+  {
+    "id": "90a6176621ecd6a5daeecab7a51afda29c89f979aa1f3b6a2dbd2acc4fdbde13",
+    "title": "Concorso ASL Roma 3 Assistenti Amministrativi 2026 da 131 posti: 12.805 candidati e nomina della commissione - Concorsando.it",
+    "description": "Concorso ASL Roma 3 Assistenti Amministrativi 2026 da 131 posti: 12.805 candidati e nomina della commissione Concorsando.it",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHlpdjl5WFljUzhpM0MzTE11bDR4TWpDYm5QbkNPT1NzZFNMWDBGa2dRdUI1NEM4QWNJT3FVckZqRnM5T0dhMUVUMVBwZy1rMkFTSXdXbzRPMEpacHZtcEM0bGJfVnJkQ2lrbEZIMlBsYnFQMHZWeWwzWTd0VTBIVW9SYUtweHZIMmNN?oc=5",
+    "publisher": "Concorsando.it",
+    "published_at": "2026-11-24T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.456120+00:00"
+  },
+  {
     "id": "840037790d3091bb1276f9908817221ec20a7d7653bcb5aab80fd9b3db89727c",
     "title": "Romania: New Unified Work Permit System and Online System Implemented - Fragomen",
     "description": "Romania: New Unified Work Permit System and Online System Implemented Fragomen",
@@ -1153,6 +1528,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:26.475852+00:00"
+  },
+  {
+    "id": "718af6af0084d1c2eb35c8621e325b6273c94cc52c03a932d161e0f6cfcc1c5d",
+    "title": "Calendario colloqui selezioni Bando Servizio Civile Ambientale - CSV Lazio",
+    "description": "Calendario colloqui selezioni Bando Servizio Civile Ambientale CSV Lazio",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlRBTjkwZDhVNUFuTXcxNkVnOFZJRy1uQ3pHekd4SHVMNTJRMEtFVUp1UGdQOEE1TlJ2aUdJeFpZQmFYS3lGM3hRNk9HVDc3UlRPVDVQY3paSE1sajY3TzlDTkNJaDZublpwbzF0cExHU0FPVnJvLXg1MnAyWXFSMDVTanJpbWRSX0hYeXJ1dmVWUnN0TEZZWHl3?oc=5",
+    "publisher": "CSV Lazio",
+    "published_at": "2026-11-23T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.456011+00:00"
   },
   {
     "id": "79702b1f2b4ed44a435fa9060f038f6629e71a714a6a21e9089e76d5a3d54774",
@@ -1290,6 +1680,51 @@
     "first_seen": "2026-12-06T22:21:33.711448+00:00"
   },
   {
+    "id": "03e1a7b5639e0f277e4dcb8524ad81de55f4e4bc492c52ed7994325383178b79",
+    "title": "DECRETO FLUSSI: 9 MOTIVI PER CUI UN DATORE DI LAVORO PUÒ ESSERE ESCLUSO DAL CLICK DAY O NON OTTENERE IL NULLA OSTA - GLOBOMEDIA - GAMALIEL NIYONSABA",
+    "description": "DECRETO FLUSSI: 9 MOTIVI PER CUI UN DATORE DI LAVORO PUÒ ESSERE ESCLUSO DAL CLICK DAY O NON OTTENERE IL NULLA OSTA GLOBOMEDIA - GAMALIEL NIYONSABA",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQnFRM2czNEdTUHNoaDFHa3R5X011RUtwWTB1Mldmb2JmRk9IVUx4ZDJvVUZwc3VFejlqdFhtUDNNTkQ4ei00TC02eEw3YllaSDJwVjZRc2tJdWg0OVhIZkxFQm90aVZiZktRdER5VEE5WDFGbE04NmgxU09Dcmx0ZHVQeDQ4RElFeDljY25rdjRTRGdkbWFXTE4zLTBHRGxzOXd0UlU4MTVaSmN0NjkwT2ZZRkJtSWI4Y01oZWNXWW5vcy1UVVRrd3VCQUg0THp0MEt0UUtZaDY0T0pwTm5N0gHkAUFVX3lxTE1CVF9aUlloYWFZNmhrOWxYbmlqTFNiUG1rVF9SVl9zQzFVS3RFRlpNeFVmd0h0UldlUlBkTjdGTXpxUVlEem1XNDEzV1U4RGUtZkZSbGJlXzc5Qy1TU0xidXl5RzJaamVqMEtGOEhuSjNvOFNITHN1dnFlYnJxZWRsTnlKaHRVNU02d21vLTJ2OEZBNXVxUWJoQTFjZmhhSEhQR0RQZmJ5QWlLUFl5ZHlCd2RVOHIyZXhqNk4zTHU2VXFoZ0M4MG1QZlBlWVJmNG1DRWdZTDYzQzYzWXpoY0I4R2Z6Ug?oc=5",
+    "publisher": "GLOBOMEDIA - GAMALIEL NIYONSABA",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.093595+00:00"
+  },
+  {
+    "id": "e430a9148e647524d9de46bb001cb5d26f4e8591a90fb1496bbdf9b09a4989d9",
+    "title": "Erasmus+ 2027 da 5,3 miliardi: come cambia la borsa per studio e tirocinio - EduNews24",
+    "description": "Erasmus+ 2027 da 5,3 miliardi: come cambia la borsa per studio e tirocinio EduNews24",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWMyNDhEYk9fUjZiSnJ4YmdGZkIzazVNWFhqZVJJTURsY0praURDVUNWcURkT3l3aGNlQ0VLSnJpU0dfWndZVkZ3MHVjb3poeFRqd3hLN2JZSkpiR196Zk1ISGpsZml0UWhlOUJlNTQ1d00zTW50SWN0MkZjcHoycUdVOG1TUHBfMDhtRkpzaFNuRmNiZjhUOUJxSXBfWkJWUnFoa1F0UdIBrAFBVV95cUxPQ2VuaWhRTXZkTFlCazRZS2puZTNvMnVTVE1WRkE4WUVGRzN2aUhOU3lPdmdJY001QkROSk5GNkdPckRKcm11N1JhdGl1WVROZEoxQllzMG1JSTJVR0QzS2JvWFpTT2llZjhpMnlycmF1ck1IMktZMHEyY2pnUTE2cjVmbnFiZ0tfZERPaHpQN2JlanhsYXMxc2FIVE04NTRGd09TMml3RTZPWWhv?oc=5",
+    "publisher": "EduNews24",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308156+00:00"
+  },
+  {
+    "id": "6c7ec5816de58908f194d8eb234b4afcd753193cff9cfd6d69c1154742342389",
+    "title": "Borse di Studio Fulbright per laureati Italiani per Master e Ph.D negli USA - Scambieuropei",
+    "description": "Borse di Studio Fulbright per laureati Italiani per Master e Ph.D negli USA Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkt3TWtvb2s3T1RFajM1cEVMdlJIdy11elRRWXp0ZlpnTllsUThNc0pMUkJHRjlSUm94d042NzRmU1ctRFJiSExJTXlVUHdTaTljVTdPUW5HVVRydFYyZjNOVUxGcVJGN1J2Nkc3enFyQ25NTXI4MWk1c3BvWEtNV1JWOGk?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308556+00:00"
+  },
+  {
     "id": "9e1bbc29d83f9ca42747add123b9273e482c21a9df2285e57b93c54afcb75908",
     "title": "Home Secretary's landmark immigration reforms clear latest hurdle",
     "description": "The Immigration and Asylum Bill has passed its third reading in the House of Commons.",
@@ -1378,6 +1813,51 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:22:38.716585+00:00"
+  },
+  {
+    "id": "c9b3e4ca06aecaddc5dc92d98e9ce41ec65d6698c47baeed9e2a605a9236ed70",
+    "title": "Lavorare in Svizzera – Offerte e come trovare lavoro - Concorsando.it",
+    "description": "Lavorare in Svizzera – Offerte e come trovare lavoro Concorsando.it",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtMUdSWm95YjlkZmxlN0w0LVIwTm4zZ2xEZnE3X05zbmdPdV9OOFhhWFNPN3JlR2VCQzJ0QWw2TWZ3QTQ1eDBhbS1kUGJacUhLWXlfN0F4cHRaWkFVSHFKV2hVMnlhTVFZZkE?oc=5",
+    "publisher": "Concorsando.it",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.093466+00:00"
+  },
+  {
+    "id": "cde0c18b5626d83e43dc65111200ddbb04f67b165aa1c6c57e791b582990b1c6",
+    "title": "Borse di studio della Banca d’Italia per studiare all’estero per laureati e laureate - Scambieuropei",
+    "description": "Borse di studio della Banca d’Italia per studiare all’estero per laureati e laureate Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sWEhIV3Z4ZGVBenMxMGlkUEwxYmNfWlJQV0FES2tDWmZsak9SOFZxa3VWRURkdjFweFlYOEdaa3E5QV9oLXk5TTFMQjZFdE55M1FkbTVWdDM4c2FPbGVVcEY0cHE5c21l?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308395+00:00"
+  },
+  {
+    "id": "887496e7af00953835935e558dc03abf3e9e86adc7ca43f6ee79715a028f0683",
+    "title": "Borse di studio Banca d’Italia Stringher, Mortara, Menichella, 33mila euro, Bando 2026 - Ti Consiglio",
+    "description": "Borse di studio Banca d’Italia Stringher, Mortara, Menichella, 33mila euro, Bando 2026 Ti Consiglio",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTNNT2lWV2NZQm1GMllWRnpwMDkxbXVsdFB1REJ1N2x1dkx1ZGpVTXlyXzdEb1pvWEhiZE10bkpBb2dLWTdwOFd1dnE3T3l1T0VCRE11aDN1NTZwNzN0a3VIUGpjbFlEYXV4VFpqNDQ5TE50VnRyN3ZmY3hMcnVGYzE0ZTBUeWtOY2d6eks3TTdLUFpUcHlzSHJ3?oc=5",
+    "publisher": "Ti Consiglio",
+    "published_at": "2026-11-17T10:55:46+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.310277+00:00"
   },
   {
     "id": "543b109292f876da89cba08cfe3e6a554ff9e0bc59ef7353f4f199b65b6c2caf",
@@ -1513,6 +1993,51 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:22:38.717622+00:00"
+  },
+  {
+    "id": "a2af6b6a4ca54d971c8b9584a3177947ba0ffeab3127078721bf4b617c0ca2f6",
+    "title": "Renault ridisegna la forza lavoro in Francia: 2.000 assunzioni in fabbrica e 1.000 uscite tra gli impiegati - Il Messaggero - Motori",
+    "description": "Renault ridisegna la forza lavoro in Francia: 2.000 assunzioni in fabbrica e 1.000 uscite tra gli impiegati Il Messaggero - Motori",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM1JGMkhDVVJGZnN4T2w3MWhON1RJdHB1LVRsd3U4WlVvdm40cEliWUNIaU84RmNBMm9reUh5ZWxCYV91VVJxdXoxa1YyTkJpVXQxTTlsNjQ4cXdXREFOQUlJWnBiOHhqcnYyLVRkb25haTh3RGhwTjBSWnR0QkZidEZIVjRvMUtxaXdqcGZsOGFNNUxOczhub3JKbUFMbjQ3R0kzeXVBaE5tbFIwcmo5c0hWeUM3eVNWT1U0Vm9pbEx6SlEyY3FJY0FhZVEtYVJIdWI5d2hMemRLRU9WU0ZZdkN6bldfRUFib0daMjQ2eXjSAe8BQVVfeXFMT1huOWxfTE8yVWZKb3lfTjVfaGR6OWp3TjFEcE9leGZlVXlkZVhRUjdPMjNLTnVQNVJOMkMtNlhHMjIxQmNUSnlFekFOUGVYVmx1OGdCZzl0ZlVlLV91THZQTmg0UkhHNDQyRjRTZlFBRlVlRHdZRUF5R25CLWpWbmpnUFdSOUVCQ25qZGF3MFZxUElqOTZ3X0diTmN2UGdhT0NWLWlFQXpQdGxsWV9Ed1dsV2JzZWVIelliUVg3WkQyVy1RV0s1MGNYSG9JWmdiM0hRYVlTRmRUT2NuMW95OWhGNWF2ZTBCRTVGaW1adFU?oc=5",
+    "publisher": "Il Messaggero - Motori",
+    "published_at": "2026-11-17T08:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549031+00:00"
+  },
+  {
+    "id": "c18f031e60bcd982f763120780802f1bf45d451bec11c8df041cafc497847d0e",
+    "title": "Estudiar en Europa - Comunidad de Madrid |",
+    "description": "Estudiar en Europa Comunidad de Madrid |",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80Z0R1Vlp0MjRoc0x4anBTdGF1ODUzUVJjMVMtNFNZUjRUT1gzc0FRcU5Jck1Ec1JWUHEyaVZtdm5RNWFoWnh4cExsUVFuVTJhaC12MVFhVDMwcGd6cDB6RjJRQnlFVWJq?oc=5",
+    "publisher": "Comunidad de Madrid |",
+    "published_at": "2026-11-17T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:28.799978+00:00"
+  },
+  {
+    "id": "e99d20a12071064692308d22855ae44c2e3ce3d1047fced0ec409187c8844a38",
+    "title": "Riqualificazione delle Fornaci Picci: prorogata al 16 dicembre la scadenza del bando per l’edificio C - Comune di Quartu Sant'Elena",
+    "description": "Riqualificazione delle Fornaci Picci: prorogata al 16 dicembre la scadenza del bando per l’edificio C Comune di Quartu Sant'Elena",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFRfSFdESEVwM21TUEhQVjh4c0Z4cElmM2F2MS1ZWmg4dDRiUWl5LTRkeENhbTRnRUZCQ1dReHZNY3hTdnhUcHo3WUFoNzdpTHVDYmtET2QxZmpIc2dNWW1UZ0VTLWtad3VZa1BCekVSNVROeFI2Mjl0RlFibE9yUkpuLUw0UlN4LUZIaVVrOEtNNll1TlI1X24xMkFKdXZBU3hoOGNEcFNCN2JqVHlOakJaZUlGQ1ZVdTV0ZzBnelVpUDVNaTFTUmVxMFAwV0Z4a1Q4aWJUOWlWeERiVC1YRnR2SjNxbzJyMVE?oc=5",
+    "publisher": "Comune di Quartu Sant'Elena",
+    "published_at": "2026-11-16T17:06:10+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455027+00:00"
   },
   {
     "id": "feef6f6d0d21c11d524f600ba3daf79a1b15c99664e0f78ce66729fa468636d9",
@@ -1680,6 +2205,21 @@
     "first_seen": "2026-12-06T22:22:38.717263+00:00"
   },
   {
+    "id": "fab35e9ba7090991a53698cd5b0e7cb3d0b6943dc2605f44263d871d8fc51c4f",
+    "title": "Città rigenerative: prorogata al 30 gennaio 2027 la scadenza del bando - Finpiemonte",
+    "description": "Città rigenerative: prorogata al 30 gennaio 2027 la scadenza del bando Finpiemonte",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkF4WkdESFJhV05RZGFFbldkVzl6VDQ5VzR5eG5Vd3pHME1qUFFPVk15TkR2bTgxOHVwWV9zZVBydFFhVW44Uk5WVE9GVnFmX2NSdkZtdW1fWW9nSGVxVWNTQ3hfemRRdEQwZWk4ZmRLeDY1VEFScTZYNDluTzdOSS12eXBvZUJYZ3hEc3dhbllXVmZCZl9aR0c1VVJYRjFhWGVZ?oc=5",
+    "publisher": "Finpiemonte",
+    "published_at": "2026-11-16T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454841+00:00"
+  },
+  {
     "id": "46edb5f0c2d89145d701ece4d80c9c37975cb339102ec43ea369c7ac1482df5f",
     "title": "Mercadona: busca trabajadores en Zamora con cuatro vacantes y contratación - Noticias de Almería y provincia",
     "description": "Mercadona: busca trabajadores en Zamora con cuatro vacantes y contratación Noticias de Almería y provincia",
@@ -1830,6 +2370,36 @@
     "first_seen": "2026-12-06T22:22:38.717503+00:00"
   },
   {
+    "id": "d27ec7a4333f835c7d1a0d3a61bb86064c681311aff466214df62382f5ad407a",
+    "title": "PROROGA SCADENZA: 28 posti disponibili per i progetti di Servizio Civile Ambientale presentati da CSV Lazio Termine ultimo: 13 novembre - CSV Lazio",
+    "description": "PROROGA SCADENZA: 28 posti disponibili per i progetti di Servizio Civile Ambientale presentati da CSV Lazio Termine ultimo: 13 novembre CSV Lazio",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVUdHM0JjSFB1U3VjQ1VXVFpYOHB2MzNJaVVURFRvVXo3RmIwWlFxMGxveTVKanlRREQwLXFfZTNROGpGQkJGSUNmOWdydnJoUW9rc1dBZ0d3V1lBbmVxaTdWMjA0ZzJsS240VVpNRzd2Yl9OYVJRZUVTdkV5bTMzZVRST1VObmhwTUk0S1FXZWotRjVtOURFMFdxR3dJblFfV3Nsdi1Zc1lBMnBZc2pldzhPSFhhZE1zYTh3?oc=5",
+    "publisher": "CSV Lazio",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.454794+00:00"
+  },
+  {
+    "id": "074208817ba7f762fcee9285d63a266ee1d5df57d68ef2a597e119b9fd0b36f6",
+    "title": "Regione Siciliana, Bando per progetti su relazioni familiari e responsabilità educative. Scadenza 25/11 - cesvmessina.org",
+    "description": "Regione Siciliana, Bando per progetti su relazioni familiari e responsabilità educative. Scadenza 25/11 cesvmessina.org",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMkl5M1BxbzNoc3dET2dCTmtFYWZMSGx2NHFjcDJObFZHblFTRU1KdGVMb0xqbnZBQlcwOVFNNkxwQVk0YTRELVFncU1mb0pPT1lXbGNaVHpwbnZfRkVtbnQwZV83MVpnU0ZDdmZaX1otYlhVY1hCWndoVVlaQlNXNFRrbnZHbEduWW54akVrcUtITnY5TTc2REdvMXpNbXd2WEd6eEk3c2VtRzRRZjd3WnhacEp4bmxfU0E1RUFISU1tUzVOVnZsSHc1Q09FNWFER184dzZPeHNydXF5aC10dlhYcw?oc=5",
+    "publisher": "cesvmessina.org",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455802+00:00"
+  },
+  {
     "id": "57f3b6b9f4100fe6687d3090e719226d1f2ea9c78abea36114d4f3e47f216bb5",
     "title": "IBM dejará de gestionar visas y tarjetas verdes en Estados Unidos para la mayoría de sus consultores - Infobae",
     "description": "IBM dejará de gestionar visas y tarjetas verdes en Estados Unidos para la mayoría de sus consultores Infobae",
@@ -1858,6 +2428,51 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:22.950224+00:00"
+  },
+  {
+    "id": "26c675012a6922a74ad08141d2a737ba1beefcae0040a2c18a188f6bf8920153",
+    "title": "Nippon Express, firmato l'accordo: 500 euro entro fine anno ai lavoratori del magazzino - IlPiacenza",
+    "description": "Nippon Express, firmato l'accordo: 500 euro entro fine anno ai lavoratori del magazzino IlPiacenza",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGZROEVFUWhIY3RHbWZ6RElFd3FWQjBSR0dKbGozLU5SOEo3RjJfNEFYTnBrMXpWRUhFQ3E2aXgyanhZT1NuV1d5emhyeGZWRXdEeHhvOUl5VF8zWlRhSTh3dS1tcVFwYmlCdG12ZmV3WG10b2l5MS1QY2ZYSGF3TzV2TW5hQk11cmZvT3E4YXhDek1LU2N2ZjF5XzRDcjUw?oc=5",
+    "publisher": "IlPiacenza",
+    "published_at": "2026-11-11T08:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549134+00:00"
+  },
+  {
+    "id": "426d4062a1ef9948a73efd93bd13f67b0f110f830b3619937af54c464eefad7f",
+    "title": "12 Borse di studio in Islanda per studenti di discipline umanistiche per 8 mesi - Scambieuropei",
+    "description": "12 Borse di studio in Islanda per studenti di discipline umanistiche per 8 mesi Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11cmxaODFSdUk1bkhfVEVnamYyTTNoSFQyV0VHVEM2Wl8wdllRams0T0ZKUzgzM0M0SnhORFJ6YkMtYlJ2TVdkNUxBbUhPd2FFQU50Y29CZ0J3QUEyV1AydVZEYXJUUW5Ea3NYdzdtRi13dw?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-11-11T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308657+00:00"
+  },
+  {
+    "id": "10a6014b3c06fff00f48e29dbc92e20d116625dedb00d3dce8fa4ece1d7d5214",
+    "title": "¿Quiere estudiar en el exterior o recibir hasta 50.000 dólares para su proyecto? Conozca estas convocatorias - Revista Semana",
+    "description": "¿Quiere estudiar en el exterior o recibir hasta 50.000 dólares para su proyecto? Conozca estas convocatorias Revista Semana",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRjZlT0I4bGlaRDR1cHUwVUI2TVc3aXFZVnl0aFZDTzVoTEdNQ0I2Zk54U1ZVQ2VkdmVUZGZuNEpiYU5pSEl5c1pWa3prVDVxc2JpMkhSNnNuekZGSlJXaVF2eUlIR0dxMzJ0dDl0eDJ3bFBDZjlyR2dFNlM2eEszWnIxTWJBQ19hczRLN09qOGc1YWZyRE9CMFNGZ0xpc183dnlFOHFIanlxLXBWcGdFMDB6MlBYcG5tX1dCSXN3Z1VaQkZJSXg1RVFla0x1czhDT2FsS0VYS3ZGRnR3ZVBWXzdjQ0Jyd0JZM1Ew0gHwAUFVX3lxTE12RmhvdWZJRWpxSDJEelFfaTZTT2NkVEhraS1YalpMbV9ZTlN2ZU1JM2N2cVYzOUU4cm1LeXVXY2Q1ZGVfTjJ0Nk1hU3VQb3RYVjBOUmRJUzFiRlNGYWFscnYyQzFXMS0yRUE0T0t5TWZFOUlfN2J1eTRRZE5GTXNTVjNmRmlRY3ladVdHZm1FRFhRcUtxWnpqVU03RUQyLWczQVdyWW8wZV91YmI4N1l1YTlFWDhYVlNSTlZNMzdqaV9IeFZkVWhvRkppU1ExMmx1QlN4NjdMQUdESkhfTnR2V181R2J1dUdvRjVfS2xjMA?oc=5",
+    "publisher": "Revista Semana",
+    "published_at": "2026-11-11T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:28.799674+00:00"
   },
   {
     "id": "be1ebec874dfcb607cd82bf35dc77e5260bf1bf3a4896bf87206c1c540f09671",
@@ -1918,6 +2533,51 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:26.476372+00:00"
+  },
+  {
+    "id": "f3277c5650945c44630617e1a08f843577a0a2e4909d9b32107ec7c047299243",
+    "title": "Lavoro e reclutamento estero: Randstad programma 1.000 nuovi inserimenti nelle imprese italiane - Lavoro Facile",
+    "description": "Lavoro e reclutamento estero: Randstad programma 1.000 nuovi inserimenti nelle imprese italiane Lavoro Facile",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanR6Z0lzTWdTSTVac2gwa1d4R3ZHY29SVDhSM2FMN1czX0F1VFZmZEJBOEJMSnVWei1wb05NVnY4Q1RTQlc1TF9CaEZScndyb1JwNzhpZjMzSjJicGlzY1VQODRBamhldGZZSGF5VjVPekN1blNVQzZSdjBWeG5KNTMwWkk0eWFiR0JUMDdFQ2x3bWxDMi1Jd2EtZzVyS0h5NTJieV9LWQ?oc=5",
+    "publisher": "Lavoro Facile",
+    "published_at": "2026-11-10T08:00:00+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.096631+00:00"
+  },
+  {
+    "id": "f6ca1b944fa311df5af0d1a619b41a4431b976ceab2071270daaca6e082cc3f5",
+    "title": "Abiertas las convocatorias de Erasmus: la UAH ofrece ayudas para estudiar en el extranjero durante el curso 2027-2028 - Universidad de Alcalá (UAH)",
+    "description": "Abiertas las convocatorias de Erasmus: la UAH ofrece ayudas para estudiar en el extranjero durante el curso 2027-2028 Universidad de Alcalá (UAH)",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOT1I0R2tRbEoxdkp5SGZMWk80VXRaSlp5aVdFZWJvRnBFb0JYbmJtZ3dVckQ4ektpOUVjd3REQXVncGtDMWJFRDd1UkN2enZ1QUhEYUlBX25RaHBiejRUbkZ2M3F4bUtZVmZzTkExamJxOTRONGVYM2dDWWs3WGRKVjRyZmpGWkhtbHp2TmdoNUhYcEpmNFRVaVdaOUIzYnhFZlJfaUthOHQyd1RqTDFxVEJXRVhKaTc3NW5pUUpEUi1XTzd1b2VNM1B3UlB6WWxNZnFYTVJoeVdmeDNUVnZjX1FIaFNGalNDTjVTX1JiTWFhbTJiX3ZGemxoWVdVeDlWY3I4cFd3cW0?oc=5",
+    "publisher": "Universidad de Alcalá (UAH)",
+    "published_at": "2026-11-10T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:28.800162+00:00"
+  },
+  {
+    "id": "39f9f607780b1136a984734c638f6d9e06a7e34faa3186e313fa989d4c572b60",
+    "title": "Servizio civile a Pratolino: proroga della scadenza del bando alle ore 14 del 13 novembre - Città Metropolitana di Firenze",
+    "description": "Servizio civile a Pratolino: proroga della scadenza del bando alle ore 14 del 13 novembre Città Metropolitana di Firenze",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWk3Y2tBTzBjcWhTZU45WEdSbElaMC1HUVRKcHVOaHRCVFBrNkxaSWlVTzJKLTJPU2swc0E2V1p4VGltc21xUFFPNXBoTGIxa0tkTHdybFRsakxIbGdBejh0T0twQmVuYnFJV09remlKY1AwWGFLTTJ1d3FWMThON3pRQXpwTWVkVXV0OERYMU9UMDBTdGJVblFoMndDeVgwMlRIVkdSanRBZlpFd3d1SUtfZEZHZ0c4VUxVaVhuNWFmNHh5?oc=5",
+    "publisher": "Città Metropolitana di Firenze",
+    "published_at": "2026-11-10T08:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.455970+00:00"
   },
   {
     "id": "1cba5e9e5507af38e621f11cbba3b78191481fadbd50692512a1d9ea44daa5ad",
@@ -2025,6 +2685,21 @@
     "first_seen": "2026-12-06T22:21:28.777148+00:00"
   },
   {
+    "id": "885cd094321f5b101dc5e960464c1581c596640172c5f9190a18207c90804eba",
+    "title": "Sciopero alla Nippon Express: lavoratori della logistica del lusso chiedono premio e ticket più alti - IlPiacenza",
+    "description": "Sciopero alla Nippon Express: lavoratori della logistica del lusso chiedono premio e ticket più alti IlPiacenza",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV19PQUVjU004YjN4b3ozWkI4c3A4UEQ1UkZ5a25rLTl1VXV2OTFldGotcGVOOUN5YTB6cV84LVpQeHYtNVlIMHpvSU4xQzluNV9RM21ia3Q2SGhZbW9pUWNoTUcxckxfLV9DYjU4T2ZpSTViZ2ZFbWQtS1RNQ2ZaX0FzTF9YVmRjSU1BQm1ZWUpIbG4xZEE?oc=5",
+    "publisher": "IlPiacenza",
+    "published_at": "2026-11-09T08:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549650+00:00"
+  },
+  {
     "id": "c67e5ea5bd441f1b683dcadbb137d36a6febf86cfa77eba3c69117ce72e94609",
     "title": "COME OTTENERE LA CARTA BLU UE: GUIDA COMPLETA AL PERMESSO DI SOGGIORNO PER LAVORATORI ALTAMENTE QUALIFICATI - GLOBOMEDIA - GAMALIEL NIYONSABA",
     "description": "COME OTTENERE LA CARTA BLU UE: GUIDA COMPLETA AL PERMESSO DI SOGGIORNO PER LAVORATORI ALTAMENTE QUALIFICATI GLOBOMEDIA - GAMALIEL NIYONSABA",
@@ -2083,6 +2758,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:25.948094+00:00"
+  },
+  {
+    "id": "c08cbc6b21ce80d24093232cf33e7b24feebf98414c4e23c64da739c7209c1d4",
+    "title": "Borsa di studio percorsi scolastici all'estero in Paesi extra UE a. s. 2027/2028 - Provincia autonoma di Trento",
+    "description": "Borsa di studio percorsi scolastici all'estero in Paesi extra UE a. s. 2027/2028 Provincia autonoma di Trento",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnFnbHJDNXRZLXZNMWhhb1hDTnpFUGpNQ2dNVDR6UEJZdC1sOXN5V3lvLUd5YVZOdjR3TDVES0d4Ti1sSjF5eWwxaDByZFBqSW0zdHF1NzBlcC13ODFzSTNTYkNqQ1p6OWlMVXdGZTk1QUNNOE93SFRJb0gyMkpKNnJoQUQyb1hFRW0zTUw5djdDLUJkRm45alpWUVVFc3huTEFDT0R0SFgtTVVhQ2plOEtTSGhTYzQ?oc=5",
+    "publisher": "Provincia autonoma di Trento",
+    "published_at": "2026-11-06T20:07:44+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.307888+00:00"
   },
   {
     "id": "d21abfec2e9a2da2ebc385778b5b3f94f72680bdeb85800c223396d25dc06bf9",
@@ -2175,6 +2865,21 @@
     "first_seen": "2026-12-06T22:21:26.477457+00:00"
   },
   {
+    "id": "5203ce10097fd465fdb87b45f3c7781ac2ea25db0379aeba007c5132d75867c2",
+    "title": "Vertenza Gls, il M5s incontra i lavoratori della logistica napoletana - NapoliToday",
+    "description": "Vertenza Gls, il M5s incontra i lavoratori della logistica napoletana NapoliToday",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40YnFnSVBxNzBBeV90dktBaXNRQmNJbUEtbVl0N0JiQlgySzZsUWJZZE9pc1ZtVHA3aGJmeGxySlVDMGJIb0VSYWVGempXZEwyR1RZdnBiTkw2M2FfS0JuMk5GY2wxNmh6Q3NLZF9PT3FtS0xp?oc=5",
+    "publisher": "NapoliToday",
+    "published_at": "2026-11-05T08:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.550116+00:00"
+  },
+  {
     "id": "dad83d2f21b989671549253e7a30b47748f0304cd7245e85a8b61971d07ee207",
     "title": "Vietnam Waives Work Permits for 18 Foreign Worker Groups: Who Qualifies And What Changes On December 5? - Vietcetera",
     "description": "Vietnam Waives Work Permits for 18 Foreign Worker Groups: Who Qualifies And What Changes On December 5? Vietcetera",
@@ -2218,6 +2923,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:25.948295+00:00"
+  },
+  {
+    "id": "bc3fb399ed3b5848298abac082a7540b80453a07dfdc1381029768991e6996b9",
+    "title": "\"Niente fondi Ue a chi sfrutta i lavoratori agricoli\" - La Sesia",
+    "description": "\"Niente fondi Ue a chi sfrutta i lavoratori agricoli\" La Sesia",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbkNWN3lSa3pWeTFfY1VERGlxMTFWTzZ5dERVdjlaWEptendxeDlGdXVPcjBGWXdKUWVfdDZyajczSmpHUnBXVjY5TnVjRUh5Uzg2cHpRN1JpLU9nU1otMC1Db1hyME1QWndKRzBjUzlBc19KMk93WUpUYTBLVTM0VjdqX1Y4V0ozdjF2MGRZZVFBbnZ6dDFzTHFDU0tIYzctTDl1WTB0SnpxblNF?oc=5",
+    "publisher": "La Sesia",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "category": "Agriculture et travail saisonnier",
+    "agent": "agriculture_saisonnier",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:09.853242+00:00"
   },
   {
     "id": "6db72ed47bdb0475b4f4f8e6412d7a372e40fdb530c9565a0d58df2a983fb420",
@@ -2308,6 +3028,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:28.777428+00:00"
+  },
+  {
+    "id": "e35de6862bba4aa4a5d1f18e0ab5493bb057df2893aacc9b99321d26d5b83e7f",
+    "title": "TU Darmstadt und Openbank vergeben zehn Stipendien unabhängig von Studiennoten - TU Darmstadt",
+    "description": "TU Darmstadt und Openbank vergeben zehn Stipendien unabhängig von Studiennoten TU Darmstadt",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGFsZ1p0d0FYUlJVZHlMd215LUhzMmNuVGI3ZkxQNUdKT2xGcUFxSmRKbWx4ZHBpUmpqXzZQSFVzOFlxblE1cnZ6aHRjcDZnYnRuX3VMdWdWcEptd2Z0c1ZEdkFXaGFQRm5fWXdTSFAxTzk3NVczclBRUmJOYzFOZThIZzdYMW9yRGVXUmpnOXo4SjRYZHA0aERB?oc=5",
+    "publisher": "TU Darmstadt",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:31.672636+00:00"
   },
   {
     "id": "442a183366d8be7c3befbc3023058207823984401e3d399aabd412c18d8e5519",
@@ -2490,6 +3225,21 @@
     "first_seen": "2026-12-06T22:22:38.720596+00:00"
   },
   {
+    "id": "b94c231709e21a05ffaadbf69a78c74bc24f4d1a22f4bab245eabab860689bf5",
+    "title": "60 Borse di studio WEP 2025/2026 nel Mondo per l’anno scolastico all’estero - Scambieuropei",
+    "description": "60 Borse di studio WEP 2025/2026 nel Mondo per l’anno scolastico all’estero Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanhQUTZlc0J0TS1PMGhGRWNRaWR3UXNpdU9BNU9hZ1VCRW1hVVpJMlN0REZQRnhwaVp2bk9Ia1ZPNDJPMTFJaG5Pa3Z3WmhGcXJhUjlRQVRFb1ZmVmZGTjYtOUNFVi1hNVF1TUo0Y3pZY1BleVZvYkhYbFRJR2YyelpwZWlhcVI2?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-10-30T07:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308610+00:00"
+  },
+  {
     "id": "dec4600bdb91ddf178d597552300ff3106079b6afdcf88103ab787e82f38e2ad",
     "title": "Funding Opportunities Closing in November 2026: Grants, Fellowships, Awards, and More - fundsforNGOs - Grants and Resources for Sustainability",
     "description": "Funding Opportunities Closing in November 2026: Grants, Fellowships, Awards, and More fundsforNGOs - Grants and Resources for Sustainability",
@@ -2593,6 +3343,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:22:38.717201+00:00"
+  },
+  {
+    "id": "7f1fad7bb8c45ac0f71d994314d470cbd036ea647a78cef5a1fc1c7f8cba24c3",
+    "title": "SIISL: pubblicato il decreto attuativo - Consulenti del Lavoro",
+    "description": "SIISL: pubblicato il decreto attuativo Consulenti del Lavoro",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOVNVOGxnSlFYcGlGNDNzYTU3NERWVHRQQk5VdVdLVFZfZ21TMHczRXhHRTkya094a3JNVmoxS25ZSFAzV1VsQkFtNjllTG94OU92cGY1clNkZ1VINDJ0SmtjbUplUzY1ZjVzU2Uyc1JaY01vWWdQR19jQWdIZ2JEUW1iLUhCOVQ0blc0aXlNUjI1aFVjb1k1MmVaa2NIdVNCbVE?oc=5",
+    "publisher": "Consulenti del Lavoro",
+    "published_at": "2026-10-29T07:00:00+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.094050+00:00"
   },
   {
     "id": "2513f28eaa914cf09c9700a3993231e02fbef5fd9dbfae968f416787973fae49",
@@ -2850,6 +3615,21 @@
     "first_seen": "2026-12-06T22:22:38.718011+00:00"
   },
   {
+    "id": "88fcb66e241f3c06dff3b052d26e4d4cf18d5064c660b6eabe6d32081dbb789b",
+    "title": "Borse di studio per studiare all’estero in oltre 60 Paesi con i programmi Intercultura - Scambieuropei",
+    "description": "Borse di studio per studiare all’estero in oltre 60 Paesi con i programmi Intercultura Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEallGSjFjeWhwTlJNVUpyVGQtNFZpOTZIcHdHWTZQSl84Qzk1MW9SQjRtV3BGRXNjU0RlQ1hMbUxGWjBQWTFvWEtGMkRLX2lkX0gzbkxkSlFBVHNKeWxKX3pueWZ4dm1hZFhFYThkcjctM2tkV1lIUGp5R0gxQQ?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-10-23T07:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308509+00:00"
+  },
+  {
     "id": "61835827f9ad7817e6ea06c425cd447e3987bff2e0c897fb268a1e96807bb988",
     "title": "L'apprentissage à Sciences Po, c'est possible ! - Sciences Po",
     "description": "L'apprentissage à Sciences Po, c'est possible ! Sciences Po",
@@ -2923,6 +3703,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:25.948670+00:00"
+  },
+  {
+    "id": "973fd53193e3ebb988aea957e0cccfbf15b396be9ab015030caa490007eb3548",
+    "title": "Borse di studio DAAD in Germania per italiani per corsi di lingua e cultura tedesca - Scambieuropei",
+    "description": "Borse di studio DAAD in Germania per italiani per corsi di lingua e cultura tedesca Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdmhaV2l1blVtZ2lXS1RPcVVjb3Rwa1VNMFVJWC1LYU5MUF9XUGRiY1hHX2hSMnRSQzE2MGpMb3BEYzFXV1I3d1VaajlZTnlwR3hvUXZiWVhWQ29iYzZCLXNmTnFJdmdqNFNmZWEyZ1B2LVA5WjNaOTUza0VFZ2cybmNWeUY4akFrd0lMNjVKeURBNDFseGVmdUZ0eHlDZGs?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-10-21T07:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.309600+00:00"
   },
   {
     "id": "dc2ec67fa79375cc56b3790943b68bbfcf6b48202191b0ed35bc018fb48f3784",
@@ -3045,6 +3840,21 @@
     "first_seen": "2026-12-06T22:21:11.948235+00:00"
   },
   {
+    "id": "0a45d8ebb9f115bf052464d0accb2e19c1e1307de71891a4dc874070b72904fd",
+    "title": "Al via il Bando Itaca INPS con 1.500 borse di studio per studiare all'estero: un'opportunità di mobilità internazionale per i giovani delle superiori - Tecnica della Scuola",
+    "description": "Al via il Bando Itaca INPS con 1.500 borse di studio per studiare all'estero: un'opportunità di mobilità internazionale per i giovani delle superiori Tecnica della Scuola",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcmFuREdFWS1hdTRzdnNmNkZvemZObVZtMzF0dUxNMlVRWGg5UzFobGRsTnVyWEtYUXNuQkdvSHhXbEZuc21CdGh2N2JIaVk3T190TXhuRVZpNVlBMk5wWVV0Q1huYlNicHFlc2pVUWZKbzl0ZVFlVnBWc2pxZk1qQktlME0xRmxjQUVGeDYxeU01WWs4UDFpbnhxdTZsRm5zM3FRTUhQM0FnQ3NRcGFBajk4Rm9NX3JHSzNHdHdZWjg4TFBySTN6dGZBQ0FPNklyU213NngxdjU5S1VFWnR0WDJxNEhoYjVPRmtELWd3aUZOV21hcVBGQkhsZnRmN0l4RS1KeVgwVmtseVBJ?oc=5",
+    "publisher": "Tecnica della Scuola",
+    "published_at": "2026-10-16T07:00:00+00:00",
+    "category": "Voyage et mobilité",
+    "agent": "voyage_mobilite",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:53.694649+00:00"
+  },
+  {
     "id": "008b43ea039417e60fbc718e810a6b029c0d6a31b3db5c3130f7a35d72bf07b0",
     "title": "UWL Foundation Scholarship Applications are now Open! - University of Wisconsin-La Crosse",
     "description": "UWL Foundation Scholarship Applications are now Open! University of Wisconsin-La Crosse",
@@ -3135,6 +3945,21 @@
     "first_seen": "2026-12-06T22:22:38.717320+00:00"
   },
   {
+    "id": "59b63057542d1e75e6b1e19f3a7903eb464dfa389202c9301ddb595db26bf53c",
+    "title": "❌ Lavoratori in nero, senza ferie né riposi, costretti a dormire in fabbrica - BresciaToday",
+    "description": "❌ Lavoratori in nero, senza ferie né riposi, costretti a dormire in fabbrica BresciaToday",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVWDEzc2sxZlRTcFNTT3ZUT0VRT015dmxTMG92Z1F5LTlIamVLa3hWV3NiQUppUEd2Z0ZQWnlIYk5FZHB4X3RiMWNHdW82ZzNmSVR0UHBtZHNYaW85RmJfTFFXZkhQbGJ6cWlfVnhCOHU2di1HTnJn?oc=5",
+    "publisher": "BresciaToday",
+    "published_at": "2026-10-13T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.550010+00:00"
+  },
+  {
     "id": "1b791ca4a1b08a1556a5fbff37297ff30e8da390f720697fcaa3f21e698fb789",
     "title": "Decreto Flussi 2027: dal 23 ottobre al 7 dicembre la precompilazione delle domande. - Conflavoro PMI",
     "description": "Decreto Flussi 2027: dal 23 ottobre al 7 dicembre la precompilazione delle domande. Conflavoro PMI",
@@ -3163,6 +3988,36 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:25.947319+00:00"
+  },
+  {
+    "id": "a9c6a7f89ba30ff3d692f66bc2ef4b6915ea62bdaa58c41219a8397091ce5852",
+    "title": "Studiare all’estero, Intercultura Lecco presenta i programmi e le borse di studio - La Provincia Unica Tv",
+    "description": "Studiare all’estero, Intercultura Lecco presenta i programmi e le borse di studio La Provincia Unica Tv",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLUJrLWtDa3BucEpKMGxLR19faTBMYXFzUWtnUEZ1N1Z2N0VhV0dRampURWxEMW9EOUs4T2VOckRBdkFRUXg1UFFDRGhZLUswQ1RWZkxDS3dIcldnemFsdkdnLTc2MV9RVEpIOTdFblF2bEdkWWpoelNiU2cyRERHUE5CWnJjRGtGRnNPUU92MEIyUnBodDJkVjgzc0xwc0NabnlPc1ZoR2doSE0xZUZBVTZIOWxOZjNYU1FTWFEyWnE0R2ZnUUNRMmNvUGhlS0FsQkdOMC00WjVHSXNkcUJhSDdiM1BvU0k?oc=5",
+    "publisher": "La Provincia Unica Tv",
+    "published_at": "2026-10-12T07:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.309489+00:00"
+  },
+  {
+    "id": "1188060b85803e66c0d6e09f620b0c04841c32365c27416d76280c6852708ced",
+    "title": "Educare alla lettura: online la 9ª edizione del bando. Scadenza 13 novembre - Centro per il libro e la lettura",
+    "description": "Educare alla lettura: online la 9ª edizione del bando. Scadenza 13 novembre Centro per il libro e la lettura",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXpGUFY2VGFhYmdNZ01BeEI1Sy1uMDR2R0xjUVpUbVQ3cm1vbm01dUU1c1k3cHkwUXNVdThSMUFtb196SVBKemRrb19udGZ0cXBxQlRjRjJQSHZTOUwyR0IxcmpjS0F0S2lmNFEtUVA0blFSWGc4ZWdOVWhkMFVfX1dQZ1hEVXRVOXB5aHUwaDMyZE5oSzRlcHh1OWo1MHItRzJZM1A4eGF0SFNqYUQtbkt1OWg?oc=5",
+    "publisher": "Centro per il libro e la lettura",
+    "published_at": "2026-10-12T07:00:00+00:00",
+    "category": "Financements et appels à projets",
+    "agent": "financements_projets",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:36.456068+00:00"
   },
   {
     "id": "950ee2f91b4c67f20dd8f0539ebabe1c2b0963738c82354eedf84b69fd2198a6",
@@ -3780,6 +4635,21 @@
     "first_seen": "2026-12-06T22:21:28.777467+00:00"
   },
   {
+    "id": "a11b35380ab892a98222347a8e248972b216ff3ded5a1e9e1bdcf04ae1470caa",
+    "title": "Logistica: richiesti fino a 156.600 lavoratori. Il ruolo di UniTS nella formazione di professionisti del settore - UniTS",
+    "description": "Logistica: richiesti fino a 156.600 lavoratori. Il ruolo di UniTS nella formazione di professionisti del settore UniTS",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnpiVmNfQjhGUm1JaS1ldFNFZmhIOXNkZjR5UXgzdjJkaGxraUw2ZklrLWNoV3luUW8zYmU4MHVhUUJienBYb0Y5anJtclhXU0xKbW45NkwtLWNmTWlNWFozZ1hLOE96SU93Wk53RzVzWHE1Um1mVy0wbGRZODRJRUFrcmRnY0lHQ19zTFR2aWZGSHpBNlliZlY5bjV5ZEV3aFFXMG1yT2ZPN0RtbW5ac0ZudkowbGc?oc=5",
+    "publisher": "UniTS",
+    "published_at": "2026-10-08T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549085+00:00"
+  },
+  {
     "id": "84c2bffbc5fb717642809f89440b6fd6ebf705dc3126a614252f21fd611610cc",
     "title": "Decreto flussi 2027 per lavoratori stranieri, le novità: quote, scadenze e date click day - Sky TG24",
     "description": "Decreto flussi 2027 per lavoratori stranieri, le novità: quote, scadenze e date click day Sky TG24",
@@ -3900,6 +4770,21 @@
     "first_seen": "2026-12-06T22:21:26.476194+00:00"
   },
   {
+    "id": "21fc56fd1bf321b4d875aa472a3e33391d97d45a298f9f304d585123d9a71461",
+    "title": "Camionisti e magazzinieri ma non solo, nella logistica servono fino a 156 mila lavoratori, manager compresi: accordo università e imprese - Corriere della Sera",
+    "description": "Camionisti e magazzinieri ma non solo, nella logistica servono fino a 156 mila lavoratori, manager compresi: accordo università e imprese Corriere della Sera",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRjVvdG03emVzeVB1alZMcm1kQzdaSE9JU0V1QV9qVUY5emtHRGtxdHlRQ1hSRHpibDM2R1E1NXAxcmRveDdNZ2FzLXdzNENBLW5iSjQ5Nm1VTEZRTXZxSTU5dTE4RHFRdEJQM0w3QXZHajRKUDdTdkhaTVAtcW9Jb05aaUdPLUJLc2YxUUxaRHBzMDRJVThNbU9fcjdjZEN4algwemJZdlZSOUhoMzJ2YVJZdlJXSkZNN2VOSmg3eWVWeURnSGFWdFBDMzlfMXFNTWNsY0lxX2hHaUFJXzBVLVFQSVFBQmNmdHRlVGhvVVdMbXVtWnZiZno5TnlucGdQT3VEblZaZVlvN2V3RHVoZnFUVVUyY2NkcDhEUnhqb29qYXdtdDVWTXJDYXF1cFkzdHQ1NHNzMUtWc0pCQ01YOWE2d2FIZ9IBywJBVV95cUxOWVZRSUJGMERVVll4QUNQOXpmWFZNSE5yclM0ZTEtcjNKZk5uVFFCWXdOc3BHVnJtWVBBV19ndkMteEsyb0JzQ3dFWHJPRDA1Z09uUC0wckw2dzktZ1ZoaGZNOEVscUNuSmczOUdxLWZHOFRfV19xUV9LSnZoRTI5ZHJMRm1jNEZjcXVURXc4MjExc0txTUR2SHRjbk1teFdZcVBoTEFjUW5zQ3ZBcHlqb21odlVpODhZVkpVd3VaM3U3SXI1Zl95ekRyRTdnN0ZlMWpxTVJhQ2J2WkhXS3pBTzBKaUlqSUVKWDVRamVuSHF1Vy00Zi1MVzd0QldLZVhSbmlpYXhZbkIxVFVhcmZEYVBNaUd5QzRjR0N5MmQzX3ZKMUVGYzBJS3VJMzRMMDFMWV9KeWhQb2RaV3E1VHoxd3lKUVB1T1hxNjBF?oc=5",
+    "publisher": "Corriere della Sera",
+    "published_at": "2026-10-06T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549510+00:00"
+  },
+  {
     "id": "548924f2dc3386afeac5fcfe5598c4a123d294034f7de91d18a1fdff0b32cd1b",
     "title": "Decreto Flussi 2027: precompilazione istanze dal 23.10 - Consulenti del Lavoro",
     "description": "Decreto Flussi 2027: precompilazione istanze dal 23.10 Consulenti del Lavoro",
@@ -3943,6 +4828,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:26.476031+00:00"
+  },
+  {
+    "id": "1bfd3bf56c29e6044046caad71ef36c4641131768001052a0be68736f74f84c1",
+    "title": "Decreto Flussi 2027: precompilazione istanze dal 23.10 - Consulenti del Lavoro",
+    "description": "Decreto Flussi 2027: precompilazione istanze dal 23.10 Consulenti del Lavoro",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zYkd3a3ZiZGM1TVlqeFJtZlJ6VC1IbkNPZzhBdzA2RGJqOEhGYkFhVk9GS3QtbF9DLXRReXlkUVVlS2NsUExYLU8xQTVnVTVaUHg0YTZaaTZEeTliNkhCd01LU3gyVjlQWEhnS1l5VllnSVpQUVFz?oc=5",
+    "publisher": "Consulenti del Lavoro",
+    "published_at": "2026-10-05T07:00:00+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.093971+00:00"
   },
   {
     "id": "612bad19cf3a5b208f3ffefac69a80bf0d97aed5183d15fd76581df1983857a6",
@@ -4003,6 +4903,36 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:22.950686+00:00"
+  },
+  {
+    "id": "3951fde28190b4a7ac2c51d675aa00be5d9da152a1612a8ac27c36c57ccf422d",
+    "title": "Trasporti e logistica, servono 150mila lavoratori entro il 2029 - TCE Magazine",
+    "description": "Trasporti e logistica, servono 150mila lavoratori entro il 2029 TCE Magazine",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzZ3Nk9fM1pTRHJuSnkzLVlXYkNCVDJsY2NVQ3RVemw4YkV5YWktWm04YjlteVMxS3k2cklob0JxdER6MGxMMW84dkR2WHM0MzNLYXktZlg4VjkyWm9zdFV2V1lCelNJTjV3ZEdfb2ctYnZWcnJoZUREejI2YkhHTlhNb2V4SkpVZkVDMlFhcXlQc1NQOF9pbGF2elY?oc=5",
+    "publisher": "TCE Magazine",
+    "published_at": "2026-10-02T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549437+00:00"
+  },
+  {
+    "id": "b950cb98c35df12f10a5fc446851aed6ec44bc69e54c759df655e674799681e3",
+    "title": "Lavoratori irregolari e condizioni fatiscenti: sequestrato un magazzino - Il Resto del Carlino",
+    "description": "Lavoratori irregolari e condizioni fatiscenti: sequestrato un magazzino Il Resto del Carlino",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkpSUkJ4YUlXNEo1WDRYc0dVaFpWQnpNbVRNYWY3V181RWtleE96U21pNjZ4eHBUYVJ4c2ZReFUtN3hPVExtZ2ZTT3FlNXFsR1IteG1HWm92dmhNNy04X2tHckNPZmhEdzZPVk10R1p0bUZNcG1KOGg1UVVveE1nNG1GRDlKSHI3Q1JNNi1odnYxLUVnVHFOTWpJYTRtNUhNWFJRdkZDeENPdGRVY0FJUE5TQ1NqZXNmdlJTN21NSXI?oc=5",
+    "publisher": "Il Resto del Carlino",
+    "published_at": "2026-10-02T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.550423+00:00"
   },
   {
     "id": "41a167c24c9d522a18520bb549ee56a53154a90fa3707f31e840177756c3a7fa",
@@ -4125,6 +5055,21 @@
     "first_seen": "2026-12-06T22:21:28.312432+00:00"
   },
   {
+    "id": "cd612c52cd23fdc86e6557980e7e6fb7ef374af0cee8682fc2c1a873d4262dff",
+    "title": "Assunzioni: sì alla gestione digitale della documentazione - Consulenti del Lavoro",
+    "description": "Assunzioni: sì alla gestione digitale della documentazione Consulenti del Lavoro",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS29tWVpwSDRnZ3E2aDYxRFYxWXZCRTFKUUo2ZEpMVkpIUENqeW9hbC15dVF1ZnZacDV0LXpnM1pScDA3SFdlVFZpbmhMYTdIaU5rZUt4dUV0Qm5Oc2E0RUJnYURqLWxIRXhNNGVjNjlmY3Nvb3RmLWEwcXJUd1ZTRHRZVThpc3V3Z2hfYVFnWnFFclJRRkVMck05bjhuZkZrUnJ4TGFjdDlmZHps?oc=5",
+    "publisher": "Consulenti del Lavoro",
+    "published_at": "2026-09-30T07:00:00+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:01.093520+00:00"
+  },
+  {
     "id": "67310defb6a1b25f77008707e136c78a44d4595fa2cf1b8d1ed652f53f3603be",
     "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
     "description": "Collaboration is essential to addressing Canada’s workforce needs and responding to the realities facing Francophone communities. Given the challenges posed by labour shortages and the ongoing need to attract and retain talent, Canada is joining forces with its partners and reinforcing its commitment to Francophone immigration.",
@@ -4228,6 +5173,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:22:38.717566+00:00"
+  },
+  {
+    "id": "b93962fd49fc9ceff2b74c05a908c1d255db655bdac6542e9e068e5708b7c27f",
+    "title": "Borse di Studio INPS per studenti delle scuole medie e superiori - Scambieuropei",
+    "description": "Borse di Studio INPS per studenti delle scuole medie e superiori Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmZtdHBHdzdSUmYwWVlFa1RLYmdkdVlRVFBzeVJpNlV3bURBcHUzWlNDc2lUWXlyR1lFU2ctSnE4NFQtYjZVeExvSHFvRDh5TlFIZmh2M1k2bWphaFBZSmlPUW0wRVllN3lISkozRWw0aDdnTE1yclk3dDZSaWs0Y2JHRDdlWW84Z1ViMktwcG5IMlMtTkhXOUgwMUhMZms?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-09-29T07:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.309741+00:00"
   },
   {
     "id": "b4e54ada060301bd878b15fd624371c30329e7660248f08e8f070d5344fa0c9f",
@@ -4860,6 +5820,21 @@
     "first_seen": "2026-12-06T22:21:32.669586+00:00"
   },
   {
+    "id": "cb650b71055ce666ce1ba078cc5d187f943c461ca98963f9132579a48be73a43",
+    "title": "Troppe commesse, ma mancano i lavoratori: il paradosso del settore pulizie nel territorio - ForlìToday",
+    "description": "Troppe commesse, ma mancano i lavoratori: il paradosso del settore pulizie nel territorio ForlìToday",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHhYeHh5Ni1lLUE0WU11TmFQZi1nVzczS3MwU1h6QVVVNEVUN3VtelVNRjRXeFhRM3g0S0pCUlZLejkyclVKOHhYbUt1OEpTdGl2VDBPWFBGZFhKdmRGaU1uQWFJVWRidklSdXVCZ3ExVVlndDdHVWo1VTdnd2tzZGQ0LTN2d0xXZmJvTHBwUXZ4U3NKdXlmWmc4emR2U0JLUlVUMHRMZHk3cF85RjV5b2ctSWtteVg4X2xEeHZOSjVWSklqbnc?oc=5",
+    "publisher": "ForlìToday",
+    "published_at": "2026-09-18T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.549923+00:00"
+  },
+  {
     "id": "dfd93c6b3806f594ce9325f58443401dd838b62f0ad37c100b45c8055650a02e",
     "title": "Immigration : À quoi correspond la proposition d'Olivier Faure de régulariser 400 000 travailleurs sans-papiers ? - Public Sénat",
     "description": "Immigration : À quoi correspond la proposition d'Olivier Faure de régulariser 400 000 travailleurs sans-papiers ? Public Sénat",
@@ -4903,6 +5878,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:26.477415+00:00"
+  },
+  {
+    "id": "ca1a07e6c2433c7a43d92047dcfac26363c9070667bb7bb220c3f778075c82de",
+    "title": "Cultura. Alla Fabbrica del Vapore “Al Lavoro”, una mostra sui diritti e sulle lotte dei lavoratori - Comune di Milano",
+    "description": "Cultura. Alla Fabbrica del Vapore “Al Lavoro”, una mostra sui diritti e sulle lotte dei lavoratori Comune di Milano",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEtfQjRGTTdrc29oRVZCazktb0dkNzl6V2F3WURZRnpPME5aUUV4ZS1XUm16WW1TVmNiNTA0VG5vZ1VNeUZLeGQ2T2I5bmh0bzhCVy14R3c1SlBncFd4TUZCajBPTGpoNDdzaWliSG5hNTFhUG90dzhlSG9lQjRURUV6ZkFYSzRSRHA0aGN3c25GdHpqZkpQSHFqXzRCdV81WFdtaFVMczU3Zk9zM09GMXZnMll2cGxDOWNxLXJfQmZGRUZq?oc=5",
+    "publisher": "Comune di Milano",
+    "published_at": "2026-09-17T07:00:00+00:00",
+    "category": "Usines, logistique et services",
+    "agent": "industrie_services",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:18.548968+00:00"
   },
   {
     "id": "f97f49862e3cd8b2f8a1a06bcc226533da55ba81021528eb5129355d87ad826c",
@@ -5040,6 +6030,21 @@
     "first_seen": "2026-12-06T22:22:38.716932+00:00"
   },
   {
+    "id": "1c6157267f47c4c4d4325a02c0784ef37180517ab4d5bc8aba382cf8af0dfffc",
+    "title": "Bando United World Colleges 2027/29: Borse di studio per studiare all’estero - Scambieuropei",
+    "description": "Bando United World Colleges 2027/29: Borse di studio per studiare all’estero Scambieuropei",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3V5TDIxSHcxRGVNdm5Ub0lwVHZpMUZWU3JXc01iNWxMbTRSQ0JwTkp1MVJpWE9pX0ZQbFJyMmJ0NzczdVlNSkNQNGZ6WWlLWFZDWkRQZ2pnNG8xM1dLNEhRcUxpRUdNcldfVktLUTVnNmJSODdremMzT3JlNHE3QjlGMnNnSWd6d0E?oc=5",
+    "publisher": "Scambieuropei",
+    "published_at": "2026-09-15T07:00:00+00:00",
+    "category": "Formations, études et bourses",
+    "agent": "formation_etudes",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:27.308708+00:00"
+  },
+  {
     "id": "8b4f977b3717ff7fcc115dd958661a429eadb34f00a663da0865c87bbc49cf90",
     "title": "2027 GRANT FACILITIES — Bioculture Cares lance son troisième appel à projets - Le Mauricien",
     "description": "2027 GRANT FACILITIES — Bioculture Cares lance son troisième appel à projets Le Mauricien",
@@ -5083,6 +6088,21 @@
     "source_type": "news_aggregator",
     "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
     "first_seen": "2026-12-06T22:21:23.905816+00:00"
+  },
+  {
+    "id": "a2b61c08100807b5d505396eda6e384299b8ff126a05c426dd97464a4e6c7552",
+    "title": "Erasmus+ Next: digitale, innovazione e nuovi servizi per la mobilità internazionale - INDIRE",
+    "description": "Erasmus+ Next: digitale, innovazione e nuovi servizi per la mobilità internazionale INDIRE",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLXBvV0dTTXdZVE5ObmNCNUdEZFVObXZ2aU9FM0kxaDN2YXltY2RRVlBJaExXNktPXzMwR0lRRUtkcV9HbEYzTWt0b1p1YU43dmY2cjQ5dmlUTFo1ampORjJhUXRTUV9uN0NtWFVVcWVKQzFYLWhuZmxiOFl2elhoUS0wSzZnM0lySjNjaDY4UVZuY2x1Z3Q1VFNFajJ6ajBuNDV2TTNYUENSVkhrbGlicW96UVRFOFo2SEUwWTVPc0pjbFo3YmFMZUh5LTNBSXpySFR4dGo1ZUFRWWd5LXZRSldzaUk?oc=5",
+    "publisher": "INDIRE",
+    "published_at": "2026-09-14T07:00:00+00:00",
+    "category": "Voyage et mobilité",
+    "agent": "voyage_mobilite",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "news_aggregator",
+    "verification_note": "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions.",
+    "first_seen": "2026-12-06T22:25:53.692977+00:00"
   },
   {
     "id": "3758ea4b6c11ff907dfe9f1bd7da58253ae7120669224c9b7a14f7dbac058d31",

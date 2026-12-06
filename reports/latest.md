@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:22:28.088234+00:00**
-- Résultats conservés : **361**
-- Nouveaux résultats détectés : **21**
+- Dernière collecte : **2026-12-06T22:24:49.035568+00:00**
+- Résultats conservés : **429**
+- Nouveaux résultats détectés : **68**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -19,31 +19,31 @@
 - Google Actualités [de-DE] — Immigration et visas : **OK** — 8 résultat(s)
 - Google Actualités [fr-SN] — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Emploi et recrutement international : **OK** — 19 résultat(s)
-- Google Actualités [it-IT] — Emploi et recrutement international : **OK** — 2 résultat(s)
-- Google Actualités [es-ES] — Emploi et recrutement international : **OK** — 16 résultat(s)
+- Google Actualités [it-IT] — Emploi et recrutement international : **OK** — 10 résultat(s)
+- Google Actualités [es-ES] — Emploi et recrutement international : **OK** — 15 résultat(s)
 - Google Actualités [pt-PT] — Emploi et recrutement international : **OK** — 1 résultat(s)
 - Google Actualités [de-DE] — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Agriculture et travail saisonnier : **OK** — 4 résultat(s)
-- Google Actualités [it-IT] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités [it-IT] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
 - Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
 - Google Actualités [pt-PT] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Usines, logistique et services : **OK** — 5 résultat(s)
-- Google Actualités [it-IT] — Usines, logistique et services : **OK** — 7 résultat(s)
+- Google Actualités [it-IT] — Usines, logistique et services : **OK** — 19 résultat(s)
 - Google Actualités [es-ES] — Usines, logistique et services : **OK** — 19 résultat(s)
 - Google Actualités [pt-PT] — Usines, logistique et services : **OK** — 30 résultat(s)
 - Google Actualités [de-DE] — Usines, logistique et services : **OK** — 1 résultat(s)
 - Google Actualités [fr-SN] — Formations, études et bourses : **OK** — 4 résultat(s)
 - Google Actualités [en-US] — Formations, études et bourses : **OK** — 16 résultat(s)
-- Google Actualités [it-IT] — Formations, études et bourses : **OK** — 4 résultat(s)
-- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 13 résultat(s)
+- Google Actualités [it-IT] — Formations, études et bourses : **OK** — 19 résultat(s)
+- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 16 résultat(s)
 - Google Actualités [pt-PT] — Formations, études et bourses : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités [de-DE] — Formations, études et bourses : **OK** — 1 résultat(s)
+- Google Actualités [de-DE] — Formations, études et bourses : **OK** — 2 résultat(s)
 - Google Actualités [fr-SN] — Financements et appels à projets : **OK** — 4 résultat(s)
 - Google Actualités [en-US] — Financements et appels à projets : **OK** — 29 résultat(s)
-- Google Actualités [it-IT] — Financements et appels à projets : **OK** — 24 résultat(s)
+- Google Actualités [it-IT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [es-ES] — Financements et appels à projets : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 29 résultat(s)
 - Google Actualités [de-DE] — Financements et appels à projets : **OK** — 8 résultat(s)
@@ -55,7 +55,7 @@
 - Google Actualités [de-DE] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Voyage et mobilité : **OK** — 1 résultat(s)
-- Google Actualités [it-IT] — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités [it-IT] — Voyage et mobilité : **OK** — 4 résultat(s)
 - Google Actualités [es-ES] — Voyage et mobilité : **OK** — 4 résultat(s)
 - Google Actualités [pt-PT] — Voyage et mobilité : **OK** — 1 résultat(s)
 - Google Actualités [de-DE] — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
@@ -103,6 +103,14 @@
 
 ## Dernières pistes récentes
 
+### Bando energia in Friuli-Venezia Giulia: scadenza il 29 dicembre e nuova misura per chi ha già investito - Diario FVG
+- Domaine : Financements et appels à projets
+- Éditeur : Diario FVG
+- Source : agrégateur de presse
+- Date : 2026-12-06T16:45:29+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMidkFVX3lxTE44bEtYTmljODhPVFpLYlp6MkNCNjJmNmhpWUZQMUU3bFBOa3FMU2ZIelp3U2hLTTctQVl5bDRzMDVYbW1BbDNXcFIyd1IzT0g3LWRUM3JZVU8yTGVTOE9UcjZyVTlpOUNTMEUwZXVrQzE4UENsREE?oc=5
+
 ### Estas son las ofertas de empleo para camioneros brasileños en Europa - Diario de Transporte
 - Domaine : Emploi et recrutement international
 - Éditeur : Diario de Transporte
@@ -134,6 +142,22 @@
 - Date : 2026-12-06T14:07:24+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kNTBrOTdrWllRcGo4d0M0Nko3NDkxbDR5WVVEZ0lXNXExVm1sRFlrYTF4ZndqRmh5V3FZVG14dXoxWjctTExDRU5HbFpPb3ZDYmZ3?oc=5
+
+### Trapani: il Consorzio Universitario promuove tre borse di studi per il master UniPa in Difesa e Sicurezza - TP24.it
+- Domaine : Formations, études et bourses
+- Éditeur : TP24.it
+- Source : agrégateur de presse
+- Date : 2026-12-06T10:03:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZUhsSW5zYVBnczF3dDQtTTF4MWp6OVNsXzdOSDY1eEVHWDdETlpJMkVPLWt2Z1FUTjZjRmJkU0VvMC1QTm5ULTNlTXlubkFxYVRGVVZiTzM3S3BjNTI1SXM1MDdJbDB0TGxja1Y5RE4yeDN2WC14UXdvbElhOGltRGcwcW1vX0VaTERrUWp5ajB1ejZqLTEwWGhRQUpqOC03VUVlZkc2WUFNSzVtSHA4YkJ3N09rZlNtX2JGTnh1WmNtajRHX3NrWVN2QjFqNHFvM0JPT2lsWDAxQ0pzRWNLM1dDMzZ1OHJn?oc=5
+
+### Denmark to open new work permit scheme for Indians from January 2027 - The Economic Times
+- Domaine : Immigration et visas
+- Éditeur : The Economic Times
+- Source : agrégateur de presse
+- Date : 2026-12-06T05:18:02+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFFFTjIyaEhvUDdVX2pqdUtnZVhXRUlOUVh5d2xEdE5QOVNVemZTckFUTWh3MzdSNzV5VUZsU2hRRVJ3YWFjdWNnbW5ld3VYTGlyVHQxaG9zYVVjdXhqTU5zOTFrbXh1VDBURnNqZldGaTNIUF9ZWUhGS0JNWTJDcGh6QVktRVhfSTU2WHU2TWRUTk9MaVN0dDdpUmRzZW9hUVpscWNlNXVyanFJMWJ0OXkwUWt0LW9SVmVDMWtzZTF1dWVhU2EyZjNnb9IB0AFBVV95cUxPUkp4VnI5elgwT0IzMnZlZ0ozRVZYa28weFk2Wm5MbUFTRGQ0RE9QM3B2ZnhhUkdyX3RVekEwRUdMTDlDQUo1Q1JTZTY0SjFpM2E4QlJucUEybmlzeHRVTk1DNVVjVEo4QzZGVU45SU1fbGlNOHNkTmZzVFdPRFRTQWxhVWdoUUl2Q3cycEVJdjFRbFZxdkFBb3hPQ0RKcHJrSDJGdDIyWi02ekZGZm5DQTU1bnRTZVNKcjR4X0ZYcnhURENEMFcwRW1mRzhtcWYt?oc=5
 
 ### Massive Chinese factory fire affects 1,350 workers, jobs at stake - VnExpress International
 - Domaine : Usines, logistique et services
@@ -191,6 +215,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOEszYTl6Q1lzT1U3ZmNkUFl2MTVBTEd0WlFLVTJLMzh0R1R1eU5Teko4bVFBZXB0QXhYbGEwV3FFWDV1RnpvR2poSTdLdnRCUFFKUm5tajBSVTYyczgtVmVWbjdEU2pMSFlxX0pGUHNrSUxQNTN3eW41TkdKZVd2MjdtbUtFVFRHRjZmN2NpdFhhTTM0VG5GUklTZ1RCbDFPc1VKeVJFdXJIREhXUE41T0N3WVVmSHJFMGVKSzl5ZHU0bHp4aVNVZmRnb0lTVDVsZUNv0gHYAUFVX3lxTE01QzZ5TEFRUlg3eENEZWJWcGMzNHA2MXZwRWY0VmhVcTdSZTdrdktMeEVYanpSUllVMWRndzhyMHZsTmZBVHNiNWFEM3pkMVJVcHRTd3RHdGhxQlo3LUZBOF9HdXR0bjRmMUEwUGFqaWlXRFEtOE1SeHg1WHRhbHlqVVlCRlBad3ZDbENGajd1TlBaUFQ4cUJvY015a19BQU4yZWhwM21nTC1Uc3FnZEF2SkdfNFQ2ajRSUGZfWUxkRXhjWUtCUWlELTZFeGQ3ZkRjUmM5cE1MaA?oc=5
 
+### Mobilità internazionale, oltre 2 milioni per la formazione e i tirocini all’estero degli studenti trentini - Ufficio Stampa della Provincia autonoma di Trento
+- Domaine : Voyage et mobilité
+- Éditeur : Ufficio Stampa della Provincia autonoma di Trento
+- Source : agrégateur de presse
+- Date : 2026-12-05T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVdhSnNOS1k3amY3TnRpcVkzSENPMklTNEc5dEdXNktubXVsNFdrYklDNFF4WVJUb1ZRNHpIallaS0NBOU1YR3NnNGFISjFIblU1SU9UbC1WeW5rallyODY4aEZoSW5GeGRzMjlrZ0NmOFdlMnpjX3ZRbE14OW1xbjA4V1NFMDdISVhUYmE2WU1FMGZ6bk5aMTNfeURuYWZmU0toZWZycE9MMWVvUzkzUjBLQjRJdDRubW5DX2YyNDJwMS04TnkxWGRDSExRLWtlb2ltWjhZdnh3a3VsTjNmQ2JDT1ppdi1PUW12Y2VsWQ?oc=5
+
 ### 1ª Retificação - Auxiliar de Guarda-Vidas Temporário – Processo Seletivo Prazo Determinado – Abertura: Edital 002/25 - Prefeitura de Ubatuba
 - Domaine : Financements et appels à projets
 - Éditeur : Prefeitura de Ubatuba
@@ -246,6 +278,22 @@
 - Date : 2026-12-04T14:07:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjNFSDI4b0xXc1A0V3ZJTTRFTVpnSlhMVk55c0xtNURsbk1yNGlaVDdSSVhMbEFXVHgzRzkwSlZCTXRaRDJhdGhiSHFIR0hiZER2VVQ1Y1FYazJ0MkNyRW5yMDNub3puMFgya1U4WTA5bmMtcXFYc29kMXNCUFlIWnRqY0lQeTkwUURPMXk3OGxRRmhsRDFJ?oc=5
+
+### Concorso Allievi Finanzieri GdF 2026: bando pubblicato da 1640 posti – Per civili e Militari - Concorsando.it
+- Domaine : Financements et appels à projets
+- Éditeur : Concorsando.it
+- Source : agrégateur de presse
+- Date : 2026-12-04T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMieEFVX3lxTE9GcW1qVm91c2ViMEM5TjNuX0ZYMU5Tc05DQnVqOUp6TTd4ZXRrRHo4Wi1QYS04THlhRWZhbW5BRVAzVjBySDhMR2hXVmFrdGRHdUhKWUZ2UElaWGd1YnZMcjMxT0M5cXJmbFNYeUdWM0tBUUZuenE1LQ?oc=5
+
+### Cultura Cresce 2027, bando Invitalia: fino all'80% al Sud - Incentivimpresa
+- Domaine : Financements et appels à projets
+- Éditeur : Incentivimpresa
+- Source : agrégateur de presse
+- Date : 2026-12-04T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3FjdVFqcWhtWGtXeXY4bzdBNEpqSHdTbGhpM01oN05uRE1sSVdXQldsQjVOZmUxUk41ZG1Vc2JwRGhjU2gyeVZORk5QQXFjYjRXSG95bkxINHBoYVBjV2thc01hMlpZSU9iZmdEam1Gdzd0dXhsc2VBZXF5eGxLRUpMVVV5V2cyanVmczROTXZwQkZ2ZzA1QW9n?oc=5
 
 ### Processo Seletivo - Edital 002/24 - Auxiliar de Guarda-Vidas Temporário - Prazo Determinado - Resultado da 2ª Fase (Curso) - Prefeitura de Ubatuba
 - Domaine : Financements et appels à projets
@@ -303,6 +351,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMijAFBVV95cUxON0w1b2VyWXh5MURmbTYzWmU0VDRCX3ZBZ1Y0UlVxRlhnZUk1VG9VbjZBeDJTb2ZXMVlZT1hXRFRFdm1Wd2Zfd2lkdnRQamdVUEJ4NkduN0tIQlBnTG1DSG5UV1lLZ0x1WXItN0RrYUE4WjRXZUxqbThQSXVmRUN2N3VXbmNQZ29TMmZMUg?oc=5
 
+### Lavoratori stranieri, formazione all’estero: online la nuova dashboard sui programmi di ingresso fuori quota - Stranieri in Italia
+- Domaine : Emploi et recrutement international
+- Éditeur : Stranieri in Italia
+- Source : agrégateur de presse
+- Date : 2026-12-03T10:39:52+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQzFscUhIYW43OTllc1o1M3RyaWlfTmRUaGRHeWVvcjJkSHBTc0l5NUNHeDlJMFRjSEtBOHRCWmFJd0ZMVVIxaEdDNmVIdXJnQ0NDOU9mZjhmaHJFNndhMlBZQklWblZDNFJNQVZiUzZhblpLcEIxVGRHU2dnejhxNjhJNzdGTndtR0VQeUVGZjFNWmI0S0RIM3QtVkxJUTJsNmpUVHduZHQ1X1hCek1RQU0xdm9pZ3RhcjdtZllOQU1oWTQ4SVhRR3hOVl9JS1JsZkJoajYtRkFOWllrSnc?oc=5
+
 ### La Justicia declara nulo el despido de 41 trabajadores del Hotel Magec Park de Puerto de la Cruz - Atlántico Hoy
 - Domaine : Usines, logistique et services
 - Éditeur : Atlántico Hoy
@@ -310,6 +366,14 @@
 - Date : 2026-12-03T09:11:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb240MF9YRkdqRzZxRVVfSl9CeWE1a0p5SWF5TTFySEo3cG0zM3FubDhVMXN0bXFHVGMyUUlJal9fNU1FNEk0SkJzT19TQWJNZ2JzU0h2T0RNaklsOGJ0QU96T2p5bml2Qjgzd3RMdVBrU0FhQmVDeUcyS0xMLUZESjRvdmZUSVhVWmdCWERvRHdKTUgtM3d1UzRnVzdSM2didWtLd09aWTkzVFQ4X29jQm12YzczaXRYU0MxTTlBdlJ5eTdKczB1ak5Vdy1LSXBybG9FWWFVc3FMTVJZYnVvMm14M25wZw?oc=5
+
+### Concorso Infermieri Veneto Azienda Zero 2026: 792 posti in arrivo a tempo indeterminato, delibera approvata - Concorsando.it
+- Domaine : Financements et appels à projets
+- Éditeur : Concorsando.it
+- Source : agrégateur de presse
+- Date : 2026-12-03T08:43:01+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDZGRXV6Z0ZfRGI4OVMwdERpQTROSXJHMC1ZUnZjazJhU0MtSEx0NTJLaFFOQm1LaWRsMWdwc1ROYl93T2JlUGkxREwtUFNTZHB0ZmExTVREeE5XUm1DN0lrY2NHRkEwRW5qdnNyNFRFNnZ3azJtbmd4dmZoLWRSQzNSVQ?oc=5
 
 ### Business Immigration Monthly - November 2026 - Legal 500
 - Domaine : Immigration et visas
@@ -335,12 +399,20 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0JSWnM1WVQ1bjRPamd1aDJXbWwyWHBGN3otN1NKTUZ5Mi1XYUJId2JPSEotcEQ5aFdRRl9wWnNyLTVqVUdIclRhcGRmZm5SSlE0c3JFbDlpdHotcVdTcG9LM0xEMkF5bkNzcmRWVWZ3VlZDZVgtXzlxYnJTVUNEQ3Mzek1WWVE2UG1CLXJRWWpqVE9aaUw4eFB1Z1h3Z0NtSFFERDg0RG1yRFdwUVBpNA?oc=5
 
+### 1°Bando | Tirocini curricolari Comune di Trento 2027 - Trento Giovani
+- Domaine : Financements et appels à projets
+- Éditeur : Trento Giovani
+- Source : agrégateur de presse
+- Date : 2026-12-03T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHliLTdOWURZRTQ5aFNhRlp3eEJnTnZXaFlFV01tUVBSSjhwUTVmdjBaVkNWOGRrUnAtUmFBdElfZTFHQ3N6MTRRSjhucnRVYzBQYmpucXlvaVp5S2xwaGdjcG9yWmlnR19EUnlieXo3d3BsSVU0dWkwNTRITXh3a1pscjQwTkF5V01mazlOSVZ0VmpDcjRnUldiQzJqWlNZeTZn?oc=5
+
 ### Spain Announces New Hiring Rules and 88,000 Work Visa Slots for Foreign Workers - Yen News
 - Domaine : Emploi et recrutement international
 - Éditeur : Yen News
 - Source : agrégateur de presse
 - Date : 2026-12-03T06:49:24+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTk9tQTlXQjJZUHhKUEFWUllmRHMyNWJBbDNMcjdobG95VVhOU190X2hyYmxwdE56OXhiUV9sbWI3UEMzSV94ci12bEdnREltR1V6OWY3VDZITEt4YUdTUnVsSE5oQm9hMEkyeW54QlZadmZBSE0xTUNYU1l6eTRJak5JQVVTV2dEWHl6TDhCdHRIQmI3TWtuYVBZdXFQWmlMdEozLVJ2b19TUQ?oc=5
 
 ### TRT-16 lança edital para prorrogação do prazo para requerer pagamento de precatórios judiciais - OAB-MA
@@ -358,6 +430,14 @@
 - Date : 2026-12-02T16:26:52+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMinAJBVV95cUxOOFphMkhBMHROZ3U4QlBCRjVkSFAwLVdHeFJ2aWU2Mmo5Ry1Jb0FUc1FOVTZrcmlfRXFuTHdNbVFWOWhMamRKcW5PSmFfUUQwZ1RRM3RrS3Z6cmlZR2JVWDROWFZ3WTdDMExTWkJhblpZYTA5UTJ3cWIyZFplWUQ2LWMzNVZnU016R0lyaUxuT1pEY0N2M2lXNXdBOGlHWlFMX0RGVUhobDc5UzRoNk1heHdISHZXUXJieHRDRDlfTDRjcmlDVDNFTzZRMl9ORUtmcktvSy0yeVhxU3VaZ2FGai1WRTRYOWFDWndNMzE3YlNacjJMTVNoV2FxVjBGVEF0ZFItOEo3dlY1LWVBT1Z4WWVtbEZ0c1FzZTNvag?oc=5
+
+### Online il bando per la partecipazione alla Thematic Week di Mantovarchitettura 2027 - Scadenza per invio abstract: 24 gennaio - https://www.unesco.it/it/
+- Domaine : Financements et appels à projets
+- Éditeur : https://www.unesco.it/it/
+- Source : agrégateur de presse
+- Date : 2026-12-02T14:31:57+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb2Nld1E2Tlh0OUpEdzI2VmZPZ1hfc2hXcmFJb0xUWUhVeWp1SjV2S3UyNHplTzR0NXEwYUlkczdwbFluTEoxR1RDNWxkaHA2dmt0cE1rVFJYT19RTnpLWnV5bFAwblRYUW1qYk5mZ2hENktYWVdSVjF1cGJCMXFwaEF2WHQ2aU1zWXdNSER6aXJkTENuOS1VZWZtY0Nibm1zQkxZMHVfOVZ6R0xMTzNLSDBYcHo4b3l2dlRmOVV5VkxOVHlsRUlWUm1STDRFMHZ4SktvMk1wc1I4QTR3OXQxSVZRcnBlRXVO?oc=5
 
 ### 02.12.2026 EDITAL DE DESCLASSIFICAÇÃO POR MOTIVO DE COMPARECIMENTO PARA FINS DE EXAMES MEDICOS ADMISSIONAIS NO PRAZO ESTABELECIDO NO EDITAL DE CONVOCAÇÃO PROCESSO SELETIVO 01/2025 - Prefeitura de Cubatão
 - Domaine : Financements et appels à projets
@@ -382,6 +462,22 @@
 - Date : 2026-12-02T11:47:53+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMimwJBVV95cUxQZjlJSmk4Q0k3TGpRazF4M3U4eEZKNFdIZUVIWGJYc0RidTJQZVFEVzBYZWppU2NtNm0xYXo4WnVWdS1OUTYtZ2htX0xwTERpM2JsTHd0S0xrQzFzSGVjN25Kbk5PVGJvdW9JYzFDVDdMUks1aXg1dURwVWNfWXB4MzY5Q2xjTm9tdUNRWm44YmExMnpZTTBiUlUtUF9zNE9PNmJ1eEtoSjZqT2ViMUFEaGJrSjZ2OWgzNkRvZGIxX1gwYlYzMXJYbTJTNGxoY2ktLTE1eXhsQnZUZ1hIendSTElpeWNXamtJN1lESWpOOUQ3TlRneEQ0b1k4clRySEp5WlhvNnNPNDI3VW5XeUhKV2xVX210d1RFNmtj?oc=5
+
+### Nuovo concorso docenti, abilitazione entro il 31 dicembre 2026? La scadenza potrebbe slittare. Pillole di Question Time - Orizzonte Scuola Notizie
+- Domaine : Financements et appels à projets
+- Éditeur : Orizzonte Scuola Notizie
+- Source : agrégateur de presse
+- Date : 2026-12-02T11:24:49+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWDlOWmN4MXRSX1huUTdINUpPNWROcS1RbWY2RmJSdEFCakVxUlRKVDJqWlktUGYzckNYYVUzWi1ZQ1VsQ2xET1VHckxBbW9OTndoeUROdzBJbXczSFNVNnl2aDE5Z1EwUXV4WnR4Zm95bXkxNEtrcVdOSlFvZEg2NUhRN1NuMWN0eGc2RGZrb296RUVZam1qT1dHMi1jcnJ2dDFNM09JdVJEOThtY3FiVVVzakFjVUNvYjE3TTM4MmwtYlNmVzRINE8yWloweG84Q1VUOHA1a1pXX0FvMzU1QnpR?oc=5
+
+### Piano Casa, a giorni il bando per il recupero degli alloggi di edilizia residenziale pubblica - Edilportale
+- Domaine : Financements et appels à projets
+- Éditeur : Edilportale
+- Source : agrégateur de presse
+- Date : 2026-12-02T11:07:51+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHVsRWhIZE9HeDRULXJuaGZUMnZ2bTFva0FrdjVza1ZMc21wcno1VzBRSE4zVHA1NlM1M21qSFVtc1lSWFVFdEpkTUI3WERBU3NNM2plUWVXN1BadnBUekd0OWlNYlRDY19Ja0FYWHdVUWVhaUxCV1RlSWpXWVpRQUhOYmlhWDdWcnZ1aG50Ym1FeTU2M3pfWkFIVXJ2bW5nMzV2MFppQm9DR3NnQ0hxMDlnOFdQZ9IBuwFBVV95cUxQd3cxV3JoNVhJRFpPWVM2VnFOcE1jT2ktNl9pVklVbDRQalhHdVZfaDJGOThqZldraEtNQ2RCR2xmR3FyRTY2MzFKaWVKX0hxYm4xVEYzbWstQnNzNjVBT1lSd0JPZEFxUHppVTBvOUhoMmxLRVpsZUpyOWZIUmJjNzRZVFZwV1Q5Y0tJcUx0U0lqXzczV21LOHM5VmpGTlhZNXlaVlpDcjBjNzE0TTJfTFlBeXVCbmJYQU9v?oc=5
 
 ### Lavoratori stranieri in Italia: una nuova guida per assumere nel rispetto delle regole e dei diritti - Stranieri in Italia
 - Domaine : Immigration et visas
@@ -431,6 +527,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMic0FVX3lxTE1mSTZGbUNBZDk1X2dYcXA3NGVkbHB6eEpGN21yRVVLb0M3b2tnd3NqbTlROC1TS3JTM3h4Z2NZNUpKbk9SRWV3ZGJ2cUQ0Wlk5amJlU3h1MXdlZnJXdGV4NGVfX2xBblVPRF9pcjlGM2tRQWM?oc=5
 
+### «Energia allo sviluppo»: scadenza prorogata e finanziamenti per i veicoli - Comune di Riva del Garda
+- Domaine : Financements et appels à projets
+- Éditeur : Comune di Riva del Garda
+- Source : agrégateur de presse
+- Date : 2026-12-01T23:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUN4T2FQbHNkbHFJZktmbzRWajMyRVV2X2VGTUhZRUNVUFdjTEpfM3ZPS3pDYVZfVVFhUjhJZnprRHZEUng5Nm1abjBlRmt6VDkzMndQel9RcDBnZkpQc3hlNnMzT2lsMnpId3RZUVpESnhxcldhdXAxRFlJenZ6QUprWUdzNE1EcVFIQ2xsQy1lbGhGdEhxZUprZ0tOWXJCQ0Y0cEp4QkZndlEtV2RaMnh0ekpROXFsaERid0NPbUU?oc=5
+
 ### Territori di Mutualità. Educazione finanziaria. ITASolidale ETS apre le candidature per 4 progetti - LaMiaFinanza
 - Domaine : Financements et appels à projets
 - Éditeur : LaMiaFinanza
@@ -438,6 +542,14 @@
 - Date : 2026-12-01T17:33:21+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMizgFBVV95cUxQR2VLUm5MX212dmFucVdPSU10RlR1dlktOXRkUjBNYjg1Rnd2R0EwUnJobjVyZUdMY29aZlIxR1lwVFkyMnlqcHJnY1dGcHROeTVhYUNWVEtVZFcyUXJtaUlUZGhwMkxhN0R5bU1yQklwZzU4V2plNVNhUmR3NFo1LXJzOE9QdlJ5OGlvQ3JOYlFYSmE1TFRZa2prZUpkVGdpbGxHZmFyVGtwb3JlZ2Q4OEhzNWFTRDZ0S003LW9ieFpVT0FUTDdrQWtZTFF3dw?oc=5
+
+### Terza edizione del Bando vEIColo: online gli esiti della seconda scadenza - Cassa Depositi e Prestiti
+- Domaine : Financements et appels à projets
+- Éditeur : Cassa Depositi e Prestiti
+- Source : agrégateur de presse
+- Date : 2026-12-01T16:35:15+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzJpb1FveFFkSEFvdzJuLXJRZHVoWUYtclVoYnFSM3oxdEtsUmUycFNEdUlMR19HZ0dpaFh3VWJOYTBmdWxBLW5oaWU2c250YTVNckVyQXdDRG5lNkpRQ1FFajJmaFVFWmtBdWE0X25IbmZmMU5reVN0VjcxM050emVYXzF3UXdqUi01cmxTYTdUX0d5VTJieWM1SlhDbHZTQkZwX19VWFRGQQ?oc=5
 
 ### Concebra: edital amplia prazo de responsabilidade da Triunfo por dívidas - Agência iNFRA
 - Domaine : Financements et appels à projets
@@ -447,6 +559,22 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMipAFBVV95cUxNTExEcTBQQkxYTUVESVdEVGozS0NhUkNubWhIY1ZPOGlFdWlmTUllSk9MNGc3V3hUZnJpLWRqQl94ZGk2dXMzODl1Z1RiN2ZLVTRLb01uenI5M0QtOS1kOUdHcWVvYjZzSFV3VUpxellVc0d6YU05RTBySEdYem1OQUE4bnE1Y3gwcXlXR1p2UXlrVjQtb1NWdXFkVDVSekdPRWJUSg?oc=5
 
+### Bando "Energia allo Sviluppo": scadenza al 30 gennaio 2027 e apertura ai finanziamenti per i veicoli - Ufficio Stampa della Provincia autonoma di Trento
+- Domaine : Financements et appels à projets
+- Éditeur : Ufficio Stampa della Provincia autonoma di Trento
+- Source : agrégateur de presse
+- Date : 2026-12-01T15:17:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEhjQ0ZJXzRXcl81dHR4dzhLUjNpSlhfRk51a18tcmZYQVlTdk5WWWpXLWp1MHhuS2lya2VoLU1Xd3dWSlVCLWp6UlZSdXZtalJRRVRzMnhKak1tRWtOZ0E1ZzBDR1lqX3ZjQ09nQXpLSVlJVEhWckNCWFR4WWx0VnRWVjlTdnNBQmVUNVFiU0NWX0VTTjZCenN6UlZsRFA5WmlEemFQaV95ZXVVWmI4R3ZVT19KVlk3UWNSSkVmd3FjMzdtVGg5NHVkajNIN01nX0tpR0ViYXZ3NmNUOE80VlJKcy0?oc=5
+
+### Assunzioni agevolate in agricoltura, dal 1° dicembre incentivi solo con offerta pubblicata su Siisl - OmniTrattore.it
+- Domaine : Agriculture et travail saisonnier
+- Éditeur : OmniTrattore.it
+- Source : agrégateur de presse
+- Date : 2026-12-01T12:53:46+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTUI4S3FnemdKbWVWZVFpSkNuVTdqakZFT1FjMnhkRUs0RVFsaFlBa0xTLXBvaFpXemNRaEhTUTJaWkNCY0ZyNlBpZWtnbnJZcjJVQzBvUXRPWW9OVjNFaEg2c2RuQ3VGYVM2VTZGRWlYWUYzTk5QMjdyQzhUTWI2d2xzOEVaUFlxZG0w?oc=5
+
 ### Trabalhadores temporários iniciam atividades na Sesurb para reforçar limpeza na temporada - Município de Praia Grande
 - Domaine : Usines, logistique et services
 - Éditeur : Município de Praia Grande
@@ -454,6 +582,14 @@
 - Date : 2026-12-01T12:27:21+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZROVlwUmt0UTFzc0ctbUFQZTdVdHBEMFJpc0Z0NVBQRHZFOVhUa3k2Nk1tb3JpemNDcl95YnBDVHZzMWlTMmpxSTFYUnA1MG9lUU5Eb2F6VnBZWWZJS3RSRnVROWo4YVNKUXdqeUxxMDdONFJ2dUFWVUpYMC1waWUtdGw5NmhWVFhMakpEVWZZTnpuS3FTWjNjVGtjdlNwbDZ1T05yS0FYbGZuYy1BZ1NIQjhTcllkcXFGWVZZR25LdnFma3ZHdGhYM3psZw?oc=5
+
+### Terza edizione del Bando vEIColo: online gli esiti della seconda scadenza - Fondazione Cariplo
+- Domaine : Financements et appels à projets
+- Éditeur : Fondazione Cariplo
+- Source : agrégateur de presse
+- Date : 2026-12-01T10:37:24+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFVDT1V6cXU3OU53R2prUXdUZWNxOXM5RTluMEZhS2VEeGdQNkxLcGZxQkJhS1lVSnZuSXNWZndtUXRaV2hqZnJ0elFLTzA5RnVqMFhIakJ1ekJTVjZBTlBuZFFreHk0SEVPcU95Zl93N01jQXV3TnNXX3V2MEtqVktMM2dvbUlXVmF5UkNSdEIwSzNTVkxSS1ZscVNoYWRIanZ3cldoLXZZdw?oc=5
 
 ### 60 bourses et opportunités de stage dans des entreprises internationales pour les étudiants en pharmacie. - Vietnam.vn
 - Domaine : Formations, études et bourses
@@ -500,8 +636,16 @@
 - Éditeur : CalMatters
 - Source : agrégateur de presse
 - Date : 2026-11-30T13:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmhrUU9KRWxSa3FicmlPaUJBSjJGOUZjT1FVaWNsZnE5TEwzdVZRMmEybHFpU01uMS1hQW9RYkg3SFpWMXZCT1BucUI3TmFFYlQzT3NaZjNYTDNsR3JfWUdWWjZhTlYzSUZJUF9aZkM5YlBfX2dva2trMnJHQWk1Vmx3SlJoRExSMHk2MnM1aFQ1RWhDWk5TQ1FB?oc=5
+
+### Bando CRUI per 22 tirocini curriculari al Quirinale - scadenza domande 9/12/2026 - Informagiovani Parma
+- Domaine : Financements et appels à projets
+- Éditeur : Informagiovani Parma
+- Source : agrégateur de presse
+- Date : 2026-11-30T09:39:37+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY0hiSDV5V1Q4N1diY29jRjJ1TmdHZy1KMUVXNUozTzVxTlI3bHZMczNBdjJPSmRISzhQdThtQ1I4ZzVPX1VWay15aDFqU3N1dVdEU3NPZVByaUVZNkc2RXdHVnFaT2RQbThOQWc5aHNoWXlQNXNLNXgwMmVqajRnNi1Va3lib19SXzNtV3NBVk41el83TVl1WmtSSUlTdkVQenl4N054T2xFUXlHZ1hiTXZsRFN6VzhtZzMySHpfNkNPMk5McU5ieFgyWWJfLXZjSGhObjJ4cFdSSXF3OVZvbU8tMXZxcWhK?oc=5
 
 ### Green Card por empleo: qué cambios propone el Departamento de Trabajo para el trámite PERM - Clarin.com
 - Domaine : Emploi et recrutement international
@@ -524,8 +668,16 @@
 - Éditeur : Immigration.ca
 - Source : agrégateur de presse
 - Date : 2026-11-30T08:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1p1ODRzVDFqaFBpZmY4VlhfcGN1N3ZCVFFQXzFlNk00MXVvNHRubTdsMlpibXVFbG1lbUE4ZnJSRUEyc2h1c2pWME41cWpOaFdVT2habkg3QldjRnE1b01oMEZRSWYyZkJCd3RDME8wRnU0SVdud0RGU3JkWjZuaFVyY3lEVm5YYVVXcA?oc=5
+
+### Culture Moves Europe: programma di mobilità lavorativa in Europa per artisti - Scambieuropei
+- Domaine : Voyage et mobilité
+- Éditeur : Scambieuropei
+- Source : agrégateur de presse
+- Date : 2026-11-30T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEhnMXVVLXNEenRUbnhtSXdpemZ0bnhycDM3ZFc1OWl0aHlsQzVNTVNCVzZOdHgyVl93X3ZYVHVGWGdrUlBXR2x4QWdZS09hMG1TdlhRZm13WmdyNlJtMHRreEJpcjZqTTJtSzVZeUlCWE5YOFpqM1dZdE54SEd2UW04bjFQdw?oc=5
 
 ### IBM dejará de patrocinar visas de trabajo en EE.UU.: ¿qué pasará con sus empleados extranjeros? - UnoTV
 - Domaine : Immigration et visas
@@ -559,12 +711,20 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi0AFBVV95cUxORmExNklCMjNpdFpVczBRbl9xdjI0OFpjX3dZRmpkNDhRSGNEWWN6ZE1ES3dTa1V5MnlLZWtwbHNBNUNwWlFkTnNpNGRyZ0NEbWJEc3RscDB1S3dMb0VFNXB3SHFmZk5mSXhKT25feWgwTVFnWl80V1BJNE5iRHU1OFlOaXRlSWNDbWhfRzYtUXRCQzIyVVBFcHNqM0I0ZEpINDhnLWU1am0wSjJfdTJvbFp4WW1pUGNPMFpBc2V3bl9fenpESkgzcTk2eGFyM2JH?oc=5
 
+### Otto per mille, bando Cultura e Scienza: la scadenza e i requisiti - Sky TG24
+- Domaine : Financements et appels à projets
+- Éditeur : Sky TG24
+- Source : agrégateur de presse
+- Date : 2026-11-28T05:51:22+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmtlUndMdDBwMWRuMkFWX2hBbUtCTW1pVl8zR0tFQzZTSkZpczZCNG8zSnhzS05zbXhSMjZkWXI3NU9jUHlENDM4U2t3NkFQRW1JLW1VNmpNQm9aWlg2RW9YVWtpQmV4TmZfVDl4QTJFczJqUHJLc2FxOERBNDVWZzBnRXpiOGtTTllOQWNweURUSV9XQjBLS00wQQ?oc=5
+
 ### Foreign workers demand right to switch workplaces without letter of release - The Korea Times
 - Domaine : Emploi et recrutement international
 - Éditeur : The Korea Times
 - Source : agrégateur de presse
 - Date : 2026-11-28T03:27:03+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGFBcS1WUFJGenNvbDZXMFhOMDlTNGZJT2FDZzlBMUczc3FmdDF2OGZuWFZoNkdCV2V6Q3djSE1DM01pNWR4X3NLODhuZEdZWm0wVWw2RFYwNUlfSWVSbFVKb3VzbWgwNWI2aGc2X0JUWHN2a3FjdXpuYzlaR2UyNF83ejRnaWFoR3VsNnpJUG0wX1BKLUpyblpuS1J0NENvMzJnVlZPbGY3RXZkZnp5SDlNQ2d5OXVRY2ZEWHRrTDBWZUdDRVNILWFXSUVNbTBoSHU4empCY9IB3AFBVV95cUxQZldUN3pURFM5bHA2bTJhZkNlYjJ6ckZ5MTlXdnlkZmZHZmo3VGxaQkFzX0EzSmR5X29TRElocWZfRnJZekd6NTRaTTF0aEN2RWVSNmQxQWV5aGIxd19qLUdMNVdNNHNoblM5X0tMT3ZOMHU0RlRVT3lfeDhqSlFrdWdycGhCYXo5bDFfN3F0YlFMWTluOGJ1WUxSUGhxUDBoZUZlak92QmNFNEFqZ1ZzOXFtS2t6YTBhZjJzS3Rad0d0V0FrcGtxa1Q5bW1YNU9YNDM3bTJ5WXpCRVEz?oc=5
 
 ### 70+ Scholarships Closing in December 2026 Worldwide for International Students – Fully Funded Opportunities for 2027 - Global South Opportunities
@@ -598,6 +758,14 @@
 - Date : 2026-11-27T08:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMivwJBVV95cUxNaDJzdlV1WXRqVmVmS0VzTmJQSGhVQ2h6dkh1N3hxTmJTWlJxbmpoMHczMkQzU01QSWVVR1dCeHlhQUtULUNPdEtOSlR1Ulc0WExCN2VVOGUyLXQyWmRNYTJTMURad0NJbWhDdDhyWFUxUHVtWWNrX1ZDMXRqaWtqMVZWeUtXYzQ4WV9GVkNVZTBEV3JPeDBLNHo0Sko1UWY1ZUZVQ29qTldmSmdjb0JxcDNYdHVaRkRvSzRhbHRIbHBWeWN6SzRLLWFYZjFTMkpTLVljRXgxYkhTb3JGUnFHTzB1M2hhSmZHczlaWE9EcHF6RlJMNmhRY1NjZURUVWhXcTNib1k1cVVuMTRGeHdYdmUwdnZSU3lLaGg0cEZwNzlYRWVsTTlqbWVEV2szOTZoLXBPdmtmZjZwUkdQQlUw?oc=5
+
+### Voucher percorsi studio all'estero in paesi UE o Regno Unito a.s. 2027/2028 FSE+ - Provincia autonoma di Trento
+- Domaine : Formations, études et bourses
+- Éditeur : Provincia autonoma di Trento
+- Source : agrégateur de presse
+- Date : 2026-11-26T15:31:52+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMitgFBVV95cUxOZU1QbmhVTW9xTlBiU1pabWpveHhuZUNOc3l6TEFmcHpRZTNkYVFOQVNKa3JSckVRRF83b3JZN2VyUzdnUDYtY09NR0FXQkk4VEZPd2dvZHVSSUptSXdnNTVBWWx6aTdBWHh5bDNGZ2RQWDRNaERUR2Q0VDRncXpMdmlSYVFtcUNyY2o1bWNHLS1GajZta29DWHRHajZHRUx0RHlRZmFyOXUyQVU0LS1fc1pMTVFWQQ?oc=5
 
 ### How the government has gripped the migration system in 6 charts
 - Domaine : Immigration et visas
@@ -655,6 +823,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiigJBVV95cUxNa3JSQWEwck9pTDFvcElIQ2piWm1STnlkdlFuUEdLak1lanVObk9oUXMzdGlKOXRvdWg1YTBEd2hiOVQwR1k0UlRzS1B2QzRpaEEzbzRPTnQ2eXR3S1dSeDJWbS1KVWN1eUtJREtiWHRRa0FSSWNFbW0zOEE4Z2VCV0xzcHJiNVVYRU5ycmJLV3p2MmhnQzl5TE1LUUw0TUJiYzItUmJ2Q3YwT2xEaDFCOW84dTZ3MFdKdXpVLVFoYjdnT1p0bHJmOUxYSXl3YXZxSGRBNTFpNW9haDU1Q3Zwa0FTRnFlRm43eTZ1aEhBc00ySklSOTB6dW1PWnlGdkFId3FxUlBtX2lqQQ?oc=5
 
+### Randstad cerca 4.000 lavoratori per Natale: opportunità in Gdo, logistica e ristorazione - Industria Italiana
+- Domaine : Usines, logistique et services
+- Éditeur : Industria Italiana
+- Source : agrégateur de presse
+- Date : 2026-11-25T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMilwFBVV95cUxOMk9VdkpHcG9XUVh4SmZ4dlp4c2JJRHcyZlBHMjhHZWxhVnJ2Y3pOZG1lX211RHNvWmxQd3dUN25FbFhyOWRRdVo5bGVidUZaOGJfWThMUzdPdjhkbzdVeWdjaWJ1WW5pOEhKZGhGamJrTmFlZnRxc0dNelVTRXlMbzVUQ0tvNlFmWDZQTnQzeUNpbzFVWWRr?oc=5
+
 ### VIDEO | Ministerio de Trabajo anuncia empleos en Canadá con visas de hasta un año - elsalvador.com
 - Domaine : Immigration et visas
 - Éditeur : elsalvador.com
@@ -695,6 +871,30 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMilwJBVV95cUxOWEM0WEg3OFFIRzRteUh4Q1Etd2YwZ2NDdTkxemY1ZVpBUVFuNzVmTHgweGhuSXhLV2ppUGpkaTFQazBLVU9vVUQ1OWNIb0hBQXVXbXhKNnZwdmE5ZmgtMVFNLTVncXBSRkc1bjQ5dWZNRU9JUmRONjMtRVU0eFpZUzgyS0tEWkhKQy1mSk9sRFQ1cXc3YWNxczlXTm9BQ2RSMW5mWWlHN0hrandWYy12RkJuazViVER1WjUzQlZkSFR4dEJ4a0lPVTlHaDFQUl9tRmZMUUNaTnVIMkE3cUlvcnp6TmVnUHZwN2ZpNUN0aWxCQnh4R2tNNHZrSGdVVTMyT0hQOVpxV1hCNDdVY3U3ZWFFaEJndm_SAbICQVVfeXFMT0pidEdmcVlnWDZiQ2Zqb3kyWlhZLV9pUHlyT1ZVTlFLVS1NN1lUQ3NpX0drU1Fkd19ROVVhUzFuNlFrbi1EcnRxSmRoZE0tZUhpZEdISW9XN1pvQkdPMDBqMy1MVjU0NTNhWGsyOTRQcmR4M0tOMGQwc1ZuOFpzTUxvb3BOV2pUTFJuSDh1MjdjRElMdE40TEdJeUtVRDVYSlptblZ5V3h1RkJaZ0N5TUJQU2wybG1fcXlKWG1tZnZtYXJHS1JSZER4MzEwVnhmQ0NvVEoyVm9WeVhuamd4SmtCcTUxV1plRHpwazBZbnlaMmdDYWdRY05MZWYxWFpqVXcxTnpkSDZXZWVMdmlJS1NwZFpoQWNvSEQ3Z3hMekVfRDhQaVhwaHFBRVVHZzdOQXV3?oc=5
 
+### Borse di studio Bogliasco 2027 per artisti presso il Centro Studi Ligure per 1 mese - Scambieuropei
+- Domaine : Formations, études et bourses
+- Éditeur : Scambieuropei
+- Source : agrégateur de presse
+- Date : 2026-11-24T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMib0FVX3lxTE9MU3hFekE4YnNYZmF0b3JCWUpkdUlRZmxqV0h2VExRbFFPRTZvQ2N5cXgyV1ctSzF1QXpiNHdpZG1VZ1B5d1RUR2pGX0g0YUkyVjdkS1JudG1ZTERyWDRfa0hyRXh4RUwwemt0Q3ZtVQ?oc=5
+
+### 59ª Premio Paganini, prorogata al 10 dicembre la scadenza del Bando - Il Giornale della Musica
+- Domaine : Financements et appels à projets
+- Éditeur : Il Giornale della Musica
+- Source : agrégateur de presse
+- Date : 2026-11-24T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGFkQWpjMXZJbDk3YndsMkthOXAzMHhmX1hjTFhOd3pyRy11cHJUazFMcVQ0UF9JV3A1OGFzSzlHR0RKNGlsZVRCdktjOXYzaUtkVzBhb0JPMzJXYzhnNFNWVjVneWc0cVRpNWlUdENSSmxYdUhMR2ZuMDgwNE1QbTVPblRMRW13ZVNrN1hIUkd5ei1zZWdYbmFYTjk0OWJPU25pNC1WSVFBaGFrbnA0RFBR?oc=5
+
+### Concorso ASL Roma 3 Assistenti Amministrativi 2026 da 131 posti: 12.805 candidati e nomina della commissione - Concorsando.it
+- Domaine : Financements et appels à projets
+- Éditeur : Concorsando.it
+- Source : agrégateur de presse
+- Date : 2026-11-24T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHlpdjl5WFljUzhpM0MzTE11bDR4TWpDYm5QbkNPT1NzZFNMWDBGa2dRdUI1NEM4QWNJT3FVckZqRnM5T0dhMUVUMVBwZy1rMkFTSXdXbzRPMEpacHZtcEM0bGJfVnJkQ2lrbEZIMlBsYnFQMHZWeWwzWTd0VTBIVW9SYUtweHZIMmNN?oc=5
+
 ### Romania: New Unified Work Permit System and Online System Implemented - Fragomen
 - Domaine : Immigration et visas
 - Éditeur : Fragomen
@@ -703,210 +903,12 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVhtcDJocjRXZi1CSkhyYjRTb09WUVItZ3pWM2gyNnNPMTdJYWdJQ3Z1NVV3RTVlb2Fqekx2aGtJbnNCMHcwSWVvVThuc0NwSS1tamswamFqWTZLNFRBZzJmNW05cV9UVjh5M3FrUGdseWN0LXZCQXZGajl3dDduXzFwYm5sZFMwQ1piblRvdzNKdHlZSjNmNVRIQ2dYOWwxM3RCM1JnZGlyTFk?oc=5
 
-### Assunzioni agevolate: dal 1° dicembre 2026 nuovi adempimenti per hotel, ristoranti e imprese HoReCa - Forniture Alberghiere Online
-- Domaine : Usines, logistique et services
-- Éditeur : Forniture Alberghiere Online
-- Source : agrégateur de presse
-- Date : 2026-11-23T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVh5TDBlcEdjZXVBSjdGQXU5TjFiXzhYdU8yMTh2TFJGYXo5aWFtMDZlR2p6d3ctN25uQlpuR0hEMFRISnhNcG85SzlXMkhTcTE0clpPNm1RNkJfN21ZUUFFUVpVc2QtZVdhZW42aDVWMWMwMC1zenVMQ3h1RHdJNFQ2ZTdwYlp6YkZ4RGVXbGt2RnA0M3FNN29TRHRYMmVqNnFIQ1BhSkoxMGpoTkdkOWR2VV9IcEN5LVFycUtrVVZMeWN4akFsSDd1ZmZLNnQ5T0Jqa3RITFZoQXlRUVVoTGZ5LVFpSDRkVkE?oc=5
-
-### Proroga del termine di presentazione delle candidature: “Lo diremo in tutte le lingue: FACCIAMO SQUADRA!” – Giornata Europea delle Lingue 2026 - Ufficio Scolastico Regionale per la Sicilia – Direzione Generale
-- Domaine : Financements et appels à projets
-- Éditeur : Ufficio Scolastico Regionale per la Sicilia – Direzione Generale
-- Source : agrégateur de presse
-- Date : 2026-11-23T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSjJyU3RMeTJaS2pnVFJ0dlF0NERBUll5SjN2bVhoUngwSElWeUMxRWVaTkIxUGJtRUV6T2VMSE4xYTlnQ1ZjMTl0R3hTRm5XZ2FPbGktal92ZGROeGxHTWs2VERDLTJfd21xLWdMdzZxaU8wVlR2MXp3UnFqTm9kV01SQnY1YmtDb0ZJdlNFQ281dElBR0lLbDBqZm0wS0x6eWlpNnRFdkhRb3ZxOVJaLW9qSjNvOHFrUmZ1blBJTGxNQUR2NVRDMnplMUV0ZmR6aWFodUdNRlZPOEtjbzlOYTNQR3lkMkM3QVhIUFFyV3ZoVFNXbHc?oc=5
-
-### Trabajadores con visado H-1B están hartos y abandonan los puestos de trabajo en el sector tecnológico estadounidense - Bloomberg Línea
-- Domaine : Immigration et visas
-- Éditeur : Bloomberg Línea
-- Source : agrégateur de presse
-- Date : 2026-11-22T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi_gFBVV95cUxNenhSVXF2UzJmYnlrbXJId0ZTWjVKY1hJOU1RT010ek9paXVIbHhucVpZNFhYdlo2WC1kb2poNlJZU3YtSVFydnRBTzhHSnFXZUh2T1RCcWx0Sl9JSXVxaWstVTVDTHJOejJMNENQZ3MtZ1hJUTZ5Y0Qxb2xVVGI3eFBLOTh3blR5MjZEWEk0cHRUZThjWGg1bXZ0R3ZGMUpxV0R4ZEpHM0MzZE5FNS1sOGZOLVg1Ty05Qy02bVoxTjJuZUtXZmVEck1jZnNmSjNPZXJScTd0NWhJSHFjTm9MWDdYZHc2Z2NvU09WQVp2RVk1OVl5X3dnX3lnb0dTZ9IBkgJBVV95cUxPVlVMZ1ZwSTF0LXAzbnZWbFpDc1EtTVlkU3JDTjRHY242ZVJLRGQ3NFZoY3BRR2ZpOTkxdHdYeGd3V1ZIRkYyODZjMzM3Z0JUdENZeVAtUFBrdXhvVjBuZGdXNXlKQllQVTFaNGt6ZDAxc0Z4SGRWT3BlbnpFRUxnd0xrV3hyX1ZPUGFISE9LZW5SUXNZa1Axay1kNGlsbm12U0ZGM3ZjNExfLUs1blc0Tk5YRWxFdlpjTDJhbXhfWE1iMm4zR0ZiSjIxRDBaOFhDUk5JVExyLUdhWFlpMlBzNWp6TU5vQkw5ZnJySjVDWUQwSDlERU82ekpqNnBFWURHU3pQV1ZZTnAwVFdFVlhPNUt3?oc=5
-
-### Almacén en Miami busca trabajadores y ofrece 17 dólares por hora - Periódico Cubano
-- Domaine : Usines, logistique et services
-- Éditeur : Periódico Cubano
-- Source : agrégateur de presse
-- Date : 2026-11-20T19:50:21+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
-- Lien : https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnozdFdEaDg4ejF3TldEQnR1UzhZRWx6RGlzVWI1azhiYVJUUWFjVWNaaUJmbUF3bVdpcXV1cXd6QnhJOUpsNmZ2dUkwZ0JRQWxhSHRWVFdyUTBsUkJwaFR0TE8zajNLNnU1b05sUEpYeUlqSmtiVUdQUktuUjZqRkJRRnVDSDY4U1HSAZIBQVVfeXFMT3dPeFZ0elRTVWRVbmpuSGxMSlBYemFveGJwZ3JocDJPMGFqLXpkeWNkN3Ffdmd3dkdkVlQzR2pDLU1DUlZDR2FJVFR0ZUdoRl90MG1WTmFLZWF4T3c3SHJCZUtLUkhQcXdpTVJCRjZZMnVackU1SUd4U1V5aUFVLUJnRW9Oc2tUcmY2cHNWRUVSOXc?oc=5
-
-### Un hotel del interior de Castellón busca trabajadores y ofrece alojamiento gratuito y contrato indefinido - El Debate
-- Domaine : Usines, logistique et services
-- Éditeur : El Debate
-- Source : agrégateur de presse
-- Date : 2026-11-20T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMlJSRTkydGFqdzJabXBTNGpkQ2U5eFVrdjlkMWNJN05LRkVlMFhodGttZXcxMHlhY0lQUzE0RTBTUGtvTTFZVjFNRWtBSnZYQUVuVjhob3FzNmxrSDk5WTRiZmhvMDhYVDNvaGdhdTY5YmFyQlJmcFZXQ1F5cEZpc2V1c3BPNnl4bDVMamZXVXFTaG0waDdSSXRyRkNGWmhGclpiNWI2VGtKSVdBY1I1cXVVT3FQU0Jkc0t4NlAwTU5mMHlIOFVuQVlyRjVkQng0c0R3RFpRZkhydEhxYms2SG5UTENya3hvLVFrXzNzMkVWY2tJcGVPctIB_gFBVV95cUxQSEVDeFVyd3I2dFh3VnFaYXVUSWFOZWFna1ZkRWk5N3NWRkNGVGlYc1FyN2VSaHhuMmQ4ZTFEWkhqQWVRdkZiZ3BkQ01ZcW9ENjI4dHoxUVpBSkJ4ak9LbUtLTEhlLUMzR3RDdU54RXNnRVFXMVdBOWNHb0VIWE9DMjlQaE0tbFBvM2RSeDlIQmpxY3J4aE16VGtvZmVuNm5GTTcyM2laN19KcHVRcGxyc19oN3p3bFczNXdnYmpZQ1R5RDRaTlp3NGNadkJkc0dtbmtqS2x3aFNXSG83cmhTdjVlYVFwSEZMRVlxY3BOczZIUkwwMkRPMHByY081QQ?oc=5
-
-### Top Scholarships in UAE for Indian Students 2027 - Shiksha.com
-- Domaine : Formations, études et bourses
-- Éditeur : Shiksha.com
-- Source : agrégateur de presse
-- Date : 2026-11-20T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWpMRW12VXd1SWxJOEM0NEMxQ1QwN3ZoTHEtWl96dUFfMTBVUUVVT2t6U1B3bjVaM0hOQS1ULTliNEV1ZklQem1qa0VIamU5V3d5TFNWYzNQa2w2N3UycWVucmVzb2dKVXlDS05nZHU4RTdZVjJoZl83U0JKUDlSWE9mQ2luUC1JQW91S1pNZ3h2Wm9jQnV0eTllN3RBM0FiN0c4SzR5Y3JaZw?oc=5
-
-### Oportunidade de emprego: Padaria Bom Gosto anuncia contratação de auxiliar de cozinha e balconista em Taquaritinga - odefensor.com.br
-- Domaine : Usines, logistique et services
-- Éditeur : odefensor.com.br
-- Source : agrégateur de presse
-- Date : 2026-11-19T19:07:22+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQnV0RzJQWTh3aHc1RVg1RE15cDhMRTZvWFJRNnk3SVh2TWFWYUdnYk5pVDdUei0zQkhBc3NMaGlfMTB6QzB3YjBzbTlyWUxVVUtYSkM1SjFraGVUWm9fb3NERVAzWFlhRGFxb1FqZWNSbTdXWnRaVmVRUVpZZ3YzOTVPOXI3dVF4ajdIM3MtcXcyRWt2VDhBSURRWlp4WFd4OEJNZFd5WnZhZUhySDFNWXVkcUhxc2wzM09LYVBweUhkZUM5cEZ3T2I4YnAydVJFSGtIbGJR?oc=5
-
-### Home Secretary welcomes new Migration Advisory Committee chair
-- Domaine : Immigration et visas
-- Éditeur : Home Office — Gouvernement du Royaume-Uni
-- Source : institution officielle
-- Date : 2026-11-19T15:04:40+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://www.gov.uk/government/news/home-secretary-welcomes-new-migration-advisory-committee-chair
-
-### El BOE establece nuevas reglas para las empresas en contratación, salarios y condiciones laborales - AZARplus
-- Domaine : Emploi et recrutement international
-- Éditeur : AZARplus
-- Source : agrégateur de presse
-- Date : 2026-11-19T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEwxU005VXhBbWpaZWlOZEJfVERHQnRfVWZmRTZLYjNnc1dfMy1aUGVwemk3RXJDUGc1OHFvVDNZb1Q4eUFxRXE1d0xrWnpGYk84d1hBYlZqMndla1RrVktjc2M5aXA5WnJjWWxQNGNiRjJMZVF4elF6VDR5SW80Yk5NUDRHYU12SWlvM3laSm9qeFZhaGJGX0RCVU1oNXN0alpJVHNBYjlFYUxOWW41QWJqa2p6dTRJckZJZy1lU08?oc=5
-
-### 177 trabalhadores do Hotel Cascais Miragem fizeram o funeral dos postos que ocupavam - AbrilAbril
-- Domaine : Usines, logistique et services
-- Éditeur : AbrilAbril
-- Source : agrégateur de presse
-- Date : 2026-11-19T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMUk0V0NXV0ZXRkpUbWdoQi11V1VOUmxhU0tPbWJpRnBRVHRjYURrVVJVSGR1T0Jad1kxb0ZDSGdNZU5Dejl4M2FZVWQ3Y3JNWkZWVnVjeGdhT1k1bHFxR0lnM3g1UFZzZk5vczV3OHFQX0Z2MFA1emVzUklSc09BX3dnVS1DVHNHOUFDMWxLUmhCa0tyTmNFOUgwZWZCQ3VGY0ljUURPYTcwNldzcl8wZllBNnVhNXFBZlFZ?oc=5
-
-### Movilidad internacional: diez estudiantes UFRO son becados por Santander para cursar un semestre en universidades de Europa - Universidad de La Frontera
-- Domaine : Voyage et mobilité
-- Éditeur : Universidad de La Frontera
-- Source : agrégateur de presse
-- Date : 2026-11-19T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWXRIdUhVc1d0NFZRNXViRUxwOHpXYTRZTDR6VXBRRm5YU2tSbHphMk1LYkVDMC03M3BaN1Z5bkc2amdFR1FYOVFQTG5WWUpidHRaaXk4aU9YYllMR0hDZmZXQmNCZ2xVcVdBY2xVbV9DZGNSVE1UQXRTc0UtczR5Y3dLbEhydkU5c09XOERGYzdPSmVmRDF2UTVRMUlycWY0UXhPeUNtSTY5UzR1QTJvS3UtVXJhbTRMbWVORmVLV3dHeG5aVFpfWW5TTXBDM0RrNXdzdmQ4UE5KcjVkcl9KVTBmZzNGNjQ?oc=5
-
-### Home Secretary's landmark immigration reforms clear latest hurdle
-- Domaine : Immigration et visas
-- Éditeur : Home Office — Gouvernement du Royaume-Uni
-- Source : institution officielle
-- Date : 2026-11-18T12:41:46+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://www.gov.uk/government/news/home-secretarys-landmark-immigration-reforms-clear-latest-hurdle
-
-### Jordan Bardella veut retirer le titre de séjour aux étrangers sans emploi depuis plus de 6 mois - Gentside
-- Domaine : Immigration et visas
-- Éditeur : Gentside
-- Source : agrégateur de presse
-- Date : 2026-11-18T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi3gFBVV95cUxQekF3SjhEakQ5Sm9tSjFtdDcwNFktd3I5VEQtRjZldkhvMmV6eVhwZFlWZ2RBVUJzLWt0OXpJOGVWbVh6V2RtMnJPRmR3RGttSDlQQS1sNG1MaEM0NjcyWXdvX0ZwSzhuVnRmSWd1OVVobE5aOFZTTnhJd2d3OFRLaGpBeTZLSjZPbnRRXzBHME9aUUxVLTV5LVJXdjRqdGNfaHZHeG9rejY1aW41QWlfWTV3bENDVG1zOTJ0Z25HX2pTVU94ajE3UU1aTUtJUnU3UmRRQWEtazR6RHp3M2c?oc=5
-
-### Cruz Roja logra que 45 personas encuentren trabajo en El Bierzo y reúne a empresas para impulsar la contratación de migrantes - León 24 Horas
-- Domaine : Emploi et recrutement international
-- Éditeur : León 24 Horas
-- Source : agrégateur de presse
-- Date : 2026-11-18T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEE1bDlMWHhreDFzQ2pyS1AxVDN5a0h4OXVDWC1nWGdpMmlMM0Q4aURpUTFxMHd3OFhuMnZ3T2xVQ0ZlTmU5VVg5RWgtbU02NHVwVi1zcFhrZGpWMlNxZWpZVEdodno2SDhRWlpWZGVxWlQtVFBTcjdmMi1pQU9VOFNOaFNoSDl0WV8yRWctV004UzJ0dzQ0bTBhSHFsejJ0QmpxT2VBRmk5M2tvRURLaHpoc0FSYzE2VzFVUDhrc3FRcjV1QzlEYzlacy1TYlpnbktwQXppV1o1aTMzeGlJb0FmRWMzd3hGc1M3RENmWjhyX0hocUJXcw?oc=5
-
-### Mercado laboral 2027: el cambio de empleo podría regresar con la mejora de la contratación - Noticias y Estadísticas - IndexBox
-- Domaine : Emploi et recrutement international
-- Éditeur : IndexBox
-- Source : agrégateur de presse
-- Date : 2026-11-18T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDNiZjFuajE5N0wxdEx1NkdWMGk4VHZBblM2eFdTUTJoa2pRWm1yeklHQkhVRzRxYXBBZTRKQzQxanVSVnBPYlAwOWtCYllLSXVfa2xuQWJZMElWZHdxLTRrR1FSc0VzS1AtTnBCRW5QTGo2Wk8tRXgzVE5zT3dmbWVjY2lJWEtXZW00cWFIWDBTMGxCRVc4QQ?oc=5
-
-### Hotel Cascais Miragem: trabalhadores marcam presença no "funeral dos 177 portos de trabalho" - SIC Notícias
-- Domaine : Usines, logistique et services
-- Éditeur : SIC Notícias
-- Source : agrégateur de presse
-- Date : 2026-11-18T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMHpyNjBJdVozNExKSXlrQTBJbWdScUEzMDkzX29vTjJSQUUzbzRVWk9LeEJNWklkdHBDdTh6V3NrNTBMRGJyNTFqRW1XYkF6UWgweVdBY0FUaVpMVEFxT25tVTc5UUkzWngzbGk3dWtCMzdydVlHN1FUM0dua21BQ09IcEs0bkdOYVJMWkNBTzBQQ0xOZFc0YmJUYVhzLUNlQ011bDJDV3M3VzlyY1Q0QWltSjZtYmNiZWFRMnZqSmJxN2JocVNUNjJmaGZoRDFOTDUzanJCbw?oc=5
-
-### U.S. proposes tougher rules for employment-based green cards, longer hiring process - The Hindu
-- Domaine : Emploi et recrutement international
-- Éditeur : The Hindu
-- Source : agrégateur de presse
-- Date : 2026-11-18T08:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
-- Lien : https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMV9KV3Mtb2I5UXo4UnNWQmpuRlhHdWpwRG1JMHFJaEY3TE5Ra2F2alpxTHpwRDBlUXc4XzUwZENUSUdCdHN1M3RrSXhVWVJWMko1bEx2eUIwa05CVWZZcW5jbUktTW9jd1RKRUxwMjVJU1pnRVpTVlFyM1dWTWF1eWpxN3RiZTZCYnM5ZUxoc1N3SURZaXMzOUZwbWE2OENReWJNOHlNTDhHcTZ4M2tUcmlLR0pkNVp4OE5WUXJKNUF5UzlTYzdMQzNSUUhFTW55NkltRm8tYzVsZ2RS0gHjAUFVX3lxTE4zdUk3WGNtWkFfRE52TjdmX3lJYkFWTy1XTlNqRFk1Q3k0cEc2UUtxQ2JJckhmaS1obkZXd2w3RHR1YmY0UnU2MFB6SGZqc0ZXY3BwQ0FVbzlQelhDTERyNS1odEJqU1p6cHBuN1NPNHlvNktXSV9LQXZWb0t0VEx0OVF5STlhVkFTOXlLS2VQdE1WYklQTHBHaExkRFNoQ0VBbUliS0FZVHNsVG8zLTRJTHlUQzNFM1o0cGd1Ql9NeUVJZFdlaXkyRkhIdmlXWnhTSGlxYnByT0lwcmtSY0pxMnJj?oc=5
-
-### Montepulciano: hotel "Poggio alla Sala", a rischio 80 posti di lavoro; Sindaco Angiolini, "risposte vaghe dalla proprietà, siamo accanto ai lavoratori. Ieri il tavolo di crisi aziendale in Regione. Confidiamo in maggiore apertura il prossimo 19 novembre" - Centritalia News
-- Domaine : Usines, logistique et services
-- Éditeur : Centritalia News
-- Source : agrégateur de presse
-- Date : 2026-11-17T09:59:41+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiwAJBVV95cUxQVGRyMVh5cFNSeHE5enl6d29PUGh3LUVFdlg1UXZpSDBCQU96ZGJFZW14c29ZTUlhYzloVm8yN3AtS0xQSHFHdG1iemlHUmpvMUtNQTFoVGhER2dZUVFiOUdqUTRzdzlrc2RBMVBwSnRmWGxJcGJvaWhPTEY2ejhteWk3ZzRlVnJHeGwtVExQLW85SUFmT1FnVEZxNGpBbHFvTVZQOWthTzU5TkhOX29LU0EzMGdCM1ZNTGgwaDljS2NEZTJEUmpwVzhuOGlSV1l0aW4tZTdVUndCZ0xMaVZCSW9JTDRrTW93ZTRKT3FPUVBOdUY5VVdkWThJaVNnR194ckJXbjl6OUIyaHFWMlpvNER5V2tfdDVVRERkel9nV2E3NUZWZk5kYnlZZ3ZEcmhKendOdUVoa2RoNTQ4cW9UdQ?oc=5
-
-### Loi immigration et Circulaire Retailleau : quelles mesures ? - Juritravail
-- Domaine : Immigration et visas
-- Éditeur : Juritravail
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSldJdTN1cTZNalJNeUZMeU5Ga3J4Qm5mS0t2emxEdkRwUHdLXzRENWR1YjRhVmwxSTZOc0o5N2tLbFZud0lrWjBnQUxaYVVhRmpkTmdQSXdQeDh5bGk1czV3N1MxenJ1WEhXTzh3cHJCUXVYazdYYnA0T2NjTGFxX3VzWGtwZ0NtNmlCU1U3R3VOYlpBaV9LNEVxVzdaanh1T2dROGNBSWo3Nll3R1dydjVzSmVJTUFLNnNfWW5KeDJkcGxzWE1fNnhJWTNFMWJpdzcwSw?oc=5
-
-### Key numbers on Canadian immigration - Understanding student and temporary worker numbers in Canada - Canada.ca
-- Domaine : Immigration et visas
-- Éditeur : Canada.ca
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbXhjdlhHY2VLbnpYeUNVb0tNcHo3N2JadW85bFlDUjdqMmtHTmt5TkpWTnFnczhIYUFOeTB5T1E4ZzdMMzBWQlBlUVdGMmJoUDhSR3lNdEdlV3I5MU9fMnFXV0xlNzZRNWVFdE9vblBpdll5dGIxYmtxZHFic1FNS1c3ZkFLUXpZQzlWZ2xlSVZBNGIwdDVPRmtyN3lpZDcya2hfdE5wak4yNjE2aVZEWW14UkdCNTRMX1hUOGk0dEYyaVEzQzAzbmxkNWRKTlVHQnBOQjV1dlNXcDBFcFdBdw?oc=5
-
-### 6 ofertas de trabajo en Estados Unidos para enero de 2027: requisitos y salarios - Inmigración y Visas
-- Domaine : Immigration et visas
-- Éditeur : Inmigración y Visas
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiggFBVV95cUxOUG1KdGszalkwX0pBZ1dHbW1LXzNaN0pXMmNMTzRfSXFGMC1kdVdvUlhSeUdMbnAtYVBhSUV3czJ4Wnp3VnM3Tm5UTDBRN3ZON2dRNC1lVGYwTHpxWV9SN0F5UW1yaVlTWlhRVmhEYXNyZlphZE5PS3ExSkFxcWZaYkF3?oc=5
-
-### How to Find Seasonal Farm Work in the UK: From Instagram-Worthy Pumpkin Patches to Christmas Tree Farms - MoneyMagpie
-- Domaine : Agriculture et travail saisonnier
-- Éditeur : MoneyMagpie
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS2hDT1RuMzctdWlVbmJxRWkxc2l0SWFEMlV0bzE4LTRYSXdaMEFLR2pGQU1qbWd2d2pKbnFwbDB1RVlvdlFJWW9Gd2gwY3U0RVlJbW1FdkpSVnJNWEcya193MWtlRnl1T0owRmNGdDE3ZGI3QnZNa3czZFVpSE56MklWZjlWenhkMUhrOG14VGFBOXRMYTd4WlJDck1Tc01OY2FqekJ0MHBSNzdiTjhmVi16a2dseHBGdi1PMTZPTEtZVU1iRVROaGJycGdFOXA5eU9rLV90bGo?oc=5
-
-### ATE reclamó frente al Hotel Malvinas: "a fin de mes nos quedamos sin trabajo" - Diario Río Negro
-- Domaine : Usines, logistique et services
-- Éditeur : Diario Río Negro
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDU3VlQ3TmhqTWJMVmZvNElvY0hzcEV0RURzT2EydlA4eUNzTTZ1NWF1dTE2ak45UTIzczlEYkNsZ0FwZEU0MlUzeXpoWGMteDltbm1Seng5QmNNT1dzcEVHNElCQUJZZGlqZ1hSTERyWXpzWXYzWkVuVzczcEpQYmd0TG0yMWYyQ1Q1bVdqa1ZOeFlreXo1UHJaOUgzclI4MExPZGsyUDh2cF9rZjlZdy1lbVVpeHB3dlNWOdIBxAFBVV95cUxPWktPVVo3WXF0TlVuc3dGR1A0MEFBbFMxbl82azJpOUU1TTliazFxakltaThqTlhXRXlKelc4RTVSOUFnSTJTaGNkQ2hmV2dKZjVWVGRxdG5QVDdvVkp6Z1pGSUZkYWpUUG5VZ0tUTGNXaDBMT19kbklreXY3cGpoS19Fc0hMVTF3V1FmTTBnY256TEVGT0NpVkNRb0p1bC1LajJmbWpuQzhiU0poN0h3RUFrSUpVVE9zUmJGZmZvaXhwWjY4?oc=5
-
-### Sindicato promove "Funeral dos 177 Postos de Trabalho" contra despedimento colectivo no Hotel Cascais Miragem - Jornal Económico
-- Domaine : Usines, logistique et services
-- Éditeur : Jornal Económico
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTi1Tb2FQLWY1X0NEOGFYeV92RU5VQ2trY0REUFhNTDF4MmpDMzBrbUtHMXBZSmNLUVBjblY0TVpHaEhjUkNJenR0QnRsNEUyOFFLTkhTdnc0djBJRk9fUS1PdEQtYThfaExBcEhaTndKNVdvRDVwZjNKUC1STzRYdWVhV1l2ZzFaOEtwQVRvSlNJOGtPeWNDaTQxVTVCMDYybmdWM1did0pIVG13WVlzcW5IT1FWQ3hJbEhDa3FtM2NiQ2x4TTNMZHlSenVkMmhEYTVyMVAycmRZVjRERkI5aVlDRQ?oc=5
-
-### Becas para estudiar en el extranjero en 2027: qué oportunidades internacionales hay para tucumanos - La Gaceta
-- Domaine : Formations, études et bourses
-- Éditeur : La Gaceta
-- Source : agrégateur de presse
-- Date : 2026-11-17T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNkdLbkRvUXUzV2RDNE9pRUwtcWVHTXZXVkxDMFp5dk83NDNaX0ZFZmpZbjZYaWlNN3dzWWZRbXRoSEw1dzdUVnJXTWQ4U0tLZzZRRjd3NEZ2R24tb0xkck5IbTBkcUlRdi1STjgyc3Fhc1NzSk9FX0FrRThuX2dTLThBVW9ZYTNqVnktZnZLOVdfNUNJbE1uNXdXZl9ZUXNnRFdYanI1SDFWZ1J4YmwyQVBvUDV4cVFuSkl4QzIxYkpFc0k2X0tQbWNjSGxXWkRKcUxTMVN30gHbAUFVX3lxTE14SlhTMnlwUFB4YWVfVjM5SEFSMHJxU1J2RHozekxDeXNtdlBFMF8yWE83ZVRna1F0Y2tUbzZDcVJpTUcxTkszZDdXaERpbTZNT2RBbDFPcVVxSlZrYV9wRVFGcDFFSVRQdXNJYkFtMTJoaGxpc1pRdkprd0JaaHpiOW5Jang3VG1OOTdJQndjWVd2MHVvbnp0Y0tuVzFYbFJrM3VzbFdqRWZfY1VCVUNCbXVwdEV2My1WT0RaME5yS3JFTkcyV0lRcEpHRm9ZbVh6cnRrY3dIelNBOA?oc=5
-
 ## Erreurs de collecte
 
 Aucune erreur signalée.
 
 ## Portée actuelle
 
-La collecte couvre les huit domaines configurés dans config/agents.json. Gmail n'est pas connecté. Aucun message n'est lu, aucune candidature n'est envoyée et aucun paiement n'est effectué.
+La collecte couvre les huit domaines configurés dans config/agents.json.
+Alertes e-mail sortantes : **À CONFIGURER — secrets GitHub manquants**. Elles ne sont envoyées que lorsqu'une nouvelle piste est détectée.
+Gmail entrant n'est pas connecté. Aucun message n'est lu, aucune candidature n'est envoyée et aucun paiement n'est effectué.

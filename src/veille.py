@@ -91,7 +91,8 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
         "immigration_visas": (
             "visa", "immigration", "work permit", "permis de travail",
             "titre de séjour", "titre de sejour", "travailleur étranger",
-            "travailleurs étrangers", "foreign worker", "sponsorship",
+            "travailleurs étrangers", "foreign worker", "migration", "migrant",
+            "sponsorship",
             "recrutement international", "réglementation", "reglementation",
             "circulaire", "nouvelle mesure",
         ),

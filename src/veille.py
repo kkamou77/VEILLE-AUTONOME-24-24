@@ -45,7 +45,13 @@ def parse_date(value: str | None) -> str:
             parsed = parsed.replace(tzinfo=timezone.utc)
         return parsed.astimezone(timezone.utc).isoformat()
     except (TypeError, ValueError, OverflowError):
-        return ""
+        try:
+            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return parsed.astimezone(timezone.utc).isoformat()
+        except (TypeError, ValueError, OverflowError):
+            return ""
 
 
 def explicit_deadline(text: str) -> date | None:
@@ -135,35 +141,29 @@ def item_id(link: str, title: str, publisher: str) -> str:
     return hashlib.sha256(base.encode("utf-8")).hexdigest()
 
 
-def collect_agent(agent: dict, region: str, language: str, max_age_days: int) -> list[dict]:
-    query = agent["query"]
-    url = (
-        "https://news.google.com/rss/search?q=" + quote(query)
-        + "&hl=" + quote(language)
-        + "&gl=" + quote(region)
-        + "&ceid=" + quote(f"{region}:{language}")
-    )
-    response = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
-    response.raise_for_status()
-    root = ET.fromstring(response.content)
+def parse_rss_content(content: bytes, agent: dict, max_age_days: int, publisher_fallback: str, source_type: str) -> list[dict]:
+    """Parse un flux RSS, qu'il vienne d'un agrégateur ou d'une source officielle."""
+    root = ET.fromstring(content)
     found = []
     cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
-    for node in root.findall("./channel/item")[: int(agent.get("max_items", 30))]:
+    nodes = root.findall("./channel/item")
+    if not nodes:
+        nodes = root.findall(".//item")
+    for node in nodes[: int(agent.get("max_items", 30))]:
         title = clean_text(node.findtext("title"))
         link = (node.findtext("link") or "").strip()
-        description = clean_text(node.findtext("description"))
+        description = clean_text(node.findtext("description") or node.findtext("summary") or "")
         publisher_node = node.find("source")
-        publisher = clean_text(publisher_node.text if publisher_node is not None else "")
-        published = parse_date(node.findtext("pubDate"))
-        if not title or not link:
+        publisher = clean_text(publisher_node.text if publisher_node is not None else "") or publisher_fallback
+        raw_date = node.findtext("pubDate") or node.findtext("published") or node.findtext("updated")
+        if not raw_date:
+            raw_date = node.findtext("{http://purl.org/dc/elements/1.1/}date")
+        published = parse_date(raw_date)
+        if not title or not link or not is_relevant(agent["id"], title, description):
             continue
-        if not is_relevant(agent["id"], title, description):
+        if published and datetime.fromisoformat(published) < cutoff:
             continue
-        if published:
-            published_dt = datetime.fromisoformat(published)
-            if published_dt < cutoff:
-                continue
-        deadline = explicit_deadline(f"{title} {description}")
+        deadline = explicit_deadline(title + " " + description)
         status = "EXPIRÉ" if deadline and deadline < date.today() else "À CONFIRMER"
         found.append({
             "id": item_id(link, title, publisher),
@@ -176,10 +176,41 @@ def collect_agent(agent: dict, region: str, language: str, max_age_days: int) ->
             "agent": agent["id"],
             "deadline_detected": deadline.isoformat() if deadline else None,
             "status": status,
-            "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
+            "source_type": source_type,
+            "verification_note": (
+                "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité."
+                if source_type == "official_rss"
+                else "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions."
+            ),
             "first_seen": datetime.now(timezone.utc).isoformat(),
         })
     return found
+
+
+def collect_agent(agent: dict, region: str, language: str, max_age_days: int) -> list[dict]:
+    query = agent["query"]
+    url = (
+        "https://news.google.com/rss/search?q=" + quote(query)
+        + "&hl=" + quote(language)
+        + "&gl=" + quote(region)
+        + "&ceid=" + quote(region + ":" + language)
+    )
+    response = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+    response.raise_for_status()
+    return parse_rss_content(
+        response.content, agent, max_age_days, "Google Actualités", "news_aggregator"
+    )
+
+
+def collect_official_feed(feed: dict, agents_by_id: dict[str, dict], max_age_days: int, max_items: int) -> list[dict]:
+    """Collecte un flux institutionnel déclaré dans la configuration."""
+    agent = dict(agents_by_id[feed["agent"]])
+    agent["max_items"] = int(feed.get("max_items", max_items))
+    response = requests.get(feed["url"], headers=HEADERS, timeout=TIMEOUT)
+    response.raise_for_status()
+    return parse_rss_content(
+        response.content, agent, max_age_days, feed["publisher"], "official_rss"
+    )
 
 
 def load_history() -> dict[str, dict]:
@@ -216,6 +247,7 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
             f"### {item['title']}",
             f"- Domaine : {item['category']}",
             f"- Éditeur : {item['publisher']}",
+            f"- Source : {'institution officielle' if item.get('source_type') == 'official_rss' else 'agrégateur de presse'}",
             f"- Date : {item.get('published_at') or 'Non précisée'}",
             f"- Statut : **{item['status']}**" + (" — nouvelle détection" if item["id"] in new_ids else ""),
             f"- Lien : {item['url']}",
@@ -253,23 +285,41 @@ def main() -> int:
     errors: list[str] = []
     checked_at = datetime.now(timezone.utc).isoformat()
 
-    for agent in config.get("agents", []):
-        if not agent.get("active", False):
-            continue
+    agents = [agent for agent in config.get("agents", []) if agent.get("active", False)]
+    agents_by_id = {agent["id"]: agent for agent in agents}
+    max_age_days = int(config.get("max_age_days", 90))
+    max_items = int(config.get("max_items_per_agent", 30))
+
+    def merge_found(found: list[dict]) -> None:
+        for item in found:
+            if item["id"] not in history:
+                new_ids.add(item["id"])
+                history[item["id"]] = item
+            else:
+                old = history[item["id"]]
+                old["status"] = item["status"]
+                old["deadline_detected"] = item["deadline_detected"]
+                old["source_type"] = item.get("source_type", old.get("source_type", "news_aggregator"))
+
+    for agent in agents:
         try:
-            agent["max_items"] = int(config.get("max_items_per_agent", 30))
-            found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"), int(config.get("max_age_days", 90)))
-            for item in found:
-                if item["id"] not in history:
-                    new_ids.add(item["id"])
-                    history[item["id"]] = item
-                else:
-                    old = history[item["id"]]
-                    old["status"] = item["status"]
-                    old["deadline_detected"] = item["deadline_detected"]
-            print(f"{agent['id']}: {len(found)} résultat(s)")
+            agent["max_items"] = max_items
+            found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"), max_age_days)
+            merge_found(found)
+            print(f"{agent['id']} (Google Actualités): {len(found)} résultat(s)")
         except Exception as exc:
-            message = f"{agent.get('name', agent.get('id', 'Agent'))}: {type(exc).__name__}: {exc}"
+            message = f"{agent.get('name', agent.get('id', 'Agent'))} (Google Actualités): {type(exc).__name__}: {exc}"
+            errors.append(message)
+            print(message, file=sys.stderr)
+
+    for feed in config.get("official_feeds", []):
+        try:
+            if feed.get("active", True) and feed.get("agent") in agents_by_id:
+                found = collect_official_feed(feed, agents_by_id, max_age_days, max_items)
+                merge_found(found)
+                print(f"{feed['publisher']} (flux officiel): {len(found)} résultat(s)")
+        except Exception as exc:
+            message = f"{feed.get('publisher', feed.get('url', 'Flux officiel'))}: {type(exc).__name__}: {exc}"
             errors.append(message)
             print(message, file=sys.stderr)
 

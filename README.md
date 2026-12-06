@@ -22,7 +22,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 - GitHub Actions est un ordonnanceur de tâches, pas un serveur permanent. Les déclenchements planifiés peuvent être retardés ou ignorés en période de forte charge.
 - Dans un dépôt public, GitHub peut désactiver les planifications après 60 jours sans activité du dépôt. Le workflow écrit un état à chaque passage pour maintenir une activité normale, mais cela ne garantit pas l'absence de panne.
 - Les pages et offres originales doivent toujours être ouvertes et vérifiées avant toute candidature ou paiement.
-- La couverture officielle reste partielle (Union européenne, Canada, Royaume-Uni, France et Italie) ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
+- La couverture officielle reste partielle (Union européenne, Canada, Royaume-Uni, France et Italie) ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
 - La lecture de Gmail n'est pas activée dans cette première version. Elle nécessite une connexion OAuth sécurisée distincte.
 - Les alertes e-mail sortantes sont facultatives et nécessitent de configurer des secrets GitHub. Ne jamais publier de mot de passe ou de clé dans le dépôt.
 

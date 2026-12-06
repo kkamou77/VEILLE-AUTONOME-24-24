@@ -1,6 +1,6 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:49:20.081734+00:00**
+- Dernière collecte : **2026-12-06T21:50:15.902919+00:00**
 - Résultats conservés : **25**
 - Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
@@ -8,6 +8,21 @@
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
 - Période de fraîcheur retenue : **90 jours**
+
+## État des sources
+
+- Google Actualités — Immigration et visas : **OK** — 4 résultat(s)
+- Google Actualités — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités — Formations, études et bourses : **OK** — 3 résultat(s)
+- Google Actualités — Financements et appels à projets : **OK** — 3 résultat(s)
+- Google Actualités — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
+- EURES — réseau européen des services de l'emploi : **OK** — 5 résultat(s)
+- Autorité européenne du travail (ELA) — appels et financements : **OK_SANS_RESULTAT** — 0 résultat(s)
+- IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
+- Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
 
 ## Dernières pistes récentes
 

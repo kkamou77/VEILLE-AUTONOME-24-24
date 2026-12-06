@@ -1,9 +1,9 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:55:46.412823+00:00**
+- Dernière collecte : **2026-12-06T21:56:15.183486+00:00**
 - Résultats conservés : **25**
 - Nouveaux résultats détectés : **0**
-- Sources en erreur : **0**
+- Sources en erreur : **8**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
@@ -11,14 +11,14 @@
 
 ## État des sources
 
-- Google Actualités — Immigration et visas : **OK** — 4 résultat(s)
-- Google Actualités — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités — Formations, études et bourses : **OK** — 3 résultat(s)
-- Google Actualités — Financements et appels à projets : **OK** — 3 résultat(s)
-- Google Actualités — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Google Actualités — Immigration et visas : **ERREUR** — 0 résultat(s)
+- Google Actualités — Emploi et recrutement international : **ERREUR** — 0 résultat(s)
+- Google Actualités — Agriculture et travail saisonnier : **ERREUR** — 0 résultat(s)
+- Google Actualités — Usines, logistique et services : **ERREUR** — 0 résultat(s)
+- Google Actualités — Formations, études et bourses : **ERREUR** — 0 résultat(s)
+- Google Actualités — Financements et appels à projets : **ERREUR** — 0 résultat(s)
+- Google Actualités — Programmes publics et annonces officielles : **ERREUR** — 0 résultat(s)
+- Google Actualités — Voyage et mobilité : **ERREUR** — 0 résultat(s)
 - EURES — réseau européen des services de l'emploi : **OK** — 5 résultat(s)
 - Autorité européenne du travail (ELA) — appels et financements : **OK_SANS_RESULTAT** — 0 résultat(s)
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
@@ -229,7 +229,14 @@
 
 ## Erreurs de collecte
 
-Aucune erreur signalée.
+- Immigration et visas (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28visa%20OR%20immigration%20OR%20work%20permit%20OR%20titre%20de%20s%C3%A9jour%20OR%20permis%20de%20travail%29%20%28recrutement%20OR%20programme%20OR%20demande%20OR%20ouverture%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Emploi et recrutement international (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28recrutement%20international%20OR%20jobs%20abroad%20OR%20foreign%20workers%20OR%20travailleurs%20%C3%A9trangers%29%20%28employer%20OR%20employer%20sponsorship%20OR%20recrutement%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Agriculture et travail saisonnier (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28seasonal%20farm%20workers%20OR%20agriculture%20saisonni%C3%A8re%20OR%20r%C3%A9colte%20OR%20greenhouse%20jobs%29%20%28visa%20OR%20work%20permit%20OR%20recruitment%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Usines, logistique et services (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28factory%20jobs%20OR%20warehouse%20jobs%20OR%20food%20processing%20OR%20cleaning%20jobs%20OR%20hotel%20jobs%29%20%28foreign%20workers%20OR%20visa%20sponsorship%20OR%20recruitment%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Formations, études et bourses (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28scholarship%20OR%20formation%20professionnelle%20OR%20vocational%20training%20OR%20%C3%A9tudes%20internationales%20OR%20apprenticeship%29%20%28application%20OR%202027%20OR%20programme%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Financements et appels à projets (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28grant%20OR%20funding%20opportunity%20OR%20appel%20%C3%A0%20projets%20OR%20subvention%20OR%20financement%29%20%28international%20OR%20Africa%20OR%20Senegal%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Programmes publics et annonces officielles (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28government%20programme%20OR%20ministry%20announcement%20OR%20appel%20%C3%A0%20candidatures%20OR%20concours%20OR%20aide%20publique%29%20%28Senegal%20OR%20Africa%20OR%20Europe%29&hl=fr&gl=SN&ceid=SN%3Afr
+- Voyage et mobilité (Google Actualités): HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28mobility%20programme%20OR%20travel%20programme%20OR%20visa%20application%20OR%20relocation%20programme%29%20%28Africa%20OR%20Senegal%20OR%20Europe%29&hl=fr&gl=SN&ceid=SN%3Afr
 
 ## Portée actuelle
 

@@ -16,6 +16,13 @@ class RelevanceFilterTests(unittest.TestCase):
     def test_accepts_scholarship(self):
         self.assertTrue(is_relevant("formation_etudes", "Bourses internationales 2027", ""))
 
+    def test_accepts_institutional_call_for_expression_of_interest(self):
+        self.assertTrue(is_relevant(
+            "financements_projets",
+            "Call for expression of interest",
+            "The authority invites applications from eligible organisations."
+        ))
+
     def test_rejects_general_market_article(self):
         self.assertFalse(is_relevant("formation_etudes", "Taille et croissance du marché de l'apprentissage", ""))
 

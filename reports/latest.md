@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:54:43.655500+00:00**
-- Résultats conservés : **434**
-- Nouveaux résultats détectés : **0**
+- Dernière collecte : **2026-12-06T22:59:20.949032+00:00**
+- Résultats conservés : **435**
+- Nouveaux résultats détectés : **1**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -26,7 +26,7 @@
 - Google Actualités [fr-SN] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Agriculture et travail saisonnier : **OK** — 4 résultat(s)
 - Google Actualités [it-IT] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
-- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 1 résultat(s)
+- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
 - Google Actualités [pt-PT] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
@@ -281,6 +281,14 @@
 - Date : 2026-12-04T14:07:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjNFSDI4b0xXc1A0V3ZJTTRFTVpnSlhMVk55c0xtNURsbk1yNGlaVDdSSVhMbEFXVHgzRzkwSlZCTXRaRDJhdGhiSHFIR0hiZER2VVQ1Y1FYazJ0MkNyRW5yMDNub3puMFgya1U4WTA5bmMtcXFYc29kMXNCUFlIWnRqY0lQeTkwUURPMXk3OGxRRmhsRDFJ?oc=5
+
+### Paper Week 2027, spazio ai progetti dei Comuni: come candidarsi e chiedere un contributo - lentepubblica.it
+- Domaine : Financements et appels à projets
+- Éditeur : lentepubblica.it
+- Source : agrégateur de presse
+- Date : 2026-12-04T08:34:43+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFNnUW83ZWdDWE1JajBRMmZkc1kzbDRNNnB2Tk1aUlNhOEVKZEd0ZTdmWkhFMURzSkQ2NHdTWkxHSHI0Z0hOTms5aGF6OTFjdWdPdk14UXBxUl9qNHFKTHlQQnBENXY0WVNhdHpjdmwzckpHVURlOVIyZ3MtdGlJS2h6cjI2U05lcldFLTUwVENkUl9uQTZpZDh2YUZtWm45cXl3bmVOamwyYjlRVVN0X2VvbTI1Zw?oc=5
 
 ### Concorso Allievi Finanzieri GdF 2026: bando pubblicato da 1640 posti – Per civili e Militari - Concorsando.it
 - Domaine : Financements et appels à projets
@@ -897,14 +905,6 @@
 - Date : 2026-11-24T08:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMib0FVX3lxTE9MU3hFekE4YnNYZmF0b3JCWUpkdUlRZmxqV0h2VExRbFFPRTZvQ2N5cXgyV1ctSzF1QXpiNHdpZG1VZ1B5d1RUR2pGX0g0YUkyVjdkS1JudG1ZTERyWDRfa0hyRXh4RUwwemt0Q3ZtVQ?oc=5
-
-### 59ª Premio Paganini, prorogata al 10 dicembre la scadenza del Bando - Il Giornale della Musica
-- Domaine : Financements et appels à projets
-- Éditeur : Il Giornale della Musica
-- Source : agrégateur de presse
-- Date : 2026-11-24T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGFkQWpjMXZJbDk3YndsMkthOXAzMHhmX1hjTFhOd3pyRy11cHJUazFMcVQ0UF9JV3A1OGFzSzlHR0RKNGlsZVRCdktjOXYzaUtkVzBhb0JPMzJXYzhnNFNWVjVneWc0cVRpNWlUdENSSmxYdUhMR2ZuMDgwNE1QbTVPblRMRW13ZVNrN1hIUkd5ei1zZWdYbmFYTjk0OWJPU25pNC1WSVFBaGFrbnA0RFBR?oc=5
 
 ## Erreurs de collecte
 

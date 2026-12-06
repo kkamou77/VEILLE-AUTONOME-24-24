@@ -29,6 +29,13 @@ class RelevanceFilterTests(unittest.TestCase):
     def test_rejects_unrelated_health_news(self):
         self.assertFalse(is_relevant("voyage_mobilite", "Une application mobile contre le diabète gestationnel", ""))
 
+    def test_accepts_official_migration_announcement(self):
+        self.assertTrue(is_relevant(
+            "immigration_visas",
+            "How the government has gripped the migration system",
+            "The Home Office explains its migration policy."
+        ))
+
     def test_accepts_work_visa_update(self):
         self.assertTrue(is_relevant("immigration_visas", "Nouvelles règles de permis de travail", ""))
 

@@ -193,6 +193,7 @@ def main() -> int:
         if not agent.get("active", False):
             continue
         try:
+            agent["max_items"] = int(config.get("max_items_per_agent", 30))
             found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"), int(config.get("max_age_days", 90)))
             for item in found:
                 if item["id"] not in history:

@@ -93,6 +93,13 @@
       "url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss",
       "active": true,
       "max_items": 30
+    },
+    {
+      "publisher": "Ministero dell'Interno — Immigrazione (Italie)",
+      "agent": "immigration_visas",
+      "url": "https://www.interno.gov.it/mininterno/site/it/sezioni/servizi/rss/Immigrazione",
+      "active": true,
+      "max_items": 30
     }
   ]
 }

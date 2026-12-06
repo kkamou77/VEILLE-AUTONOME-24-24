@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:46:38.158074+00:00**
+- Dernière collecte : **2026-12-06T21:46:58.922897+00:00**
 - Résultats conservés : **22**
-- Nouveaux résultats détectés : **7**
+- Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -56,7 +56,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-11-05T21:30:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html
 
 ### ELA supports Member States in tackling disguised job placement
@@ -88,7 +88,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-10-28T20:17:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html
 
 ### L'apprentissage à Sciences Po, c'est possible ! - Sciences Po
@@ -104,7 +104,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-10-16T15:02:27+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html
 
 ### Minister Metlege Diab to highlight new Productivity Mega Deduction that will help businesses invest, grow, and create jobs in Canada
@@ -112,7 +112,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-10-08T15:07:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/minister-metlege-diab-to-highlight-new-productivity-mega-deduction-that-will-help-businesses-invest-grow-and-create-jobs-in-canada.html
 
 ### Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities
@@ -120,7 +120,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-09-29T12:33:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/canada-is-supporting-new-projects-to-promote-francophone-immigration-and-strengthen-francophone-minority-communities.html
 
 ### Projects aimed at supporting Francophone minority communities
@@ -128,7 +128,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-09-29T12:33:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/projects-aimed-at-supporting-francophone-minority-communities.html
 
 ### Spotting tomorrow’s jobs: what the 2035 skills forecast means for you
@@ -160,7 +160,7 @@
 - Éditeur : IRCC — Immigration, Réfugiés et Citoyenneté Canada
 - Source : institution officielle
 - Date : 2026-09-25T17:06:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/minister-metlege-diab-to-make-an-announcement-regarding-francophone-immigration-in-st-johns.html
 
 ### Procédures d’immigration: ce qui va changer au Luxembourg dès le 1er octobre - Virgule.lu

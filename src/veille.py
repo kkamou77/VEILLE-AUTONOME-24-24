@@ -314,6 +314,102 @@ def collect_jobstream_feed(feed: dict, agents_by_id: dict[str, dict], max_age_da
     )
 
 
+
+
+def _job_date(value) -> str:
+    """Normalise les dates d'offres ATS (ISO ou epoch millisecondes)."""
+    if value in (None, ""):
+        return ""
+    try:
+        if isinstance(value, (int, float)):
+            return datetime.fromtimestamp(float(value) / 1000, tz=timezone.utc).isoformat()
+        return parse_date(str(value)) or datetime.fromisoformat(str(value).replace("Z", "+00:00")).astimezone(timezone.utc).isoformat()
+    except (TypeError, ValueError, OverflowError, OSError):
+        return ""
+
+
+def collect_greenhouse_board(board: dict, agent: dict, max_age_days: int) -> list[dict]:
+    """Lit les offres publiques d'un tableau Greenhouse (lecture sans clé)."""
+    token = board["token"]
+    url = f"https://boards-api.greenhouse.io/v1/boards/{quote(token, safe='')}/jobs"
+    response = request_with_retry(url, params={"content": "true"})
+    payload = response.json()
+    jobs = payload.get("jobs", []) if isinstance(payload, dict) else []
+    return _normalise_ats_jobs(jobs, board, agent, max_age_days, "greenhouse")
+
+
+def collect_lever_board(board: dict, agent: dict, max_age_days: int) -> list[dict]:
+    """Lit les offres publiques Lever, sans utiliser l'API privée de candidature."""
+    token = board["token"]
+    region = board.get("region", "global")
+    host = "api.eu.lever.co" if region == "eu" else "api.lever.co"
+    url = f"https://{host}/v0/postings/{quote(token, safe='')}"
+    response = request_with_retry(url, params={"mode": "json"})
+    payload = response.json()
+    jobs = payload if isinstance(payload, list) else payload.get("data", [])
+    return _normalise_ats_jobs(jobs, board, agent, max_age_days, "lever")
+
+
+def _normalise_ats_jobs(jobs: list[dict], board: dict, agent: dict, max_age_days: int, provider: str) -> list[dict]:
+    """Convertit les annonces ATS en fiches d'emploi dédupliquables."""
+    found = []
+    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    for job in jobs:
+        if not isinstance(job, dict):
+            continue
+        if provider == "greenhouse":
+            title = clean_text(job.get("title"))
+            location = clean_text((job.get("location") or {}).get("name"))
+            description = clean_text(job.get("content"))
+            link = job.get("absolute_url", "")
+            published = _job_date(job.get("updated_at"))
+            department = ", ".join(clean_text(x.get("name")) for x in job.get("departments", []) if x.get("name"))
+            job_id = str(job.get("id", ""))
+        else:
+            title = clean_text(job.get("text"))
+            categories = job.get("categories") or {}
+            location = clean_text(categories.get("location"))
+            department = clean_text(categories.get("team") or categories.get("department"))
+            description = clean_text(job.get("descriptionPlain") or job.get("description"))
+            link = job.get("hostedUrl") or job.get("applyUrl") or ""
+            published = _job_date(job.get("createdAt"))
+            job_id = str(job.get("id", ""))
+        if not title or not link:
+            continue
+        if published:
+            try:
+                if datetime.fromisoformat(published) < cutoff:
+                    continue
+            except ValueError:
+                pass
+        combined = f"{title} {department} {location} {description}"
+        if not is_relevant(agent["id"], title, combined):
+            continue
+        publisher = board.get("company") or board["token"]
+        found.append({
+            "id": item_id(link, title, publisher),
+            "title": title,
+            "description": description[:5000],
+            "url": link,
+            "application_url": job.get("absolute_url") or job.get("applyUrl") or link,
+            "publisher": publisher,
+            "company": publisher,
+            "job_id": job_id,
+            "location": location,
+            "department": department,
+            "published_at": published,
+            "category": agent["name"],
+            "agent": agent["id"],
+            "deadline_detected": None,
+            "status": "À CONFIRMER",
+            "source_type": "direct_employer_job",
+            "ats_provider": provider,
+            "verification_note": "Annonce publiée sur le tableau carrière public de l'employeur ; vérifier le droit au travail, le parrainage et l'éligibilité depuis le Sénégal.",
+            "first_seen": datetime.now(timezone.utc).isoformat(),
+        })
+    return found
+
+
 def load_history() -> dict[str, dict]:
     if not HISTORY_PATH.exists():
         return {}
@@ -370,7 +466,7 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
             f"### {item['title']}",
             f"- Domaine : {item['category']}",
             f"- Éditeur : {item['publisher']}",
-            f"- Source : {'institution officielle' if str(item.get('source_type', '')).startswith('official_') else 'agrégateur de presse'}",
+            f"- Source : {'offre publiée directement par l’employeur' if item.get('source_type') == 'direct_employer_job' else ('institution officielle' if str(item.get('source_type', '')).startswith('official_') else 'agrégateur de presse')}",
             f"- Date : {item.get('published_at') or 'Non précisée'}",
             f"- Statut : **{item['status']}**" + (" — nouvelle détection" if item["id"] in new_ids else ""),
             f"- Lien : {item['url']}",
@@ -496,6 +592,37 @@ def main() -> int:
             source_health.append({
                 "source": feed.get("publisher", feed.get("url", "Flux officiel")),
                 "source_type": feed.get("source_type", "official_rss"),
+                "status": "ERREUR",
+                "items": 0,
+                "error": f"{type(exc).__name__}: {exc}",
+                "checked_at": checked_at,
+            })
+            print(message, file=sys.stderr)
+
+
+    for board in config.get("job_boards", []):
+        try:
+            if not board.get("active", True) or board.get("agent") not in agents_by_id:
+                continue
+            collector = collect_greenhouse_board if board.get("provider") == "greenhouse" else collect_lever_board if board.get("provider") == "lever" else None
+            if collector is None:
+                raise ValueError(f"Fournisseur ATS non pris en charge : {board.get('provider')}")
+            found = collector(board, agents_by_id[board["agent"]], max_age_days)
+            merge_found(found)
+            source_health.append({
+                "source": f"{board.get('company', board['token'])} — offres directes ({board['provider']})",
+                "source_type": "direct_employer_job",
+                "status": "OK" if found else "OK_SANS_RESULTAT",
+                "items": len(found),
+                "checked_at": checked_at,
+            })
+            print(f"{board.get('company', board['token'])} (offres directes): {len(found)}")
+        except Exception as exc:
+            message = f"{board.get('company', board.get('token', 'Tableau carrière'))}: {type(exc).__name__}: {exc}"
+            errors.append(message)
+            source_health.append({
+                "source": board.get("company", board.get("token", "Tableau carrière")),
+                "source_type": "direct_employer_job",
                 "status": "ERREUR",
                 "items": 0,
                 "error": f"{type(exc).__name__}: {exc}",

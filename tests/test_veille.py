@@ -131,7 +131,7 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["url"], "https://example.gov/jobs/event")
         self.assertEqual(items[0]["source_type"], "official_rss")
-        self.assertIn("institution officielle", items[0]["verification_note"])
+        self.assertIn("institutionnelle officielle", items[0]["verification_note"])
 
     def test_parses_official_atom_feed(self):
         xml = b"""<?xml version="1.0" encoding="utf-8"?>

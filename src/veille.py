@@ -507,7 +507,7 @@ def send_email(report: str, new_count: int) -> None:
         server.send_message(message)
 
 
-def main() -> int:
+def run_cycle() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
@@ -692,6 +692,113 @@ def main() -> int:
 
     print(f"Collecte terminée : {len(new_ids)} nouveau(x), {len(ordered)} conservé(s), {len(errors)} erreur(s).")
     return 0
+
+
+def write_worker_status(**values) -> None:
+    """Écrit un état local lisible pour diagnostiquer le moteur Android."""
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    current = {}
+    try:
+        current = json.loads(WORKER_STATUS_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        pass
+    current.update(values)
+    current["updated_at"] = datetime.now(timezone.utc).isoformat()
+    temporary = WORKER_STATUS_PATH.with_suffix(".tmp")
+    temporary.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    temporary.replace(WORKER_STATUS_PATH)
+
+
+WORKER_STATUS_PATH = REPORT_DIR / "worker_status.json"
+
+
+def run_worker(interval_seconds: int) -> int:
+    """Boucle persistante : une collecte, une pause, puis la collecte suivante."""
+    import fcntl
+
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    lock_path = DATA_DIR / "worker.lock"
+    lock_handle = lock_path.open("w", encoding="utf-8")
+    try:
+        try:
+            fcntl.flock(lock_handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            print("Un autre moteur de veille fonctionne déjà sur ce dossier.", file=sys.stderr)
+            return 2
+
+        stopping = False
+
+        def request_stop(signum, frame):
+            nonlocal stopping
+            stopping = True
+            print(f"Arrêt demandé (signal {signum}); fin après le cycle en cours.")
+
+        signal.signal(signal.SIGTERM, request_stop)
+        signal.signal(signal.SIGINT, request_stop)
+
+        started_at = datetime.now(timezone.utc).isoformat()
+        write_worker_status(
+            state="RUNNING",
+            pid=os.getpid(),
+            started_at=started_at,
+            interval_seconds=interval_seconds,
+            last_cycle_started_at=None,
+            last_cycle_finished_at=None,
+            next_cycle_at=None,
+            last_exit_code=None,
+            last_error=None,
+        )
+        cycle_number = 0
+        while not stopping:
+            cycle_number += 1
+            cycle_started = datetime.now(timezone.utc)
+            write_worker_status(
+                state="RUNNING",
+                cycle_number=cycle_number,
+                last_cycle_started_at=cycle_started.isoformat(),
+                next_cycle_at=None,
+                last_error=None,
+            )
+            exit_code = 1
+            last_error = None
+            try:
+                exit_code = run_cycle()
+            except Exception as exc:
+                last_error = f"{type(exc).__name__}: {exc}"
+                print(f"Erreur générale du cycle : {last_error}", file=sys.stderr)
+
+            cycle_finished = datetime.now(timezone.utc)
+            next_cycle = cycle_finished + timedelta(seconds=interval_seconds)
+            write_worker_status(
+                state="RUNNING",
+                last_cycle_finished_at=cycle_finished.isoformat(),
+                next_cycle_at=next_cycle.isoformat() if not stopping else None,
+                last_exit_code=exit_code,
+                last_error=last_error,
+            )
+
+            remaining = interval_seconds
+            while remaining > 0 and not stopping:
+                pause = min(5, remaining)
+                time.sleep(pause)
+                remaining -= pause
+
+        write_worker_status(state="STOPPED", stopped_at=datetime.now(timezone.utc).isoformat(), next_cycle_at=None)
+        return 0
+    finally:
+        lock_handle.close()
+
+
+def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Moteur de veille autonome")
+    parser.add_argument("--loop", action="store_true", help="recommencer les collectes en continu")
+    parser.add_argument("--interval", type=int, default=1800, help="intervalle entre les cycles, en secondes (défaut : 1800)")
+    args = parser.parse_args()
+    if args.interval < 60:
+        parser.error("--interval doit être au minimum de 60 secondes")
+    return run_worker(args.interval) if args.loop else run_cycle()
 
 
 if __name__ == "__main__":

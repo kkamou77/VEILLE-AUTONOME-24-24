@@ -86,13 +86,6 @@
       "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=home-office",
       "active": true,
       "max_items": 30
-    },
-    {
-      "publisher": "Beehive — Gouvernement de Nouvelle-Zélande (portefeuille Immigration)",
-      "agent": "immigration_visas",
-      "url": "https://www.beehive.govt.nz/taxonomy/term/6730/feed",
-      "active": true,
-      "max_items": 30
     }
   ]
 }

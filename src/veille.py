@@ -119,7 +119,9 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
         "financements_projets": (
             "grant", "funding", "appel à projets", "appel a projets",
             "subvention", "financement", "call for proposals",
-            "candidature", "date limite",
+            "call for expression of interest", "call for applications",
+            "call for interest", "open call", "appel à manifestation d'intérêt",
+            "appel a manifestation d'interet", "candidature", "date limite",
         ),
         "programmes_publics": (
             "appel à candidatures", "appel a candidatures", "candidature",

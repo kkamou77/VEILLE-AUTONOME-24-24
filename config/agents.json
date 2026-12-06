@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "region": "SN",
+  "max_items_per_agent": 30,
+  "history_limit": 2500,
+  "agents": [
+    {
+      "id": "immigration_visas",
+      "name": "Immigration et visas",
+      "query": "(visa OR immigration OR work permit OR titre de séjour OR permis de travail) (recrutement OR programme OR demande OR ouverture)",
+      "active": true
+    },
+    {
+      "id": "emploi_international",
+      "name": "Emploi et recrutement international",
+      "query": "(recrutement international OR jobs abroad OR foreign workers OR travailleurs étrangers) (employer OR employer sponsorship OR recrutement)",
+      "active": true
+    },
+    {
+      "id": "agriculture_saisonnier",
+      "name": "Agriculture et travail saisonnier",
+      "query": "(seasonal farm workers OR agriculture saisonnière OR récolte OR greenhouse jobs) (visa OR work permit OR recruitment)",
+      "active": true
+    },
+    {
+      "id": "industrie_services",
+      "name": "Usines, logistique et services",
+      "query": "(factory jobs OR warehouse jobs OR food processing OR cleaning jobs OR hotel jobs) (foreign workers OR visa sponsorship OR recruitment)",
+      "active": true
+    },
+    {
+      "id": "formation_etudes",
+      "name": "Formations, études et bourses",
+      "query": "(scholarship OR formation professionnelle OR vocational training OR études internationales OR apprenticeship) (application OR 2027 OR programme)",
+      "active": true
+    },
+    {
+      "id": "financements_projets",
+      "name": "Financements et appels à projets",
+      "query": "(grant OR funding opportunity OR appel à projets OR subvention OR financement) (international OR Africa OR Senegal)",
+      "active": true
+    },
+    {
+      "id": "programmes_publics",
+      "name": "Programmes publics et annonces officielles",
+      "query": "(government programme OR ministry announcement OR appel à candidatures OR concours OR aide publique) (Senegal OR Africa OR Europe)",
+      "active": true
+    },
+    {
+      "id": "voyage_mobilite",
+      "name": "Voyage et mobilité",
+      "query": "(mobility programme OR travel programme OR visa application OR relocation programme) (Africa OR Senegal OR Europe)",
+      "active": true
+    }
+  ],
+  "gmail_monitoring": {
+    "enabled": false,
+    "reason": "Connexion OAuth et autorisation séparée nécessaires. Aucun accès à la boîte Gmail dans cette version."
+  }
+}

@@ -1,9 +1,9 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:06:43.261423+00:00**
-- Résultats conservés : **25**
-- Nouveaux résultats détectés : **0**
-- Sources en erreur : **0**
+- Dernière collecte : **2026-12-06T22:15:08.932155+00:00**
+- Résultats conservés : **30**
+- Nouveaux résultats détectés : **5**
+- Sources en erreur : **1**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
@@ -11,12 +11,12 @@
 
 ## État des sources
 
-- Google Actualités — Immigration et visas : **OK** — 4 résultat(s)
+- Google Actualités — Immigration et visas : **OK** — 7 résultat(s)
 - Google Actualités — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités — Formations, études et bourses : **OK** — 3 résultat(s)
-- Google Actualités — Financements et appels à projets : **OK** — 3 résultat(s)
+- Google Actualités — Formations, études et bourses : **OK** — 4 résultat(s)
+- Google Actualités — Financements et appels à projets : **OK** — 4 résultat(s)
 - Google Actualités — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités — Voyage et mobilité : **OK_SANS_RESULTAT** — 0 résultat(s)
 - EURES — réseau européen des services de l'emploi : **OK** — 5 résultat(s)
@@ -24,6 +24,7 @@
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
 - Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
 - Service Public — Administration française : **OK_SANS_RESULTAT** — 0 résultat(s)
+- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream) : **ERREUR** — 0 résultat(s)
 
 ## Portails officiels à consulter directement
 
@@ -61,6 +62,14 @@
 
 
 ## Dernières pistes récentes
+
+### Perdre son emploi au Luxembourg : les Marocains pourront conserver leur titre de séjour jusqu'à six mois - Bladi.net
+- Domaine : Immigration et visas
+- Éditeur : Bladi.net
+- Source : agrégateur de presse
+- Date : 2026-12-05T15:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTdyOTBpb25UcXIxbzZzdGVqa1FUS0hHcl9sWERMMnV6OGUwbzV6VldoVkQtYmt3TkVzaHNsd3M1bGE5eHM4ajhLVE5EUXV4OVNGLTZBN3dkdER5RnlWV29TZ09maWhMQmZqMmVqdnpiTkpzcmJoUWY4MVVZSnpXalo1a2pEWXgtSTlBMGJCQ3ExYzRicFVTVDJNY1pGVXpuRmlDYzFXenJBQQ?oc=5
 
 ### 60 bourses et opportunités de stage dans des entreprises internationales pour les étudiants en pharmacie. - Vietnam.vn
 - Domaine : Formations, études et bourses
@@ -110,6 +119,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://www.gov.uk/government/news/home-secretarys-landmark-immigration-reforms-clear-latest-hurdle
 
+### Jordan Bardella veut retirer le titre de séjour aux étrangers sans emploi depuis plus de 6 mois - Gentside
+- Domaine : Immigration et visas
+- Éditeur : Gentside
+- Source : agrégateur de presse
+- Date : 2026-11-18T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi3gFBVV95cUxQekF3SjhEakQ5Sm9tSjFtdDcwNFktd3I5VEQtRjZldkhvMmV6eVhwZFlWZ2RBVUJzLWt0OXpJOGVWbVh6V2RtMnJPRmR3RGttSDlQQS1sNG1MaEM0NjcyWXdvX0ZwSzhuVnRmSWd1OVVobE5aOFZTTnhJd2d3OFRLaGpBeTZLSjZPbnRRXzBHME9aUUxVLTV5LVJXdjRqdGNfaHZHeG9rejY1aW41QWlfWTV3bENDVG1zOTJ0Z25HX2pTVU94ajE3UU1aTUtJUnU3UmRRQWEtazR6RHp3M2c?oc=5
+
 ### Loi immigration et Circulaire Retailleau : quelles mesures ? - Juritravail
 - Domaine : Immigration et visas
 - Éditeur : Juritravail
@@ -150,6 +167,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://eures.europa.eu/your-insider-guide-landing-eu-job-2026-09-23_en
 
+### Quelles pistes pour un financement soutenable des alliances européennes ? (EUA Funding forum) - AEF info
+- Domaine : Financements et appels à projets
+- Éditeur : AEF info
+- Source : agrégateur de presse
+- Date : 2026-10-30T07:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMixgFBVV95cUxNLXdsQkVhSkdLN1NLNWhvbWFlSXQ0YVNmQ0xob0JIdW1yelVnanZaYjdCaTNDa1UwUXdEbEU0aGVTUm1hSWxNYkxSNDVCY0dkMkh3d2NhUFd5X2NFODVKRkIyZDRsdlMxYW5iX1oxS0hUdVljbXZjQ1pSQzU1Vk5SQ3NqV2pNVWg1cnoyV0dWczFEZUI2WWNEOFRjQkJQQUhzekNsbVh1em9QREg3TlU1TDBSZ1ZMVnBqZG95MEVOTHhWUkQ3cHc?oc=5
+
 ### Titre de séjour, travail des étrangers : ce qui change à compter du 30 octobre 2026 - Démarches Administratives
 - Domaine : Immigration et visas
 - Éditeur : Démarches Administratives
@@ -165,6 +190,14 @@
 - Date : 2026-10-28T20:17:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html
+
+### Visa Thaïlande : le guide complet pour les Français (octobre 2026) - Gavroche Thaïlande
+- Domaine : Immigration et visas
+- Éditeur : Gavroche Thaïlande
+- Source : agrégateur de presse
+- Date : 2026-10-23T07:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMickFVX3lxTE50ME8ybVNhdFNXVzNvOTU3WnpGQTBGdUdublBENVlHZzNSUmFoQi1BU1puUnNVSlpLR1oyTUxYODYtVjVFSVNKT2diRl91MnpDdmU0ZzEtR0hueDgxRHVLNWJ4VnNmbDB1SGx0S3lRV0RMZw?oc=5
 
 ### L'apprentissage à Sciences Po, c'est possible ! - Sciences Po
 - Domaine : Formations, études et bourses
@@ -262,9 +295,17 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVlFldWpKalI2d1F4cmllRjJjN2hWb0hUQ01JQ0FCMVJITVJJaERMcGt5dVJrWEpkRFktdEN2YkkxdGZ0QXBYMWJtOGdsVklSb0RXUlFkcm9DRFdJRjBiYmw0U0xqR3pndTRseFd6clMzUFpHQ21SampPNUduSHlyUENnMTFhbnN2b1RId1JTYTNMV0taWnd5R1BiVGNWTURBZmlfRjRXeW92U0ptZmJSQUxtcU5DcFl5YmVUUG5WVExFSU9wSDhXTQ?oc=5
 
+### Programme de bourses internationales de l’institut 2ie pour les étudiants francophones de l’Afrique Subsaharienne - YOP L-FRII
+- Domaine : Formations, études et bourses
+- Éditeur : YOP L-FRII
+- Source : agrégateur de presse
+- Date : 2026-09-13T22:59:56+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzFTcklaMENUM3FHemhfV2l5empaM0dSRFRObFlSbzZZRE9uZXM3UGI1V3RtSmhSaTU1VlRrQS1XQWg4LWxKMXFScTFaOVR3aXB3Y0ctTDJXLXhPQUhLTDNaRi1nQW1UY3hvMjR1SkNTWUFtbVdrU21adTdnRk1hU0llVVVtVEZXWXZsYThWd3hEeTJRclVKdndBY3VUUGJZUkpUdFNtY25pS2M2bGdzMV91Qk5RSm5rSlFGZWRfRkFoRHVlU2pja2E1ZU1RenAt?oc=5
+
 ## Erreurs de collecte
 
-Aucune erreur signalée.
+- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream): HTTPError: 400 Client Error: Bad Request for url: https://jobstream.api.jobtechdev.se/feed
 
 ## Portée actuelle
 

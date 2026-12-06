@@ -1,9 +1,9 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:16:55.496670+00:00**
+- Dernière collecte : **2026-12-06T22:17:53.285245+00:00**
 - Résultats conservés : **30**
 - Nouveaux résultats détectés : **0**
-- Sources en erreur : **1**
+- Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
 
@@ -24,7 +24,7 @@
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
 - Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
 - Service Public — Administration française : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream) : **ERREUR** — 0 résultat(s)
+- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream) : **OK_SANS_RESULTAT** — 0 résultat(s)
 
 ## Portails officiels à consulter directement
 
@@ -305,7 +305,7 @@
 
 ## Erreurs de collecte
 
-- Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream): ReadTimeout: HTTPSConnectionPool(host='jobstream.api.jobtechdev.se', port=443): Read timed out. (read timeout=25)
+Aucune erreur signalée.
 
 ## Portée actuelle
 

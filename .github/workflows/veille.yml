@@ -16,6 +16,7 @@ permissions:
 concurrency:
   group: veille-automatique
   cancel-in-progress: false
+  queue: max
 
 jobs:
   collecte:

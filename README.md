@@ -43,3 +43,18 @@ Pour tester manuellement : ouvrir l'onglet **Actions**, sélectionner **Veille a
 - **NON ADAPTÉ** : non attribué automatiquement dans cette version pour éviter les conclusions hâtives.
 
 Aucune candidature, aucun e-mail externe et aucun paiement ne sont effectués automatiquement.
+
+## Activer les alertes e-mail (facultatif)
+
+Les alertes sortantes sont désactivées tant que les secrets ne sont pas configurés. Pour les activer sans exposer de mot de passe dans le code :
+
+1. Ouvrir **Settings** du dépôt.
+2. Aller dans **Secrets and variables** → **Actions**.
+3. Ajouter les secrets `SMTP_USER` (adresse Gmail d'envoi), `SMTP_PASSWORD` (mot de passe d'application Google) et `ALERT_EMAIL_TO` (adresse qui reçoit les alertes).
+4. Dans **Actions**, lancer **Veille automatisée** avec **Run workflow**.
+
+Ne jamais envoyer ces valeurs dans une conversation ni les écrire dans un fichier du dépôt. Le programme envoie uniquement un rapport lorsqu'il détecte de nouveaux résultats.
+
+## Gmail entrant
+
+La surveillance des messages reçus n'est pas encore installée. Elle exige une autorisation OAuth dédiée et des permissions de lecture de la boîte. Aucun accès Gmail n'est effectué par le programme actuel.

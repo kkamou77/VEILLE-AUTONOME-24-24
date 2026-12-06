@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T22:51:31.053852+00:00**
+- Dernière collecte : **2026-12-06T22:53:09.620862+00:00**
 - Résultats conservés : **434**
-- Nouveaux résultats détectés : **5**
+- Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -599,7 +599,7 @@
 - Éditeur : Fondazione Compagnia di San Paolo
 - Source : agrégateur de presse
 - Date : 2026-12-01T10:19:01+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXBLQzR4YzUwWTZUbzFvN2RRYnpURk9rQ3oxVWJTbE00cGpkeUtKMHVKVzN0ejNqbE13MVF6LUFJRUt5QktjRkxFRVRkZzV6YUZtRWZzVlg5VHAyQll1ejhUSU1XUENGWUMtTjByLVJmRVUwbzFnM0YweFFKQjNKM0dFeno4UUgyMTJXeGQ4QVVYRkU2OGUzeTQ4cTN3eGtpVkZyM2FGbmJmckkzWnkzbkVoNTdXaWM?oc=5
 
 ### 60 bourses et opportunités de stage dans des entreprises internationales pour les étudiants en pharmacie. - Vietnam.vn
@@ -751,7 +751,7 @@
 - Éditeur : Convelio
 - Source : offre publiée directement par l’employeur
 - Date : 2026-11-27T16:57:25.871000+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://jobs.lever.co/convelio/a29800cc-d76d-4ce7-bc18-d97d9c8f76c5
 
 ### Promemoria Auschwitz 2027, candidature prorogate sino al 6 dicembre - Comune di Cagliari

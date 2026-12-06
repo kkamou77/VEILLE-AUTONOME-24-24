@@ -36,7 +36,7 @@ Ces accès sont signalés comme **consultation manuelle** dans le rapport et dan
 - Les pages et offres originales doivent toujours être ouvertes et vérifiées avant toute candidature ou paiement.
 - La couverture officielle reste partielle (Suède, Union européenne, Canada, Royaume-Uni et France) ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
 - La lecture de Gmail n'est pas activée dans cette première version. Elle nécessite une connexion OAuth sécurisée distincte.
-- Les alertes e-mail sortantes sont facultatives et nécessitent de configurer des secrets GitHub. Ne jamais publier de mot de passe ou de clé dans le dépôt.
+- Les alertes e-mail sortantes nécessitent les secrets GitHub `SMTP_USER`, `SMTP_PASSWORD` et `ALERT_EMAIL_TO`. Leur état réel est inscrit dans `reports/status.json` et le rapport. Elles sont envoyées uniquement lorsqu'une nouvelle piste est détectée. Ne jamais publier de mot de passe ou de clé dans le dépôt.
 
 ## Installation
 

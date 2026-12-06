@@ -36,6 +36,8 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertTrue(is_relevant("emploi_international", "Ofertas de empleo para trabajadores extranjeros", ""))
         self.assertTrue(is_relevant("emploi_international", "Vagas para trabalhadores estrangeiros", ""))
         self.assertTrue(is_relevant("emploi_international", "Stellenangebote für ausländische Arbeitskräfte", ""))
+        self.assertTrue(is_relevant("emploi_international", "Lavoratori stranieri e offerte di lavoro", ""))
+        self.assertTrue(is_relevant("agriculture_saisonnier", "Lavoro stagionale e raccolta agricola", ""))
 
     def test_accepts_job_offer(self):
         self.assertTrue(is_relevant("emploi_international", "Recrutement de travailleurs étrangers", ""))
@@ -96,6 +98,14 @@ class RelevanceFilterTests(unittest.TestCase):
         )
         self.assertIn("institution officielle", report)
         self.assertNotIn("agrégateur de presse", report)
+
+    def test_report_shows_outgoing_email_configuration(self):
+        report = make_report([], set(), [], "2026-12-06T22:00:00+00:00", 90, [], [], True)
+        self.assertIn("Alertes e-mail sortantes : **CONFIGURÉES**", report)
+
+    def test_report_marks_missing_outgoing_email_secrets(self):
+        report = make_report([], set(), [], "2026-12-06T22:00:00+00:00", 90, [])
+        self.assertIn("À CONFIGURER — secrets GitHub manquants", report)
 
     def test_report_shows_source_health(self):
         report = make_report(

@@ -125,29 +125,29 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
             "byggnadsarbetare", "betongarbetare", "armerare", "formbyggare",
             "murare", "lagerarbetare", "städare", "jordbruk", "säsongsarbete",
             "köksbiträde", "livsmedelsarbetare", "svetsare",
-            "work permit", "visa sponsorship", "empleo", "contratación", "vacantes", "oferta de empleo", "emprego", "recrutamento", "vagas", "oferta de emprego", "stellenangebot", "beschäftigung", "rekrutierung",
+            "work permit", "visa sponsorship", "lavoro", "assunzione", "offerta di lavoro", "lavoratori stranieri", "reclutamento", "occupazione", "posizioni aperte", "empleo", "contratación", "vacantes", "oferta de empleo", "emprego", "recrutamento", "vagas", "oferta de emprego", "stellenangebot", "beschäftigung", "rekrutierung",
         ),
         "agriculture_saisonnier": (
             "saisonnier", "seasonal", "agriculture", "agricole", "farm worker",
             "harvest", "récolte", "recolte", "greenhouse", "ouvrier agricole",
-            "travail agricole", "trabajo agrícola", "trabajo de temporada", "cosecha", "trabajadores agrícolas", "trabalho agrícola", "trabalho sazonal", "colheita", "trabalhadores agrícolas", "landwirtschaft", "saisonarbeit", "erntehelfer", "landarbeiter",
+            "travail agricole", "agricoltura", "lavoro stagionale", "raccolta", "lavoratori agricoli", "braccianti", "trabajo agrícola", "trabajo de temporada", "cosecha", "trabajadores agrícolas", "trabalho agrícola", "trabalho sazonal", "colheita", "trabalhadores agrícolas", "landwirtschaft", "saisonarbeit", "erntehelfer", "landarbeiter",
         ),
         "industrie_services": (
             "factory job", "warehouse job", "food processing", "cleaning job",
             "hotel job", "logistique", "recrutement", "recrute", "offre d'emploi",
-            "emploi", "worker", "poste à pourvoir", "trabajo en fábrica", "almacén", "logística", "limpieza", "hotel", "cocina", "trabalho em fábrica", "armazém", "logística", "limpeza", "cozinha", "fabrikarbeit", "lagerarbeit", "reinigung", "lebensmittelproduktion",
+            "emploi", "worker", "poste à pourvoir", "fabbrica", "magazzino", "logistica", "pulizie", "hotel", "cucina", "lavoro in fabbrica", "industria alimentare", "trabajo en fábrica", "almacén", "logística", "limpieza", "hotel", "cocina", "trabalho em fábrica", "armazém", "logística", "limpeza", "cozinha", "fabrikarbeit", "lagerarbeit", "reinigung", "lebensmittelproduktion",
         ),
         "formation_etudes": (
             "scholarship", "bourse", "formation professionnelle",
             "formation gratuite", "apprentissage", "apprenticeship",
             "stage", "internship", "admission", "appel à candidatures",
-            "appel a candidatures", "candidature", "beca", "formación profesional", "aprendizaje", "bolsa de estudos", "formação profissional", "aprendizagem", "stipendium", "berufsausbildung", "ausbildung",
+            "appel a candidatures", "candidature", "borsa di studio", "formazione professionale", "apprendistato", "studi", "ammissione", "beca", "formación profesional", "aprendizaje", "bolsa de estudos", "formação profissional", "aprendizagem", "stipendium", "berufsausbildung", "ausbildung",
         ),
         "financements_projets": (
-            "grant", "funding", "appel à projets", "appel a projets", "programa público", "convocatoria pública", "inscripción", "edital público", "inscrições", "öffentliches programm", "öffentliche ausschreibung",
+            "grant", "funding", "appel à projets", "appel a projets", "programma pubblico", "bando pubblico", "concorso", "iscrizioni", "agevolazione", "programa público", "convocatoria pública", "inscripción", "edital público", "inscrições", "öffentliches programm", "öffentliche ausschreibung",
             "subvention", "financement", "call for proposals",
             "call for expression of interest", "call for applications",
-            "call for interest", "open call", "subvención", "financiación", "convocatoria de proyectos", "financiamento", "edital", "subsídios", "fördermittel", "ausschreibung", "projektförderung", "appel à manifestation d'intérêt",
+            "call for interest", "open call", "finanziamenti", "bando", "sovvenzioni", "progetti", "contributo", "subvención", "financiación", "convocatoria de proyectos", "financiamento", "edital", "subsídios", "fördermittel", "ausschreibung", "projektförderung", "appel à manifestation d'intérêt",
             "appel a manifestation d'interet", "candidature", "date limite",
         ),
         "programmes_publics": (
@@ -160,7 +160,7 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
             "visa", "mobilité", "mobilite", "mobility programme",
             "mobility program", "relocation", "work permit",
             "permis de travail", "recrutement international",
-            "seasonal work", "programme de mobilité", "programa de movilidad", "visado de trabajo", "movilidad internacional", "programa de mobilidade", "visto de trabalho", "mobilidade internacional", "mobilitätsprogramm", "arbeitsvisum", "internationale mobilität",
+            "programma di mobilità", "visto di lavoro", "trasferimento", "mobilità internazionale", "migrazione lavorativa", "seasonal work", "programme de mobilité", "programa de movilidad", "visado de trabajo", "movilidad internacional", "programa de mobilidade", "visto de trabalho", "mobilidade internacional", "mobilitätsprogramm", "arbeitsvisum", "internationale mobilität",
         ),
     }
     return any(term in text for term in signals.get(agent_id, ()))
@@ -324,7 +324,7 @@ def load_history() -> dict[str, dict]:
         return {}
 
 
-def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int, source_health: list[dict], portal_guides: list[dict] | None = None) -> str:
+def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int, source_health: list[dict], portal_guides: list[dict] | None = None, email_alerts_configured: bool = False) -> str:
     lines = [
         "# Rapport de veille automatisée",
         "",
@@ -378,8 +378,20 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
         ])
     lines.extend(["## Erreurs de collecte", ""])
     lines.extend([f"- {error}" for error in errors] or ["Aucune erreur signalée."])
-    lines.extend(["", "## Portée actuelle", "", "La collecte couvre les huit domaines configurés dans config/agents.json. Gmail n'est pas connecté. Aucun message n'est lu, aucune candidature n'est envoyée et aucun paiement n'est effectué.", ""])
+    lines.extend([
+        "",
+        "## Portée actuelle",
+        "",
+        "La collecte couvre les huit domaines configurés dans config/agents.json.",
+        f"Alertes e-mail sortantes : **{'CONFIGURÉES' if email_alerts_configured else 'À CONFIGURER — secrets GitHub manquants'}**. Elles ne sont envoyées que lorsqu'une nouvelle piste est détectée.",
+        "Gmail entrant n'est pas connecté. Aucun message n'est lu, aucune candidature n'est envoyée et aucun paiement n'est effectué.",
+        "",
+    ])
     return "\n".join(lines)
+
+
+def email_alerts_configured() -> bool:
+    return bool(os.getenv("SMTP_USER") and os.getenv("SMTP_PASSWORD") and os.getenv("ALERT_EMAIL_TO"))
 
 
 def send_email(report: str, new_count: int) -> None:
@@ -513,7 +525,7 @@ def main() -> int:
         reverse=True,
     )[: int(config.get("history_limit", 2500))]
     HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health, config.get("portal_guides", []))
+    report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health, config.get("portal_guides", []), email_alerts_configured())
     LATEST_PATH.write_text(report, encoding="utf-8")
     source_watermarks = {}
     try:
@@ -538,6 +550,7 @@ def main() -> int:
         "official_sources_ok": sum(1 for source in source_health if str(source["source_type"]).startswith("official_") and source["status"] in ("OK", "OK_SANS_RESULTAT")),
         "official_sources_errors": sum(1 for source in source_health if str(source["source_type"]).startswith("official_") and source["status"] == "ERREUR"),
         "gmail_monitoring": "disabled",
+        "outgoing_email_alerts": "CONFIGURED" if email_alerts_configured() else "NEEDS_GITHUB_SECRETS",
         "portal_guides_count": len([guide for guide in config.get("portal_guides", []) if guide.get("active", True)]),
         "portal_guides": config.get("portal_guides", []),
         "scheduler": {"provider": "GitHub Actions", "cron_utc": "17,47 * * * *", "interval_minutes": 30, "mode": "scheduled/best-effort", "manual_dispatch": True},

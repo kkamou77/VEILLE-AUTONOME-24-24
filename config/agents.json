@@ -57,5 +57,21 @@
   "gmail_monitoring": {
     "enabled": false,
     "reason": "Connexion OAuth et autorisation séparée nécessaires. Aucun accès à la boîte Gmail dans cette version."
-  }
+  },
+  "official_feeds": [
+    {
+      "publisher": "EURES — réseau européen des services de l'emploi",
+      "agent": "emploi_international",
+      "url": "https://ec.europa.eu/newsroom/eures/feed?item_type_id=1445&lang=en&orderby=item_date",
+      "active": true,
+      "max_items": 30
+    },
+    {
+      "publisher": "Autorité européenne du travail (ELA) — appels et financements",
+      "agent": "financements_projets",
+      "url": "https://ec.europa.eu/newsroom/ela/feed?item_type_id=2109&lang=en&orderby=item_date",
+      "active": true,
+      "max_items": 30
+    }
+  ]
 }

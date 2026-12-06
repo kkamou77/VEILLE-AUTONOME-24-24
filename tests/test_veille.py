@@ -131,6 +131,33 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertEqual(items[0]["source_type"], "official_rss")
         self.assertEqual(items[0]["published_at"], "2026-12-06T10:30:00+00:00")
 
+    def test_parses_official_swedish_job_atom_feed(self):
+        xml = b"""<?xml version="1.0" encoding="utf-8"?>
+        <feed xmlns="http://www.w3.org/2005/Atom">
+          <entry>
+            <title>Betongarbetare till byggprojekt</title>
+            <link rel="alternate" href="https://arbetsformedlingen.se/platsbanken/annonser/123"/>
+            <summary>Arbetsuppgifter inom betong och armering.</summary>
+            <updated>2026-12-06T10:30:00Z</updated>
+          </entry>
+        </feed>"""
+        agent = {"id": "emploi_international", "name": "Emploi international", "max_items": 30}
+        items = parse_rss_content(xml, agent, 90, "Arbetsförmedlingen / JobTech", "official_job_feed")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["source_type"], "official_job_feed")
+        self.assertIn("institutionnelle officielle", items[0]["verification_note"])
+
+    def test_rss_max_items_counts_relevant_results_not_raw_entries(self):
+        xml = b"""<?xml version="1.0"?>
+        <rss><channel>
+          <item><title>General public news</title><link>https://example.gov/news</link><description>Unrelated item</description></item>
+          <item><title>Seasonal farm worker recruitment</title><link>https://example.gov/jobs/1</link><description>Seasonal farm worker job</description></item>
+        </channel></rss>"""
+        agent = {"id": "agriculture_saisonnier", "name": "Agriculture", "max_items": 1}
+        items = parse_rss_content(xml, agent, 90, "Test", "official_rss")
+        self.assertEqual(len(items), 1)
+        self.assertIn("jobs/1", items[0]["url"])
+
     def test_rejects_old_rss_items(self):
         old_date = format_datetime(datetime.now(timezone.utc) - timedelta(days=120), usegmt=True)
         xml = (

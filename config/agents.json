@@ -93,6 +93,14 @@
       "url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss",
       "active": true,
       "max_items": 30
+    },
+    {
+      "publisher": "Arbetsförmedlingen / JobTech — offres d'emploi suédoises (JobStream)",
+      "agent": "emploi_international",
+      "url": "https://jobstream.api.jobtechdev.se/feed",
+      "source_type": "official_job_feed",
+      "active": true,
+      "max_items": 40
     }
   ],
   "portal_guides": [

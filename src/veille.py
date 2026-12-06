@@ -101,6 +101,9 @@ def is_relevant(agent_id: str, title: str, description: str) -> bool:
         "emploi_international": (
             "recrutement", "recrute", "job", "emploi", "hiring", "vacancy",
             "worker", "travailleur", "poste à pourvoir", "offre d'emploi",
+            "byggnadsarbetare", "betongarbetare", "armerare", "formbyggare",
+            "murare", "lagerarbetare", "städare", "jordbruk", "säsongsarbete",
+            "köksbiträde", "livsmedelsarbetare", "svetsare",
             "work permit", "visa sponsorship",
         ),
         "agriculture_saisonnier": (
@@ -158,7 +161,9 @@ def parse_rss_content(content: bytes, agent: dict, max_age_days: int, publisher_
     is_atom = not nodes and root.tag.endswith("feed")
     if is_atom:
         nodes = root.findall(f".//{atom_ns}entry")
-    for node in nodes[: int(agent.get("max_items", 30))]:
+    for node in nodes:
+        if len(found) >= int(agent.get("max_items", 30)):
+            break
         if is_atom:
             title = clean_text(node.findtext(f"{atom_ns}title"))
             links = node.findall(f"{atom_ns}link")
@@ -204,8 +209,8 @@ def parse_rss_content(content: bytes, agent: dict, max_age_days: int, publisher_
             "status": status,
             "source_type": source_type,
             "verification_note": (
-                "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité."
-                if source_type == "official_rss"
+                "Source institutionnelle officielle ; vérifier la page d'origine et l'éligibilité."
+                if source_type.startswith("official_")
                 else "Piste issue d'un agrégateur RSS ; ouvrir la source originale et vérifier les conditions."
             ),
             "first_seen": datetime.now(timezone.utc).isoformat(),
@@ -235,7 +240,7 @@ def collect_official_feed(feed: dict, agents_by_id: dict[str, dict], max_age_day
     response = requests.get(feed["url"], headers=HEADERS, timeout=TIMEOUT)
     response.raise_for_status()
     return parse_rss_content(
-        response.content, agent, max_age_days, feed["publisher"], "official_rss"
+        response.content, agent, max_age_days, feed["publisher"], feed.get("source_type", "official_rss")
     )
 
 
@@ -433,8 +438,8 @@ def main() -> int:
         "history_items": len(ordered),
         "errors": errors,
         "sources": source_health,
-        "official_sources_ok": sum(1 for source in source_health if source["source_type"] == "official_rss" and source["status"] in ("OK", "OK_SANS_RESULTAT")),
-        "official_sources_errors": sum(1 for source in source_health if source["source_type"] == "official_rss" and source["status"] == "ERREUR"),
+        "official_sources_ok": sum(1 for source in source_health if str(source["source_type"]).startswith("official_") and source["status"] in ("OK", "OK_SANS_RESULTAT")),
+        "official_sources_errors": sum(1 for source in source_health if str(source["source_type"]).startswith("official_") and source["status"] == "ERREUR"),
         "gmail_monitoring": "disabled",
         "portal_guides_count": len([guide for guide in config.get("portal_guides", []) if guide.get("active", True)]),
         "portal_guides": config.get("portal_guides", []),

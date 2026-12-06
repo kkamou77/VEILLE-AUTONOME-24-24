@@ -10,7 +10,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 
 - GitHub Actions lance une collecte planifiée toutes les 30 minutes (aux minutes 17 et 47 de chaque heure, UTC).
 - Les huit domaines sont recherchés via Google Actualités RSS.
-- Des flux institutionnels vérifiés complètent la veille : EURES (emploi et mobilité européens), l’Autorité européenne du travail (appels et financements) et IRCC (immigration et permis de travail au Canada) Home Office (annonces migratoires du Royaume-Uni) et Service Public (actualités administratives françaises). Le parseur accepte RSS et Atom.
+- Des flux institutionnels vérifiés complètent la veille : EURES (emploi et mobilité européens), l’Autorité européenne du travail (appels et financements) et IRCC (immigration et permis de travail au Canada) Home Office (annonces migratoires du Royaume-Uni) Service Public (actualités administratives françaises) et Ministero dell'Interno (immigration italienne). Le parseur accepte RSS et Atom ; les mots-clés incluent aussi les termes italiens du Decreto Flussi.
 - Chaque piste indique si elle vient d’un flux institutionnel ou d’un agrégateur de presse ; une source institutionnelle ne signifie pas que l’offre est ouverte aux candidats du Sénégal.
 - Le rapport et `reports/status.json` indiquent désormais l’état de chaque source : `OK`, `OK_SANS_RESULTAT` ou `ERREUR`, avec le nombre de résultats.
 - Chaque résultat conserve son titre, sa date, son lien, son éditeur et la catégorie de veille.
@@ -22,7 +22,7 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 - GitHub Actions est un ordonnanceur de tâches, pas un serveur permanent. Les déclenchements planifiés peuvent être retardés ou ignorés en période de forte charge.
 - Dans un dépôt public, GitHub peut désactiver les planifications après 60 jours sans activité du dépôt. Le workflow écrit un état à chaque passage pour maintenir une activité normale, mais cela ne garantit pas l'absence de panne.
 - Les pages et offres originales doivent toujours être ouvertes et vérifiées avant toute candidature ou paiement.
-- La couverture officielle reste partielle (Union européenne, Canada, Royaume-Uni et France) ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
+- La couverture officielle reste partielle (Union européenne, Canada, Royaume-Uni, France et Italie) ; les autres régions et pays continuent d’être couverts par les recherches d’actualités. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement. L’éligibilité des candidats résidant au Sénégal n’est pas déterminée automatiquement.
 - La lecture de Gmail n'est pas activée dans cette première version. Elle nécessite une connexion OAuth sécurisée distincte.
 - Les alertes e-mail sortantes sont facultatives et nécessitent de configurer des secrets GitHub. Ne jamais publier de mot de passe ou de clé dans le dépôt.
 

@@ -11,7 +11,8 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:03.233391+00:00"
+    "first_seen": "2026-12-06T21:20:03.233391+00:00",
+    "source_type": "news_aggregator"
   },
   {
     "id": "fdbe79846bf15b72f7a6d6fd01ea0275dd4172e03243c8190783d19923778c95",
@@ -25,7 +26,23 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:03.232730+00:00"
+    "first_seen": "2026-12-06T21:20:03.232730+00:00",
+    "source_type": "news_aggregator"
+  },
+  {
+    "id": "853aa87f8095fa05c29be185cb9b29696edd81251422d7985af0eea4703f7ff2",
+    "title": "Is that job offer really safe? How to spot a quality job before you sign",
+    "description": "You’ve got a job offer – but is it secure? With nearly one in five EU jobs classed as vulnerable, here’s how to read the fine print, check the warning signs and search smarter with EURES.",
+    "url": "https://eures.europa.eu/job-offer-really-safe-how-spot-quality-job-you-sign-2026-11-09_en",
+    "publisher": "EURES — réseau européen des services de l'emploi",
+    "published_at": "2026-11-26T14:26:49+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:37:57.833438+00:00"
   },
   {
     "id": "2b514ca9fcbe82ef2f3ff8bf3ea918a3e7a6066f3dc65eaf792bb2f5ea8854d4",
@@ -39,7 +56,8 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:01.265693+00:00"
+    "first_seen": "2026-12-06T21:20:01.265693+00:00",
+    "source_type": "news_aggregator"
   },
   {
     "id": "e7cd10e4712eacfea715901a57b346b996c3e47946b26fd99a8bb45f87bb081e",
@@ -53,7 +71,38 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:03.809571+00:00"
+    "first_seen": "2026-12-06T21:20:03.809571+00:00",
+    "source_type": "news_aggregator"
+  },
+  {
+    "id": "b2673463df538c5a1290b197ad27ccdf43bce69c871986ba647d359c77059e0e",
+    "title": "ELA supports Member States in tackling disguised job placement",
+    "description": "The European Labour Authority (ELA) brought together authorities, social partners and experts from Czechia and six other Member States in Prague on 6-7 October 2026. The national event supported cooperation and the exchange of practices to improve the detection and prevention of disguised job placement.",
+    "url": "https://www.ela.europa.eu/en/news/ela-supports-member-states-tackling-disguised-job-placement",
+    "publisher": "EURES — réseau européen des services de l'emploi",
+    "published_at": "2026-10-30T09:11:02+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:37:57.833554+00:00"
+  },
+  {
+    "id": "4f2c875d2f5772219183bec7e80c60f1d88632c92498a38248a55aa7247a01a2",
+    "title": "Your insider guide to landing an EU job",
+    "description": "Dreaming of working for Europe? Discover the essential collection of free publications covering EU institutions, laws and the exact skills you need to succeed with your application.",
+    "url": "https://eures.europa.eu/your-insider-guide-landing-eu-job-2026-09-23_en",
+    "publisher": "EURES — réseau européen des services de l'emploi",
+    "published_at": "2026-10-30T09:09:33+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:37:57.833641+00:00"
   },
   {
     "id": "4be37469f6205f539f0031c7e59896d7157eca54a431bdaff925db0773d2b65b",
@@ -67,7 +116,8 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:01.266168+00:00"
+    "first_seen": "2026-12-06T21:20:01.266168+00:00",
+    "source_type": "news_aggregator"
   },
   {
     "id": "61835827f9ad7817e6ea06c425cd447e3987bff2e0c897fb268a1e96807bb988",
@@ -81,7 +131,38 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:03.233059+00:00"
+    "first_seen": "2026-12-06T21:20:03.233059+00:00",
+    "source_type": "news_aggregator"
+  },
+  {
+    "id": "b4e54ada060301bd878b15fd624371c30329e7660248f08e8f070d5344fa0c9f",
+    "title": "Spotting tomorrow’s jobs: what the 2035 skills forecast means for you",
+    "description": "A comprehensive forecast on future labour market trends reveals booming opportunities in tech and green sectors, while highlighting critical shortages. Find out how you can use these insights if you’re an employer or jobseeker.",
+    "url": "https://eures.europa.eu/spotting-tomorrows-jobs-what-2035-skills-forecast-means-you-2026-09-15_en",
+    "publisher": "EURES — réseau européen des services de l'emploi",
+    "published_at": "2026-09-28T12:45:17+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:37:57.833746+00:00"
+  },
+  {
+    "id": "13a89443e10202d98deb6c5b1bba04aedd4b622180902ccb6913336c1f7c6ae2",
+    "title": "Jobseekers know your rights in the age of AI hiring",
+    "description": "AI is playing a bigger role in hiring, but laws protect you. Here is what you need to know.",
+    "url": "https://eures.europa.eu/jobseekers-know-your-rights-age-ai-hiring-2026-08-27_en",
+    "publisher": "EURES — réseau européen des services de l'emploi",
+    "published_at": "2026-09-28T12:44:10+00:00",
+    "category": "Emploi et recrutement international",
+    "agent": "emploi_international",
+    "deadline_detected": null,
+    "status": "À CONFIRMER",
+    "source_type": "official_rss",
+    "verification_note": "Flux RSS d'une institution officielle ; vérifier la page d'origine et l'éligibilité.",
+    "first_seen": "2026-12-06T21:37:57.833788+00:00"
   },
   {
     "id": "ba68e76c94bdf1f1e249d1a63174de56943b644c00ec8011d52fc5ec66cfa402",
@@ -95,7 +176,8 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:03.809818+00:00"
+    "first_seen": "2026-12-06T21:20:03.809818+00:00",
+    "source_type": "news_aggregator"
   },
   {
     "id": "e33edbf59e089fece38c96e747bd84ff09825269b3b00f750518c6ef5eeb6007",
@@ -109,7 +191,8 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:01.266280+00:00"
+    "first_seen": "2026-12-06T21:20:01.266280+00:00",
+    "source_type": "news_aggregator"
   },
   {
     "id": "dfd93c6b3806f594ce9325f58443401dd838b62f0ad37c100b45c8055650a02e",
@@ -123,7 +206,8 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:01.266057+00:00"
+    "first_seen": "2026-12-06T21:20:01.266057+00:00",
+    "source_type": "news_aggregator"
   },
   {
     "id": "8b4f977b3717ff7fcc115dd958661a429eadb34f00a663da0865c87bbc49cf90",
@@ -137,6 +221,7 @@
     "deadline_detected": null,
     "status": "À CONFIRMER",
     "verification_note": "Piste issue d'un agrégateur RSS. Ouvrir la source originale et vérifier les conditions avant toute démarche.",
-    "first_seen": "2026-12-06T21:20:03.810372+00:00"
+    "first_seen": "2026-12-06T21:20:03.810372+00:00",
+    "source_type": "news_aggregator"
   }
 ]

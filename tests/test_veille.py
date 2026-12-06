@@ -1,6 +1,9 @@
 import unittest
 
-from src.veille import is_relevant
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+
+from src.veille import is_relevant, parse_date, parse_rss_content
 
 
 class RelevanceFilterTests(unittest.TestCase):
@@ -21,6 +24,36 @@ class RelevanceFilterTests(unittest.TestCase):
 
     def test_accepts_work_visa_update(self):
         self.assertTrue(is_relevant("immigration_visas", "Nouvelles règles de permis de travail", ""))
+
+    def test_parses_iso8601_date(self):
+        parsed = parse_date("2026-12-06T10:30:00Z")
+        self.assertEqual(parsed, "2026-12-06T10:30:00+00:00")
+
+    def test_parses_official_rss_and_marks_source(self):
+        xml = b"""<?xml version="1.0"?>
+        <rss><channel><item>
+          <title>International job recruitment event</title>
+          <link>https://example.gov/jobs/event</link>
+          <description>Job opportunities and employer recruitment abroad</description>
+          <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+        </item></channel></rss>"""
+        agent = {"id": "emploi_international", "name": "Emploi international", "max_items": 30}
+        items = parse_rss_content(xml, agent, 90, "EURES officiel", "official_rss")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["url"], "https://example.gov/jobs/event")
+        self.assertEqual(items[0]["source_type"], "official_rss")
+        self.assertIn("institution officielle", items[0]["verification_note"])
+
+    def test_rejects_old_rss_items(self):
+        old_date = format_datetime(datetime.now(timezone.utc) - timedelta(days=120), usegmt=True)
+        xml = (
+            '<rss><channel><item><title>International job recruitment</title>'
+            '<link>https://example.gov/old</link>'
+            '<description>Job opportunities and employer recruitment abroad</description>'
+            f'<pubDate>{old_date}</pubDate></item></channel></rss>'
+        ).encode()
+        agent = {"id": "emploi_international", "name": "Emploi international", "max_items": 30}
+        self.assertEqual(parse_rss_content(xml, agent, 90, "Source officielle", "official_rss"), [])
 
 
 if __name__ == "__main__":

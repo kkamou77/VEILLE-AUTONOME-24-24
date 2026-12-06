@@ -407,5 +407,6 @@
       "active": true,
       "note": "Portail officiel de recherche d'emploi pour l'Angleterre, l'Écosse et le pays de Galles. Les annonces ne sont pas présumées ouvertes aux candidats résidant au Sénégal ; vérifier séparément le droit au travail et le parrainage."
     }
-  ]
+  ],
+  "google_news_delay_seconds": 1
 }

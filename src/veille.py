@@ -10,6 +10,7 @@ import os
 import re
 import smtplib
 import sys
+import time
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from email.message import EmailMessage
@@ -27,6 +28,26 @@ LATEST_PATH = REPORT_DIR / "latest.md"
 STATUS_PATH = REPORT_DIR / "status.json"
 TIMEOUT = 25
 HEADERS = {"User-Agent": "Veille-Autonome-24-24/1.0 (RSS monitoring)"}
+
+
+def request_with_retry(url: str, params: dict | None = None, attempts: int = 3, timeout: int = TIMEOUT):
+    """Reprend automatiquement les réponses temporaires 429 et 5xx."""
+    response = None
+    for attempt in range(attempts):
+        response = requests.get(url, params=params, headers=HEADERS, timeout=timeout)
+        if response.status_code == 429 or response.status_code in (500, 502, 503, 504):
+            if attempt < attempts - 1:
+                retry_after = response.headers.get("Retry-After", "")
+                try:
+                    delay = float(retry_after)
+                except (TypeError, ValueError):
+                    delay = 3.0 * (attempt + 1)
+                time.sleep(min(max(delay, 1.0), 20.0))
+                continue
+        response.raise_for_status()
+        return response
+    response.raise_for_status()
+    return response
 
 
 def clean_text(value: str | None) -> str:
@@ -234,7 +255,7 @@ def collect_agent(agent: dict, region: str, language: str, max_age_days: int) ->
         + "&gl=" + quote(region)
         + "&ceid=" + quote(region + ":" + language)
     )
-    response = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+    response = request_with_retry(url)
     response.raise_for_status()
     return parse_rss_content(
         response.content, agent, max_age_days, "Google Actualités", "news_aggregator"
@@ -245,7 +266,7 @@ def collect_official_feed(feed: dict, agents_by_id: dict[str, dict], max_age_day
     """Collecte un flux institutionnel déclaré dans la configuration."""
     agent = dict(agents_by_id[feed["agent"]])
     agent["max_items"] = int(feed.get("max_items", max_items))
-    response = requests.get(feed["url"], headers=HEADERS, timeout=TIMEOUT)
+    response = request_with_retry(feed["url"])
     response.raise_for_status()
     return parse_rss_content(
         response.content, agent, max_age_days, feed["publisher"], feed.get("source_type", "official_rss")
@@ -286,7 +307,7 @@ def collect_jobstream_feed(feed: dict, agents_by_id: dict[str, dict], max_age_da
     agent = dict(agents_by_id[feed["agent"]])
     agent["max_items"] = int(feed.get("max_items", max_items))
     params = jobstream_feed_window(previous_run_timestamp(feed.get("id", feed["publisher"])))
-    response = requests.get(feed["url"], params=params, headers=HEADERS, timeout=TIMEOUT)
+    response = request_with_retry(feed["url"], params=params)
     response.raise_for_status()
     return parse_rss_content(
         response.content, agent, max_age_days, feed["publisher"], feed.get("source_type", "official_job_feed")
@@ -435,6 +456,10 @@ def main() -> int:
                     "checked_at": checked_at,
                 })
                 print(message, file=sys.stderr)
+            finally:
+                delay = float(config.get("google_news_delay_seconds", 1.0))
+                if delay > 0:
+                    time.sleep(min(delay, 5.0))
 
     for feed in config.get("official_feeds", []):
         try:

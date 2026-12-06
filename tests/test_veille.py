@@ -1,12 +1,25 @@
 import unittest
+from unittest.mock import Mock, patch
 
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
-from src.veille import configured_search_profiles, is_relevant, jobstream_feed_window, make_report, parse_date, parse_rss_content
+from src.veille import configured_search_profiles, is_relevant, jobstream_feed_window, make_report, parse_date, parse_rss_content, request_with_retry
 
 
 class RelevanceFilterTests(unittest.TestCase):
+    @patch("src.veille.time.sleep")
+    @patch("src.veille.requests.get")
+    def test_request_with_retry_handles_rate_limit(self, mock_get, mock_sleep):
+        limited = Mock(status_code=429, headers={"Retry-After": "2"})
+        success = Mock(status_code=200, headers={})
+        mock_get.side_effect = [limited, success]
+        result = request_with_retry("https://example.gov/feed")
+        self.assertIs(result, success)
+        self.assertEqual(mock_get.call_count, 2)
+        mock_sleep.assert_called_once_with(2.0)
+        success.raise_for_status.assert_called_once()
+
     def test_configured_search_profiles_include_default_and_global_languages(self):
         agent = {"query": "French and English query", "additional_searches": [
             {"language": "en", "region": "US", "query": "English query", "active": True},

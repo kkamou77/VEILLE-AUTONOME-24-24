@@ -249,7 +249,7 @@ def load_history() -> dict[str, dict]:
         return {}
 
 
-def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int, source_health: list[dict]) -> str:
+def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int, source_health: list[dict], portal_guides: list[dict] | None = None) -> str:
     lines = [
         "# Rapport de veille automatisée",
         "",
@@ -269,6 +269,23 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
         lines.append(
             f"- {source['source']} : **{source['status']}** — {source['items']} résultat(s)"
         )
+    guides = [guide for guide in (portal_guides or []) if guide.get("active", True)]
+    lines.extend(["", "## Portails officiels à consulter directement", ""])
+    lines.append(
+        "> Ces portails sont des accès de consultation, pas des flux de collecte. Ils sont listés ici parce que leurs conditions d’utilisation, leurs accès API ou les droits d’extraction ne permettent pas une collecte automatisée ouverte."
+    )
+    lines.append("")
+    for guide in guides:
+        lines.extend([
+            f"### {guide['title']}",
+            f"- Zone : {guide.get('region', 'Non précisée')}",
+            f"- Mode : **{guide.get('mode', 'CONSULTATION_MANUELLE')}**",
+            f"- Accès : {guide['url']}",
+            f"- À savoir : {guide.get('note', 'Vérifier les conditions directement sur le portail.')}",
+            "",
+        ])
+    if not guides:
+        lines.append("Aucun portail manuel configuré.")
     lines.extend(["", "## Dernières pistes récentes", ""])
     newest = sorted(items, key=lambda x: x.get("published_at") or x.get("first_seen") or "", reverse=True)
     if not newest:
@@ -407,7 +424,7 @@ def main() -> int:
         reverse=True,
     )[: int(config.get("history_limit", 2500))]
     HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health)
+    report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health, config.get("portal_guides", []))
     LATEST_PATH.write_text(report, encoding="utf-8")
     STATUS_PATH.write_text(json.dumps({
         "last_run_utc": checked_at,
@@ -419,6 +436,9 @@ def main() -> int:
         "official_sources_ok": sum(1 for source in source_health if source["source_type"] == "official_rss" and source["status"] in ("OK", "OK_SANS_RESULTAT")),
         "official_sources_errors": sum(1 for source in source_health if source["source_type"] == "official_rss" and source["status"] == "ERREUR"),
         "gmail_monitoring": "disabled",
+        "portal_guides_count": len([guide for guide in config.get("portal_guides", []) if guide.get("active", True)]),
+        "portal_guides": config.get("portal_guides", []),
+        "scheduler": {"provider": "GitHub Actions", "cron_utc": "17,47 * * * *", "interval_minutes": 30, "mode": "scheduled/best-effort", "manual_dispatch": True},
         "execution": "GitHub Actions scheduled/best-effort",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

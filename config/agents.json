@@ -94,5 +94,52 @@
       "active": true,
       "max_items": 30
     }
+  ],
+  "portal_guides": [
+    {
+      "id": "canada_job_bank",
+      "title": "Job Bank Canada — candidats étrangers",
+      "region": "Canada",
+      "url": "https://www.jobbank.gc.ca/trouverunemploi/candidats-etrangers?wbdisable=true",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Utiliser le filtre « Canadiens et candidats internationaux » et ne postuler qu'aux annonces indiquant que les candidats internationaux peuvent postuler. Le site interdit les robots, crawlers et extractions automatisées ; aucun scraping n'est activé."
+    },
+    {
+      "id": "eures_jobs",
+      "title": "EURES — offres d'emploi en Europe",
+      "region": "Union européenne / EEE",
+      "url": "https://europa.eu/eures/portal/jv-se/home?lang=en&pageCode=find_a_job",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Portail officiel d'offres d'emploi. L'accès automatisé aux offres est réservé aux organismes partenaires EURES ; aucune extraction ni republication automatique n'est activée. Les règles de permis de travail des pays restent applicables aux candidats non-UE."
+    },
+    {
+      "id": "france_travail_jobs",
+      "title": "France Travail — recherche d'offres",
+      "region": "France",
+      "url": "https://candidat.francetravail.fr/offres/recherche",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Recherche directe sur le portail. L'API des offres est actuellement à accès restreint et suspendue à la distribution publique ; aucune collecte API non autorisée n'est activée. Vérifier l'autorisation de travail et l'éligibilité depuis le Sénégal."
+    },
+    {
+      "id": "italy_decreto_flussi",
+      "title": "Ministero dell'Interno — Decreto Flussi 2027",
+      "region": "Italie",
+      "url": "https://www.interno.gov.it/it/notizie/decreto-flussi-2027-dal-23-ottobre-precompilazione-domande",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Consulter les quotas, les dates et les circulaires officielles. La demande de nulla osta via le portail ALI est normalement déposée par l'employeur ou son représentant habilité ; cette page n'est pas une offre d'emploi et ne garantit pas une place."
+    },
+    {
+      "id": "uk_find_a_job",
+      "title": "GOV.UK — Find a job",
+      "region": "Royaume-Uni",
+      "url": "https://www.gov.uk/find-a-job",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Portail officiel de recherche d'emploi pour l'Angleterre, l'Écosse et le pays de Galles. Les annonces ne sont pas présumées ouvertes aux candidats résidant au Sénégal ; vérifier séparément le droit au travail et le parrainage."
+    }
   ]
 }

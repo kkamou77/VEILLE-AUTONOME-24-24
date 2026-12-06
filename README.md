@@ -18,6 +18,17 @@ Collecter régulièrement des annonces et actualités liées à l'emploi interna
 - Les éléments sont classés prudemment « À CONFIRMER ». Le système ne prétend pas vérifier automatiquement l'éligibilité, l'existence d'un visa ou la fiabilité d'une offre.
 - Les résultats et le dernier rapport sont conservés dans `data/` et `reports/`.
 
+## Portails officiels d'offres et de mobilité
+
+Le rapport présente aussi des portails officiels à consulter directement, distincts des flux collectés automatiquement :
+
+- **Canada — Job Bank, candidats étrangers** : https://www.jobbank.gc.ca/trouverunemploi/candidats-etrangers?wbdisable=true. Utiliser le filtre « Canadiens et candidats internationaux ». Les conditions du portail interdisent les robots et le scraping ; le projet n'extrait donc pas les annonces automatiquement.
+- **Europe — EURES, recherche d'emploi** : https://europa.eu/eures/portal/jv-se/home?lang=en&pageCode=find_a_job. La base est mise à jour quotidiennement, mais l'extraction des offres par API est réservée aux partenaires EURES ; le projet ne scrape pas ce portail. Les permis nationaux restent nécessaires pour les candidats non-UE.
+- **France — France Travail** : https://candidat.francetravail.fr/offres/recherche. L'API des offres est à accès restreint et sa distribution publique est actuellement suspendue ; le portail reste consultable manuellement.
+- **Italie — Decreto Flussi 2027** : https://www.interno.gov.it/it/notizie/decreto-flussi-2027-dal-23-ottobre-precompilazione-domande. Les demandes de nulla osta sont déposées par l'employeur ou un représentant habilité via le portail ALI ; le candidat doit d'abord obtenir un employeur.
+- **Royaume-Uni — Find a job** : https://www.gov.uk/find-a-job. Vérifier séparément si l'employeur peut parrainer un visa et si l'annonce accepte les candidats hors du Royaume-Uni.
+
+Ces accès sont signalés comme **consultation manuelle** dans le rapport et dans reports/status.json. Ils ne sont pas comptés comme des sources de collecte automatique et ne génèrent pas de fausses offres.
 ## Limites importantes
 
 - GitHub Actions est un ordonnanceur de tâches, pas un serveur permanent. Les déclenchements planifiés peuvent être retardés ou ignorés en période de forte charge.

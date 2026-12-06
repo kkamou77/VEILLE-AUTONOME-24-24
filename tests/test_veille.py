@@ -62,6 +62,37 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertIn("IRCC officiel : **OK** — 7 résultat(s)", report)
         self.assertIn("Source test : **ERREUR** — 0 résultat(s)", report)
 
+    def test_report_lists_manual_official_portals(self):
+        report = make_report(
+            [],
+            set(),
+            [],
+            "2026-12-06T22:00:00+00:00",
+            90,
+            [],
+            [
+                {
+                    "title": "Job Bank Canada — candidats étrangers",
+                    "region": "Canada",
+                    "url": "https://www.jobbank.gc.ca/trouverunemploi/candidats-etrangers?wbdisable=true",
+                    "mode": "CONSULTATION_MANUELLE",
+                    "active": True,
+                    "note": "Filtrer les annonces ouvertes aux candidats internationaux."
+                }
+            ],
+        )
+        self.assertIn("## Portails officiels à consulter directement", report)
+        self.assertIn("Job Bank Canada — candidats étrangers", report)
+        self.assertIn("CONSULTATION_MANUELLE", report)
+        self.assertIn("Filtrer les annonces ouvertes aux candidats internationaux.", report)
+
+    def test_inactive_manual_portal_is_not_listed(self):
+        report = make_report(
+            [], set(), [], "2026-12-06T22:00:00+00:00", 90, [],
+            [{"title": "Portail désactivé", "url": "https://example.gov", "active": False}],
+        )
+        self.assertNotIn("Portail désactivé", report)
+
     def test_parses_iso8601_date(self):
         parsed = parse_date("2026-12-06T10:30:00Z")
         self.assertEqual(parsed, "2026-12-06T10:30:00+00:00")

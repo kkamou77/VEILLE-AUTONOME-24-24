@@ -1,6 +1,11 @@
 name: Veille automatisée
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "reports/**"
   schedule:
     - cron: "17,47 * * * *"
   workflow_dispatch:

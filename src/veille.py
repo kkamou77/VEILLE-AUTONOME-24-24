@@ -148,18 +148,39 @@ def parse_rss_content(content: bytes, agent: dict, max_age_days: int, publisher_
     root = ET.fromstring(content)
     found = []
     cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    atom_ns = "{http://www.w3.org/2005/Atom}"
     nodes = root.findall("./channel/item")
     if not nodes:
         nodes = root.findall(".//item")
+    is_atom = not nodes and root.tag.endswith("feed")
+    if is_atom:
+        nodes = root.findall(f".//{atom_ns}entry")
     for node in nodes[: int(agent.get("max_items", 30))]:
-        title = clean_text(node.findtext("title"))
-        link = (node.findtext("link") or "").strip()
-        description = clean_text(node.findtext("description") or node.findtext("summary") or "")
-        publisher_node = node.find("source")
-        publisher = clean_text(publisher_node.text if publisher_node is not None else "") or publisher_fallback
-        raw_date = node.findtext("pubDate") or node.findtext("published") or node.findtext("updated")
-        if not raw_date:
-            raw_date = node.findtext("{http://purl.org/dc/elements/1.1/}date")
+        if is_atom:
+            title = clean_text(node.findtext(f"{atom_ns}title"))
+            links = node.findall(f"{atom_ns}link")
+            alternate = next((entry for entry in links if entry.get("rel", "alternate") == "alternate"), None)
+            link_node = alternate or (links[0] if links else None)
+            link = (link_node.get("href", "") if link_node is not None else "").strip()
+            description = clean_text(
+                node.findtext(f"{atom_ns}summary")
+                or node.findtext(f"{atom_ns}content")
+                or ""
+            )
+            publisher = publisher_fallback
+            raw_date = (
+                node.findtext(f"{atom_ns}published")
+                or node.findtext(f"{atom_ns}updated")
+            )
+        else:
+            title = clean_text(node.findtext("title"))
+            link = (node.findtext("link") or "").strip()
+            description = clean_text(node.findtext("description") or node.findtext("summary") or "")
+            publisher_node = node.find("source")
+            publisher = clean_text(publisher_node.text if publisher_node is not None else "") or publisher_fallback
+            raw_date = node.findtext("pubDate") or node.findtext("published") or node.findtext("updated")
+            if not raw_date:
+                raw_date = node.findtext("{http://purl.org/dc/elements/1.1/}date")
         published = parse_date(raw_date)
         if not title or not link or not is_relevant(agent["id"], title, description):
             continue

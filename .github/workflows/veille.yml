@@ -30,7 +30,7 @@ jobs:
 
       - name: Exécuter les agents de veille
         env:
-          SMTP_USER: \${{ secrets.SMTP_USER }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: \${{ secrets.SMTP_PASSWORD }}
           ALERT_EMAIL_TO: \${{ secrets.ALERT_EMAIL_TO }}
         run: python src/veille.py

@@ -33,36 +33,47 @@ jobs:
       - name: Installer les dépendances
         run: pip install -r requirements.txt
 
-      - name: Vérifier les filtres de pertinence
-        run: python -m unittest discover -s tests -v
-
-      - name: Exécuter les agents de veille
+      - name: Collecter, synchroniser et publier les résultats
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
-        run: python src/veille.py
-
-      - name: Enregistrer les résultats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/opportunities.json reports/latest.md reports/status.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Mise à jour automatique de la veille"
-            # Réintègre les éventuels commits arrivés pendant la collecte.
-            # Les exécutions sont sérialisées ; cette reprise protège surtout
-            # contre un changement de code poussé pendant le traitement.
-            for attempt in 1 2 3; do
-              git fetch origin main
-              git rebase origin/main
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-              echo "Push refusé (tentative $attempt/3), nouvelle synchronisation."
-            done
-            echo "Impossible de publier les résultats après 3 tentatives."
-            exit 1
-          else
-            echo "Aucun changement à enregistrer."
-          fi
+
+          for attempt in 1 2 3; do
+            echo "Exécution complète $attempt/3 sur la dernière version de main"
+            git fetch origin main
+            git reset --hard origin/main
+
+            python -m unittest discover -s tests -v
+            DISABLE_EMAIL=1 python src/veille.py
+
+            git add data/opportunities.json reports/latest.md reports/status.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Mise à jour automatique de la veille"
+            fi
+
+            if git push origin HEAD:main; then
+              python - <<'PY'
+          import json
+          from pathlib import Path
+          from src.veille import send_email
+
+          report = Path("reports/latest.md").read_text(encoding="utf-8")
+          status = json.loads(Path("reports/status.json").read_text(encoding="utf-8"))
+          try:
+              send_email(report, int(status.get("new_items", 0)))
+          except Exception as exc:
+              print(f"Échec de l'alerte e-mail après publication : {exc}")
+          PY
+              echo "Résultats publiés avec succès."
+              exit 0
+            fi
+
+            echo "Le dépôt a changé pendant la publication ; reprise complète."
+          done
+
+          echo "Échec après trois collectes et tentatives de publication."
+          exit 1

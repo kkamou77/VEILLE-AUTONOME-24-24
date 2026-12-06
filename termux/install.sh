@@ -17,7 +17,6 @@ else
 fi
 
 echo "[3/5] Installation des dépendances Python..."
-python -m pip install --upgrade pip
 python -m pip install -r "$APP_DIR/requirements.txt"
 
 echo "[4/5] Préparation du démarrage automatique..."
@@ -28,9 +27,7 @@ termux-wake-lock
 APP_DIR="$HOME/VEILLE-AUTONOME-24-24"
 mkdir -p "$HOME/veille-autonome-logs"
 cd "$APP_DIR" || exit 1
-git pull --ff-only origin main >> "$HOME/veille-autonome-logs/update.log" 2>&1 || true
-python -m pip install -r requirements.txt >> "$HOME/veille-autonome-logs/install.log" 2>&1
-exec python src/veille.py --loop --interval 1800 >> "$HOME/veille-autonome-logs/engine.log" 2>&1
+nohup python src/veille.py --loop --interval 1800 >> "$HOME/veille-autonome-logs/engine.log" 2>&1 &
 BOOT
 chmod +x "$BOOT_DIR/veille-autonome"
 

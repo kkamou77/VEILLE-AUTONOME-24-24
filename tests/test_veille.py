@@ -161,7 +161,7 @@ class RelevanceFilterTests(unittest.TestCase):
     def test_jobstream_window_uses_safe_initial_lookback(self):
         now = datetime(2026, 12, 6, 22, 30, tzinfo=timezone.utc)
         window = jobstream_feed_window(None, now)
-        self.assertEqual(window["date"], "2026-12-05T22:30:00")
+        self.assertEqual(window["date"], "2026-11-29T22:30:00")
         self.assertEqual(window["updated-before-date"], "2026-12-06T22:30:00")
 
     def test_jobstream_window_caps_long_outage_to_seven_days(self):

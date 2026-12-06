@@ -250,7 +250,7 @@ def jobstream_feed_window(last_run: str | None, now: datetime | None = None) -> 
     if end.tzinfo is None:
         end = end.replace(tzinfo=timezone.utc)
     end = end.astimezone(timezone.utc)
-    start = end - timedelta(days=1)
+    start = end - timedelta(days=7)
     if last_run:
         try:
             previous = datetime.fromisoformat(last_run.replace("Z", "+00:00"))
@@ -265,10 +265,10 @@ def jobstream_feed_window(last_run: str | None, now: datetime | None = None) -> 
     return {"date": fmt(start), "updated-before-date": fmt(end)}
 
 
-def previous_run_timestamp() -> str | None:
+def previous_run_timestamp(source_id: str) -> str | None:
     try:
         status = json.loads(STATUS_PATH.read_text(encoding="utf-8"))
-        return status.get("last_run_utc")
+        return status.get("source_watermarks", {}).get(source_id)
     except (OSError, json.JSONDecodeError, AttributeError):
         return None
 
@@ -277,7 +277,7 @@ def collect_jobstream_feed(feed: dict, agents_by_id: dict[str, dict], max_age_da
     """Récupère les annonces modifiées depuis la dernière collecte (JobStream Atom)."""
     agent = dict(agents_by_id[feed["agent"]])
     agent["max_items"] = int(feed.get("max_items", max_items))
-    params = jobstream_feed_window(previous_run_timestamp())
+    params = jobstream_feed_window(previous_run_timestamp(feed.get("id", feed["publisher"])))
     response = requests.get(feed["url"], params=params, headers=HEADERS, timeout=TIMEOUT)
     response.raise_for_status()
     return parse_rss_content(
@@ -476,8 +476,21 @@ def main() -> int:
     HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health, config.get("portal_guides", []))
     LATEST_PATH.write_text(report, encoding="utf-8")
+    source_watermarks = {}
+    try:
+        previous_status = json.loads(STATUS_PATH.read_text(encoding="utf-8"))
+        source_watermarks = dict(previous_status.get("source_watermarks", {}))
+    except (OSError, json.JSONDecodeError, AttributeError):
+        pass
+    for feed in config.get("official_feeds", []):
+        if feed.get("collector") == "jobstream_feed":
+            source = next((entry for entry in source_health if entry["source"] == feed["publisher"]), None)
+            if source and source["status"] in ("OK", "OK_SANS_RESULTAT"):
+                source_watermarks[feed.get("id", feed["publisher"])] = checked_at
+
     STATUS_PATH.write_text(json.dumps({
         "last_run_utc": checked_at,
+        "source_watermarks": source_watermarks,
         "agents_configured": len(config.get("agents", [])),
         "new_items": len(new_ids),
         "history_items": len(ordered),

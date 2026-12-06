@@ -101,7 +101,8 @@
       "source_type": "official_job_feed",
       "active": true,
       "max_items": 40,
-      "collector": "jobstream_feed"
+      "collector": "jobstream_feed",
+      "id": "arbetsformedlingen_jobstream"
     }
   ],
   "portal_guides": [

@@ -250,7 +250,7 @@ def jobstream_feed_window(last_run: str | None, now: datetime | None = None) -> 
     if end.tzinfo is None:
         end = end.replace(tzinfo=timezone.utc)
     end = end.astimezone(timezone.utc)
-    start = end - timedelta(days=1)
+    start = end - timedelta(hours=1)
     if last_run:
         try:
             previous = datetime.fromisoformat(last_run.replace("Z", "+00:00"))
@@ -259,8 +259,8 @@ def jobstream_feed_window(last_run: str | None, now: datetime | None = None) -> 
             start = previous.astimezone(timezone.utc) - timedelta(minutes=10)
         except (TypeError, ValueError, OverflowError):
             pass
-    if end - start > timedelta(days=7):
-        start = end - timedelta(days=7)
+    if end - start > timedelta(days=1):
+        start = end - timedelta(days=1)
     fmt = lambda value: value.strftime("%Y-%m-%dT%H:%M:%S")
     return {"date": fmt(start), "updated-before-date": fmt(end)}
 

@@ -11,7 +11,7 @@ import re
 import smtplib
 import sys
 import xml.etree.ElementTree as ET
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.message import EmailMessage
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -73,7 +73,7 @@ def item_id(link: str, title: str, publisher: str) -> str:
     return hashlib.sha256(base.encode("utf-8")).hexdigest()
 
 
-def collect_agent(agent: dict, region: str, language: str) -> list[dict]:
+def collect_agent(agent: dict, region: str, language: str, max_age_days: int) -> list[dict]:
     query = agent["query"]
     url = (
         "https://news.google.com/rss/search?q=" + quote(query)
@@ -85,6 +85,7 @@ def collect_agent(agent: dict, region: str, language: str) -> list[dict]:
     response.raise_for_status()
     root = ET.fromstring(response.content)
     found = []
+    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
     for node in root.findall("./channel/item")[: int(agent.get("max_items", 30))]:
         title = clean_text(node.findtext("title"))
         link = (node.findtext("link") or "").strip()
@@ -94,6 +95,10 @@ def collect_agent(agent: dict, region: str, language: str) -> list[dict]:
         published = parse_date(node.findtext("pubDate"))
         if not title or not link:
             continue
+        if published:
+            published_dt = datetime.fromisoformat(published)
+            if published_dt < cutoff:
+                continue
         deadline = explicit_deadline(f"{title} {description}")
         status = "EXPIRÉ" if deadline and deadline < date.today() else "À CONFIRMER"
         found.append({
@@ -123,7 +128,7 @@ def load_history() -> dict[str, dict]:
         return {}
 
 
-def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str) -> str:
+def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int) -> str:
     lines = [
         "# Rapport de veille automatisée",
         "",
@@ -134,20 +139,21 @@ def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked
         "",
         "> Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.",
         "",
-        "## Nouveautés de cette collecte",
+        f"- Période de fraîcheur retenue : **{max_age_days} jours**",
+        "",
+        "## Dernières pistes récentes",
         "",
     ]
-    newest = [item for item in items if item["id"] in new_ids]
-    newest.sort(key=lambda x: x.get("published_at") or x.get("first_seen") or "", reverse=True)
+    newest = sorted(items, key=lambda x: x.get("published_at") or x.get("first_seen") or "", reverse=True)
     if not newest:
-        lines.append("Aucune nouvelle publication détectée.")
+        lines.append("Aucune piste récente trouvée dans la période retenue.")
     for item in newest[:100]:
         lines.extend([
             f"### {item['title']}",
             f"- Domaine : {item['category']}",
             f"- Éditeur : {item['publisher']}",
             f"- Date : {item.get('published_at') or 'Non précisée'}",
-            f"- Statut : **{item['status']}**",
+            f"- Statut : **{item['status']}**" + (" — nouvelle détection" if item["id"] in new_ids else ""),
             f"- Lien : {item['url']}",
             "",
         ])
@@ -187,7 +193,7 @@ def main() -> int:
         if not agent.get("active", False):
             continue
         try:
-            found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"))
+            found = collect_agent(agent, config.get("region", "SN"), config.get("language", "fr"), int(config.get("max_age_days", 90)))
             for item in found:
                 if item["id"] not in history:
                     new_ids.add(item["id"])
@@ -202,13 +208,27 @@ def main() -> int:
             errors.append(message)
             print(message, file=sys.stderr)
 
+    max_age_days = int(config.get("max_age_days", 90))
+    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    recent_history = []
+    for item in history.values():
+        published = item.get("published_at")
+        if not published:
+            recent_history.append(item)
+            continue
+        try:
+            if datetime.fromisoformat(published) >= cutoff:
+                recent_history.append(item)
+        except ValueError:
+            recent_history.append(item)
+
     ordered = sorted(
-        history.values(),
+        recent_history,
         key=lambda x: x.get("published_at") or x.get("first_seen") or "",
         reverse=True,
     )[: int(config.get("history_limit", 2500))]
     HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    report = make_report(ordered, new_ids, errors, checked_at)
+    report = make_report(ordered, new_ids, errors, checked_at, max_age_days)
     LATEST_PATH.write_text(report, encoding="utf-8")
     STATUS_PATH.write_text(json.dumps({
         "last_run_utc": checked_at,

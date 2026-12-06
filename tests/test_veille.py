@@ -250,3 +250,52 @@ class RelevanceFilterTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PublicATSConnectorTests(unittest.TestCase):
+    def test_normalises_greenhouse_public_job(self):
+        from src.veille import _normalise_ats_jobs
+        board = {"token": "xometryeurope", "company": "Xometry Europe"}
+        agent = {"id": "industrie_services", "name": "Usines, logistique et services"}
+        jobs = [{
+            "id": 123, "title": "Warehouse Operative",
+            "absolute_url": "https://example.com/jobs/123",
+            "updated_at": "2026-12-06T10:00:00Z",
+            "location": {"name": "Germany"},
+            "content": "<p>Warehouse operative in logistics and production.</p>",
+            "departments": [{"name": "Operations"}]
+        }]
+        items = _normalise_ats_jobs(jobs, board, agent, 90, "greenhouse")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["source_type"], "direct_employer_job")
+        self.assertEqual(items[0]["location"], "Germany")
+        self.assertEqual(items[0]["application_url"], "https://example.com/jobs/123")
+
+    def test_normalises_lever_public_job(self):
+        from src.veille import _normalise_ats_jobs
+        board = {"token": "ircagroup", "company": "IRCA Group"}
+        agent = {"id": "industrie_services", "name": "Usines, logistique et services"}
+        jobs = [{
+            "id": "abc", "text": "Production Operator",
+            "hostedUrl": "https://jobs.example/abc",
+            "createdAt": 1796551200000,
+            "categories": {"location": "Italy", "team": "Manufacturing"},
+            "descriptionPlain": "Factory production and packaging work."
+        }]
+        items = _normalise_ats_jobs(jobs, board, agent, 90, "lever")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["ats_provider"], "lever")
+        self.assertEqual(items[0]["company"], "IRCA Group")
+
+    def test_rejects_unrelated_senior_role_from_direct_board(self):
+        from src.veille import _normalise_ats_jobs
+        board = {"token": "x", "company": "Test"}
+        agent = {"id": "industrie_services", "name": "Usines, logistique et services"}
+        jobs = [{
+            "id": 1, "title": "Chief Financial Officer",
+            "absolute_url": "https://example.com/cfo",
+            "location": {"name": "France"},
+            "content": "Executive leadership role in finance."
+        }]
+        self.assertEqual(_normalise_ats_jobs(jobs, board, agent, 90, "greenhouse"), [])
+

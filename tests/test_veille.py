@@ -51,6 +51,25 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertEqual(items[0]["source_type"], "official_rss")
         self.assertIn("institution officielle", items[0]["verification_note"])
 
+    def test_parses_official_atom_feed(self):
+        xml = b"""<?xml version="1.0" encoding="utf-8"?>
+        <feed xmlns="http://www.w3.org/2005/Atom">
+          <title>Government immigration updates</title>
+          <entry>
+            <title>Canada announces new work permit measures</title>
+            <link rel="alternate" href="https://www.canada.ca/en/immigration/news/work-permit.html"/>
+            <summary>New immigration measures for foreign workers and employers.</summary>
+            <updated>2026-12-06T10:30:00Z</updated>
+          </entry>
+        </feed>"""
+        agent = {"id": "immigration_visas", "name": "Immigration et visas", "max_items": 30}
+        items = parse_rss_content(xml, agent, 90, "IRCC — Gouvernement du Canada", "official_rss")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["url"], "https://www.canada.ca/en/immigration/news/work-permit.html")
+        self.assertEqual(items[0]["publisher"], "IRCC — Gouvernement du Canada")
+        self.assertEqual(items[0]["source_type"], "official_rss")
+        self.assertEqual(items[0]["published_at"], "2026-12-06T10:30:00+00:00")
+
     def test_rejects_old_rss_items(self):
         old_date = format_datetime(datetime.now(timezone.utc) - timedelta(days=120), usegmt=True)
         xml = (

@@ -100,7 +100,8 @@
       "url": "https://jobstream.api.jobtechdev.se/feed",
       "source_type": "official_job_feed",
       "active": true,
-      "max_items": 40
+      "max_items": 40,
+      "collector": "jobstream_feed"
     }
   ],
   "portal_guides": [

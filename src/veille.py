@@ -244,6 +244,47 @@ def collect_official_feed(feed: dict, agents_by_id: dict[str, dict], max_age_day
     )
 
 
+def jobstream_feed_window(last_run: str | None, now: datetime | None = None) -> dict[str, str]:
+    """Construit une fenêtre incrémentale JobStream avec chevauchement anti-perte."""
+    end = now or datetime.now(timezone.utc)
+    if end.tzinfo is None:
+        end = end.replace(tzinfo=timezone.utc)
+    end = end.astimezone(timezone.utc)
+    start = end - timedelta(days=1)
+    if last_run:
+        try:
+            previous = datetime.fromisoformat(last_run.replace("Z", "+00:00"))
+            if previous.tzinfo is None:
+                previous = previous.replace(tzinfo=timezone.utc)
+            start = previous.astimezone(timezone.utc) - timedelta(minutes=10)
+        except (TypeError, ValueError, OverflowError):
+            pass
+    if end - start > timedelta(days=7):
+        start = end - timedelta(days=7)
+    fmt = lambda value: value.strftime("%Y-%m-%dT%H:%M:%S")
+    return {"date": fmt(start), "updated-before-date": fmt(end)}
+
+
+def previous_run_timestamp() -> str | None:
+    try:
+        status = json.loads(STATUS_PATH.read_text(encoding="utf-8"))
+        return status.get("last_run_utc")
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return None
+
+
+def collect_jobstream_feed(feed: dict, agents_by_id: dict[str, dict], max_age_days: int, max_items: int) -> list[dict]:
+    """Récupère les annonces modifiées depuis la dernière collecte (JobStream Atom)."""
+    agent = dict(agents_by_id[feed["agent"]])
+    agent["max_items"] = int(feed.get("max_items", max_items))
+    params = jobstream_feed_window(previous_run_timestamp())
+    response = requests.get(feed["url"], params=params, headers=HEADERS, timeout=TIMEOUT)
+    response.raise_for_status()
+    return parse_rss_content(
+        response.content, agent, max_age_days, feed["publisher"], feed.get("source_type", "official_job_feed")
+    )
+
+
 def load_history() -> dict[str, dict]:
     if not HISTORY_PATH.exists():
         return {}
@@ -384,7 +425,11 @@ def main() -> int:
     for feed in config.get("official_feeds", []):
         try:
             if feed.get("active", True) and feed.get("agent") in agents_by_id:
-                found = collect_official_feed(feed, agents_by_id, max_age_days, max_items)
+                found = (
+                    collect_jobstream_feed(feed, agents_by_id, max_age_days, max_items)
+                    if feed.get("collector") == "jobstream_feed"
+                    else collect_official_feed(feed, agents_by_id, max_age_days, max_items)
+                )
                 merge_found(found)
                 source_health.append({
                     "source": feed["publisher"],

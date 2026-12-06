@@ -3,7 +3,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
-from src.veille import is_relevant, make_report, parse_date, parse_rss_content
+from src.veille import is_relevant, jobstream_feed_window, make_report, parse_date, parse_rss_content
 
 
 class RelevanceFilterTests(unittest.TestCase):
@@ -151,6 +151,23 @@ class RelevanceFilterTests(unittest.TestCase):
         self.assertEqual(items[0]["publisher"], "IRCC — Gouvernement du Canada")
         self.assertEqual(items[0]["source_type"], "official_rss")
         self.assertEqual(items[0]["published_at"], "2026-12-06T10:30:00+00:00")
+
+    def test_jobstream_window_uses_previous_run_with_overlap(self):
+        now = datetime(2026, 12, 6, 22, 30, tzinfo=timezone.utc)
+        window = jobstream_feed_window("2026-12-06T22:00:00+00:00", now)
+        self.assertEqual(window["date"], "2026-12-06T21:50:00")
+        self.assertEqual(window["updated-before-date"], "2026-12-06T22:30:00")
+
+    def test_jobstream_window_uses_safe_initial_lookback(self):
+        now = datetime(2026, 12, 6, 22, 30, tzinfo=timezone.utc)
+        window = jobstream_feed_window(None, now)
+        self.assertEqual(window["date"], "2026-12-05T22:30:00")
+        self.assertEqual(window["updated-before-date"], "2026-12-06T22:30:00")
+
+    def test_jobstream_window_caps_long_outage_to_seven_days(self):
+        now = datetime(2026, 12, 6, 22, 30, tzinfo=timezone.utc)
+        window = jobstream_feed_window("2026-11-01T00:00:00+00:00", now)
+        self.assertEqual(window["date"], "2026-11-29T22:30:00")
 
     def test_parses_official_swedish_job_atom_feed(self):
         xml = b"""<?xml version="1.0" encoding="utf-8"?>

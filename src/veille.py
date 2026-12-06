@@ -277,6 +277,8 @@ def main() -> int:
     cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
     recent_history = []
     for item in history.values():
+        if not is_relevant(item.get("agent", ""), item.get("title", ""), item.get("description", "")):
+            continue
         published = item.get("published_at")
         if not published:
             recent_history.append(item)

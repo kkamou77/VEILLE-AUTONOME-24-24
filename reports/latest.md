@@ -1,6 +1,6 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T23:05:40.419843+00:00**
+- Dernière collecte : **2026-12-06T23:07:10.912464+00:00**
 - Résultats conservés : **441**
 - Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**

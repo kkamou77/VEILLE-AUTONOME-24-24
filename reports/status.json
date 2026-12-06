@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-06T21:57:35.144607+00:00",
+  "last_run_utc": "2026-12-06T22:06:43.261423+00:00",
   "agents_configured": 8,
   "new_items": 0,
   "history_items": 25,
@@ -10,95 +10,150 @@
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 4,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Emploi et recrutement international",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Agriculture et travail saisonnier",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Usines, logistique et services",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Formations, études et bourses",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Financements et appels à projets",
       "source_type": "news_aggregator",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Programmes publics et annonces officielles",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Google Actualités — Voyage et mobilité",
       "source_type": "news_aggregator",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "EURES — réseau européen des services de l'emploi",
       "source_type": "official_rss",
       "status": "OK",
       "items": 5,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Autorité européenne du travail (ELA) — appels et financements",
       "source_type": "official_rss",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
       "source_type": "official_rss",
       "status": "OK",
       "items": 7,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Home Office — Gouvernement du Royaume-Uni",
       "source_type": "official_rss",
       "status": "OK",
       "items": 3,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     },
     {
       "source": "Service Public — Administration française",
       "source_type": "official_rss",
       "status": "OK_SANS_RESULTAT",
       "items": 0,
-      "checked_at": "2026-12-06T21:57:35.144607+00:00"
+      "checked_at": "2026-12-06T22:06:43.261423+00:00"
     }
   ],
   "official_sources_ok": 5,
   "official_sources_errors": 0,
   "gmail_monitoring": "disabled",
+  "portal_guides_count": 5,
+  "portal_guides": [
+    {
+      "id": "canada_job_bank",
+      "title": "Job Bank Canada — candidats étrangers",
+      "region": "Canada",
+      "url": "https://www.jobbank.gc.ca/trouverunemploi/candidats-etrangers?wbdisable=true",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Utiliser le filtre « Canadiens et candidats internationaux » et ne postuler qu'aux annonces indiquant que les candidats internationaux peuvent postuler. Le site interdit les robots, crawlers et extractions automatisées ; aucun scraping n'est activé."
+    },
+    {
+      "id": "eures_jobs",
+      "title": "EURES — offres d'emploi en Europe",
+      "region": "Union européenne / EEE",
+      "url": "https://europa.eu/eures/portal/jv-se/home?lang=en&pageCode=find_a_job",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Portail officiel d'offres d'emploi. L'accès automatisé aux offres est réservé aux organismes partenaires EURES ; aucune extraction ni republication automatique n'est activée. Les règles de permis de travail des pays restent applicables aux candidats non-UE."
+    },
+    {
+      "id": "france_travail_jobs",
+      "title": "France Travail — recherche d'offres",
+      "region": "France",
+      "url": "https://candidat.francetravail.fr/offres/recherche",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Recherche directe sur le portail. L'API des offres est actuellement à accès restreint et suspendue à la distribution publique ; aucune collecte API non autorisée n'est activée. Vérifier l'autorisation de travail et l'éligibilité depuis le Sénégal."
+    },
+    {
+      "id": "italy_decreto_flussi",
+      "title": "Ministero dell'Interno — Decreto Flussi 2027",
+      "region": "Italie",
+      "url": "https://www.interno.gov.it/it/notizie/decreto-flussi-2027-dal-23-ottobre-precompilazione-domande",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Consulter les quotas, les dates et les circulaires officielles. La demande de nulla osta via le portail ALI est normalement déposée par l'employeur ou son représentant habilité ; cette page n'est pas une offre d'emploi et ne garantit pas une place."
+    },
+    {
+      "id": "uk_find_a_job",
+      "title": "GOV.UK — Find a job",
+      "region": "Royaume-Uni",
+      "url": "https://www.gov.uk/find-a-job",
+      "mode": "CONSULTATION_MANUELLE",
+      "active": true,
+      "note": "Portail officiel de recherche d'emploi pour l'Angleterre, l'Écosse et le pays de Galles. Les annonces ne sont pas présumées ouvertes aux candidats résidant au Sénégal ; vérifier séparément le droit au travail et le parrainage."
+    }
+  ],
+  "scheduler": {
+    "provider": "GitHub Actions",
+    "cron_utc": "17,47 * * * *",
+    "interval_minutes": 30,
+    "mode": "scheduled/best-effort",
+    "manual_dispatch": true
+  },
   "execution": "GitHub Actions scheduled/best-effort"
 }

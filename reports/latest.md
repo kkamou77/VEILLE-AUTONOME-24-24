@@ -1,6 +1,6 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T21:57:35.144607+00:00**
+- Dernière collecte : **2026-12-06T22:06:43.261423+00:00**
 - Résultats conservés : **25**
 - Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
@@ -24,6 +24,41 @@
 - IRCC — Immigration, Réfugiés et Citoyenneté Canada : **OK** — 7 résultat(s)
 - Home Office — Gouvernement du Royaume-Uni : **OK** — 3 résultat(s)
 - Service Public — Administration française : **OK_SANS_RESULTAT** — 0 résultat(s)
+
+## Portails officiels à consulter directement
+
+> Ces portails sont des accès de consultation, pas des flux de collecte. Ils sont listés ici parce que leurs conditions d’utilisation, leurs accès API ou les droits d’extraction ne permettent pas une collecte automatisée ouverte.
+
+### Job Bank Canada — candidats étrangers
+- Zone : Canada
+- Mode : **CONSULTATION_MANUELLE**
+- Accès : https://www.jobbank.gc.ca/trouverunemploi/candidats-etrangers?wbdisable=true
+- À savoir : Utiliser le filtre « Canadiens et candidats internationaux » et ne postuler qu'aux annonces indiquant que les candidats internationaux peuvent postuler. Le site interdit les robots, crawlers et extractions automatisées ; aucun scraping n'est activé.
+
+### EURES — offres d'emploi en Europe
+- Zone : Union européenne / EEE
+- Mode : **CONSULTATION_MANUELLE**
+- Accès : https://europa.eu/eures/portal/jv-se/home?lang=en&pageCode=find_a_job
+- À savoir : Portail officiel d'offres d'emploi. L'accès automatisé aux offres est réservé aux organismes partenaires EURES ; aucune extraction ni republication automatique n'est activée. Les règles de permis de travail des pays restent applicables aux candidats non-UE.
+
+### France Travail — recherche d'offres
+- Zone : France
+- Mode : **CONSULTATION_MANUELLE**
+- Accès : https://candidat.francetravail.fr/offres/recherche
+- À savoir : Recherche directe sur le portail. L'API des offres est actuellement à accès restreint et suspendue à la distribution publique ; aucune collecte API non autorisée n'est activée. Vérifier l'autorisation de travail et l'éligibilité depuis le Sénégal.
+
+### Ministero dell'Interno — Decreto Flussi 2027
+- Zone : Italie
+- Mode : **CONSULTATION_MANUELLE**
+- Accès : https://www.interno.gov.it/it/notizie/decreto-flussi-2027-dal-23-ottobre-precompilazione-domande
+- À savoir : Consulter les quotas, les dates et les circulaires officielles. La demande de nulla osta via le portail ALI est normalement déposée par l'employeur ou son représentant habilité ; cette page n'est pas une offre d'emploi et ne garantit pas une place.
+
+### GOV.UK — Find a job
+- Zone : Royaume-Uni
+- Mode : **CONSULTATION_MANUELLE**
+- Accès : https://www.gov.uk/find-a-job
+- À savoir : Portail officiel de recherche d'emploi pour l'Angleterre, l'Écosse et le pays de Galles. Les annonces ne sont pas présumées ouvertes aux candidats résidant au Sénégal ; vérifier séparément le droit au travail et le parrainage.
+
 
 ## Dernières pistes récentes
 

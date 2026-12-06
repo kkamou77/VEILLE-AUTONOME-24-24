@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T23:02:32.280112+00:00**
-- Résultats conservés : **440**
-- Nouveaux résultats détectés : **5**
+- Dernière collecte : **2026-12-06T23:03:44.328231+00:00**
+- Résultats conservés : **441**
+- Nouveaux résultats détectés : **1**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -31,7 +31,7 @@
 - Google Actualités [de-DE] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Usines, logistique et services : **OK** — 5 résultat(s)
-- Google Actualités [it-IT] — Usines, logistique et services : **OK** — 22 résultat(s)
+- Google Actualités [it-IT] — Usines, logistique et services : **OK** — 19 résultat(s)
 - Google Actualités [es-ES] — Usines, logistique et services : **OK** — 19 résultat(s)
 - Google Actualités [pt-PT] — Usines, logistique et services : **OK** — 30 résultat(s)
 - Google Actualités [de-DE] — Usines, logistique et services : **OK** — 1 résultat(s)
@@ -42,7 +42,7 @@
 - Google Actualités [pt-PT] — Formations, études et bourses : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Formations, études et bourses : **OK** — 2 résultat(s)
 - Google Actualités [fr-SN] — Financements et appels à projets : **OK** — 4 résultat(s)
-- Google Actualités [en-US] — Financements et appels à projets : **OK** — 30 résultat(s)
+- Google Actualités [en-US] — Financements et appels à projets : **OK** — 29 résultat(s)
 - Google Actualités [it-IT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [es-ES] — Financements et appels à projets : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 29 résultat(s)
@@ -231,7 +231,7 @@
 - Éditeur : Global South Opportunities
 - Source : agrégateur de presse
 - Date : 2026-12-05T03:03:29+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMid0FVX3lxTE1BSUp4RzRsZmVVd01TS3hHSXdvT1pKUUJFT3BfclRaSFd6eGlFakhHRWN3bk9rVmFrSjM1bENKdllQUGVaTE1XODNabXQ1S18xSldkZkpOVk1WQXF1ZUZ2NXViaEdLSDhVd3NGLS14eXE2cTJwUlFn?oc=5
 
 ### 1ª Retificação - Auxiliar de Guarda-Vidas Temporário – Processo Seletivo Prazo Determinado – Abertura: Edital 002/25 - Prefeitura de Ubatuba

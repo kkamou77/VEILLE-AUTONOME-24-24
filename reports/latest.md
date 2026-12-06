@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T23:03:44.328231+00:00**
+- Dernière collecte : **2026-12-06T23:05:40.419843+00:00**
 - Résultats conservés : **441**
-- Nouveaux résultats détectés : **1**
+- Nouveaux résultats détectés : **0**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.

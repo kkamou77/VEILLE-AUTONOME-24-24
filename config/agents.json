@@ -86,6 +86,13 @@
       "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=home-office",
       "active": true,
       "max_items": 30
+    },
+    {
+      "publisher": "Service Public — Administration française",
+      "agent": "immigration_visas",
+      "url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss",
+      "active": true,
+      "max_items": 30
     }
   ]
 }

@@ -8,6 +8,7 @@ import html
 import json
 import os
 import re
+import signal
 import smtplib
 import sys
 import time
@@ -705,7 +706,7 @@ def write_worker_status(**values) -> None:
     current.update(values)
     current["updated_at"] = datetime.now(timezone.utc).isoformat()
     temporary = WORKER_STATUS_PATH.with_suffix(".tmp")
-    temporary.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    temporary.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(WORKER_STATUS_PATH)
 
 

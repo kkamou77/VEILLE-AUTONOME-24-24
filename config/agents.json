@@ -72,6 +72,13 @@
       "url": "https://ec.europa.eu/newsroom/ela/feed?item_type_id=2109&lang=en&orderby=item_date",
       "active": true,
       "max_items": 30
+    },
+    {
+      "publisher": "IRCC — Immigration, Réfugiés et Citoyenneté Canada",
+      "agent": "immigration_visas",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Immigration,%20Refugees%20and%20Citizenship%20Canada",
+      "active": true,
+      "max_items": 30
     }
   ]
 }

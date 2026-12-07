@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-06T23:07:10.912464+00:00**
-- Résultats conservés : **441**
-- Nouveaux résultats détectés : **0**
+- Dernière collecte : **2026-12-07T02:53:55.464503+00:00**
+- Résultats conservés : **448**
+- Nouveaux résultats détectés : **7**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -13,20 +13,20 @@
 
 - Google Actualités [fr-SN] — Immigration et visas : **OK** — 7 résultat(s)
 - Google Actualités [en-US] — Immigration et visas : **OK** — 30 résultat(s)
-- Google Actualités [it-IT] — Immigration et visas : **OK** — 20 résultat(s)
+- Google Actualités [it-IT] — Immigration et visas : **OK** — 21 résultat(s)
 - Google Actualités [es-ES] — Immigration et visas : **OK** — 30 résultat(s)
 - Google Actualités [pt-PT] — Immigration et visas : **OK** — 5 résultat(s)
 - Google Actualités [de-DE] — Immigration et visas : **OK** — 8 résultat(s)
 - Google Actualités [fr-SN] — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Emploi et recrutement international : **OK** — 19 résultat(s)
-- Google Actualités [it-IT] — Emploi et recrutement international : **OK** — 10 résultat(s)
+- Google Actualités [it-IT] — Emploi et recrutement international : **OK** — 11 résultat(s)
 - Google Actualités [es-ES] — Emploi et recrutement international : **OK** — 16 résultat(s)
 - Google Actualités [pt-PT] — Emploi et recrutement international : **OK** — 1 résultat(s)
 - Google Actualités [de-DE] — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Agriculture et travail saisonnier : **OK** — 4 résultat(s)
 - Google Actualités [it-IT] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
-- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 1 résultat(s)
+- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
 - Google Actualités [pt-PT] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
@@ -36,9 +36,9 @@
 - Google Actualités [pt-PT] — Usines, logistique et services : **OK** — 30 résultat(s)
 - Google Actualités [de-DE] — Usines, logistique et services : **OK** — 1 résultat(s)
 - Google Actualités [fr-SN] — Formations, études et bourses : **OK** — 4 résultat(s)
-- Google Actualités [en-US] — Formations, études et bourses : **OK** — 16 résultat(s)
+- Google Actualités [en-US] — Formations, études et bourses : **OK** — 15 résultat(s)
 - Google Actualités [it-IT] — Formations, études et bourses : **OK** — 19 résultat(s)
-- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 16 résultat(s)
+- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 17 résultat(s)
 - Google Actualités [pt-PT] — Formations, études et bourses : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Formations, études et bourses : **OK** — 2 résultat(s)
 - Google Actualités [fr-SN] — Financements et appels à projets : **OK** — 4 résultat(s)
@@ -46,7 +46,7 @@
 - Google Actualités [it-IT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [es-ES] — Financements et appels à projets : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 29 résultat(s)
-- Google Actualités [de-DE] — Financements et appels à projets : **OK** — 8 résultat(s)
+- Google Actualités [de-DE] — Financements et appels à projets : **OK** — 7 résultat(s)
 - Google Actualités [fr-SN] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [it-IT] — Programmes publics et annonces officielles : **OK** — 1 résultat(s)
@@ -185,6 +185,14 @@
 - Date : 2026-12-05T15:34:14+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUkzb1o0SU10eE9CeHJFejZya3NhaTV0NW4wbDRUaWFzaGk5YThnbDlqd2VoYWNiUThNWG5XTkdPWW1zQl9HUU4weUd2WGt3TS1SQ2Y5alJPVmhOUl9SWGNOdjV2bC1GSENlRUVVS1A2cS1zcnZLdlBSTHpPVU5QbURXTW00YnU1M28tUg?oc=5
+
+### Ceilândia terá reforço de trabalhadores em ressocialização na limpeza após as fortes chuvas - Agência Brasília - BOMBA BOMBA
+- Domaine : Usines, logistique et services
+- Éditeur : BOMBA BOMBA
+- Source : agrégateur de presse
+- Date : 2026-12-05T15:25:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3p4RDJDdjVHTnhSUWZONlpYeTJLcDctay1NS1k2cFY4QnhwcF8yWEtrenZaeENETVo0dkhqOHRHRFV4TWhpMEVOR1pHZ2kxQTJxeGd2ckpoNVF6NW9fWndnaGpDay1jZl9QOUN4aEZKOGpiRWJaUFc0Wl9ab3BUNzg2Q254bmhQekJ5V0VwZjl1ekJCTTV6OXI4TEp5RzdFRXJRTGF1RjY2STRZWTNEWlhZbnVhMkVBZkRVRmJwb3ZwRlFkM1BEWlNPWXlsUnlW?oc=5
 
 ### Perdre son emploi au Luxembourg : les Marocains pourront conserver leur titre de séjour jusqu'à six mois - Bladi.net
 - Domaine : Immigration et visas
@@ -353,6 +361,14 @@
 - Date : 2026-12-03T14:41:40+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi4gFBVV95cUxPckpPaEVlQXE2d0RudzFmTUtBYzZIMHlVOHlsTEhFZUxKbk9uaXUxSjBlSnlZUE1Gc01SbkpjVVY4SFBNeXFWaV9QQmJFUWNIX3ZQMjM1R1VTNWNXeU5feWNNejZTVGpYWHlXSHBWYWNpRWJjaHBDSUd5d0VKeWpDU0x1dHlyNGZrQmdvWG1sSGZRSFNzS1dvNnlRMEFJdWthREs2OXhQR0ladC0wU05NV0RQbnYtU3VTNGMtcm1QRHh4UzlzSXNUcjJ2TVNUWlFVWGk2RXRaYXRtMEpUWFg0WllR?oc=5
+
+### 477 posti di lavoro disponibili per persone con disabilità. - Vietnam.vn
+- Domaine : Emploi et recrutement international
+- Éditeur : Vietnam.vn
+- Source : agrégateur de presse
+- Date : 2026-12-03T13:58:30+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMikwFBVV95cUxPUk9jMzhHNDFQdURIelNBdFNEY2llUmZaS3ozWC1ka0pSc0tMZ1g1XzFabmkxekxIRWprLUVpRjA0ejdHVzliTG95QnAwZ1NqUGJ3MXlhVTcwR2htLTNMTGpUbkJoenl2bG1JdnB5NHRfSzRQeXJGWG13LXFQd2MzZlFjb2hISlhXSXlyVlJXTWFaMXM?oc=5
 
 ### SITA reclama más trabajadores y recuperar las brigadas de limpieza de Servilimpce - Ceuta Televisión
 - Domaine : Usines, logistique et services
@@ -889,22 +905,6 @@
 - Date : 2026-11-24T08:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTBzV2E2VVVvSWVPcHlyRDhVS1RyREhSTkVGaVExYUdLM1hzU3BkT1pGQ05ENG0tdkRFYy1TUDlSTDM1aDIwNWlYLTN4aHUzWDBUdFlvQ0VmZ2JicTk5RllUTmRMX2ZGblQ2amNYQTBJTTZHeUFCdUl2TVpqcHFyaENXMkRqa0p3STlWaXlRWkI3ZzU3azBFeXlLeEtNQnAwRnpBVEExNjV2al8wQVE?oc=5
-
-### EURES Italy for Employers’ day 2026 – “Where quality jobs meet opportunities” - Agenzia regionale per il lavoro
-- Domaine : Emploi et recrutement international
-- Éditeur : Agenzia regionale per il lavoro
-- Source : agrégateur de presse
-- Date : 2026-11-24T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUluNjZPREc1eU5LZ0FyamVReGVRUEZITlhCSEZXeTE3X1M3YjctLWRJZ0xvVHNFOEhUZHViTnN2Nzc2LUlPclk1V2daNjlFLUNsVlluaGg2bng5a3pzeVRZR0toZG9kYjdsd1hLX3djTmsteHppSFBubVd0Tm9xUEJCMmVKc3c?oc=5
-
-### Cierre de un centro de logística y distribución de productos químicos después de casi 40 años: 12 trabajadores podrían quedarse sin empleo - El Cronista
-- Domaine : Usines, logistique et services
-- Éditeur : El Cronista
-- Source : agrégateur de presse
-- Date : 2026-11-24T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMilwJBVV95cUxOWEM0WEg3OFFIRzRteUh4Q1Etd2YwZ2NDdTkxemY1ZVpBUVFuNzVmTHgweGhuSXhLV2ppUGpkaTFQazBLVU9vVUQ1OWNIb0hBQXVXbXhKNnZwdmE5ZmgtMVFNLTVncXBSRkc1bjQ5dWZNRU9JUmRONjMtRVU0eFpZUzgyS0tEWkhKQy1mSk9sRFQ1cXc3YWNxczlXTm9BQ2RSMW5mWWlHN0hrandWYy12RkJuazViVER1WjUzQlZkSFR4dEJ4a0lPVTlHaDFQUl9tRmZMUUNaTnVIMkE3cUlvcnp6TmVnUHZwN2ZpNUN0aWxCQnh4R2tNNHZrSGdVVTMyT0hQOVpxV1hCNDdVY3U3ZWFFaEJndm_SAbICQVVfeXFMT0pidEdmcVlnWDZiQ2Zqb3kyWlhZLV9pUHlyT1ZVTlFLVS1NN1lUQ3NpX0drU1Fkd19ROVVhUzFuNlFrbi1EcnRxSmRoZE0tZUhpZEdISW9XN1pvQkdPMDBqMy1MVjU0NTNhWGsyOTRQcmR4M0tOMGQwc1ZuOFpzTUxvb3BOV2pUTFJuSDh1MjdjRElMdE40TEdJeUtVRDVYSlptblZ5V3h1RkJaZ0N5TUJQU2wybG1fcXlKWG1tZnZtYXJHS1JSZER4MzEwVnhmQ0NvVEoyVm9WeVhuamd4SmtCcTUxV1plRHpwazBZbnlaMmdDYWdRY05MZWYxWFpqVXcxTnpkSDZXZWVMdmlJS1NwZFpoQWNvSEQ3Z3hMekVfRDhQaVhwaHFBRVVHZzdOQXV3?oc=5
 
 ## Erreurs de collecte
 

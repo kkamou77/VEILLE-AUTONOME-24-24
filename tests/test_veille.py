@@ -299,3 +299,39 @@ class PublicATSConnectorTests(unittest.TestCase):
         }]
         self.assertEqual(_normalise_ats_jobs(jobs, board, agent, 90, "greenhouse"), [])
 
+
+
+class ReliabilityRegressionTests(unittest.TestCase):
+    @patch("src.veille.time.sleep")
+    @patch("src.veille.requests.get")
+    def test_request_with_retry_retries_network_exception(self, mock_get, mock_sleep):
+        import requests
+        success = Mock(status_code=200, headers={})
+        mock_get.side_effect = [requests.Timeout("timeout"), success]
+        result = request_with_retry("https://example.gov/feed")
+        self.assertIs(result, success)
+        self.assertEqual(mock_get.call_count, 2)
+        mock_sleep.assert_called_once_with(3.0)
+
+    @patch("src.veille.HISTORY_PATH")
+    def test_corrupt_history_is_not_silently_replaced_with_empty_history(self, mock_path):
+        from src.veille import load_history
+        mock_path.exists.return_value = True
+        mock_path.read_text.side_effect = __import__("json").JSONDecodeError("bad json", "{", 1)
+        with self.assertRaises(RuntimeError):
+            load_history()
+
+    @patch("src.veille.request_with_retry")
+    def test_lever_tries_eu_endpoint_after_global_404(self, mock_request):
+        import requests
+        from src.veille import collect_lever_board
+        response = Mock()
+        response.json.return_value = []
+        error_response = Mock(status_code=404)
+        error = requests.HTTPError("not found", response=error_response)
+        mock_request.side_effect = [error, response]
+        board = {"token": "example", "company": "Example", "region": "Europe"}
+        agent = {"id": "industrie_services", "name": "Industrie"}
+        self.assertEqual(collect_lever_board(board, agent, 90), [])
+        self.assertIn("api.lever.co", mock_request.call_args_list[0].args[0])
+        self.assertIn("api.eu.lever.co", mock_request.call_args_list[1].args[0])

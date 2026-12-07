@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-07T02:53:55.464503+00:00**
-- Résultats conservés : **448**
-- Nouveaux résultats détectés : **7**
+- Dernière collecte : **2026-12-07T08:08:41.297447+00:00**
+- Résultats conservés : **463**
+- Nouveaux résultats détectés : **16**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -16,7 +16,7 @@
 - Google Actualités [it-IT] — Immigration et visas : **OK** — 21 résultat(s)
 - Google Actualités [es-ES] — Immigration et visas : **OK** — 30 résultat(s)
 - Google Actualités [pt-PT] — Immigration et visas : **OK** — 5 résultat(s)
-- Google Actualités [de-DE] — Immigration et visas : **OK** — 8 résultat(s)
+- Google Actualités [de-DE] — Immigration et visas : **OK** — 9 résultat(s)
 - Google Actualités [fr-SN] — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Emploi et recrutement international : **OK** — 19 résultat(s)
 - Google Actualités [it-IT] — Emploi et recrutement international : **OK** — 11 résultat(s)
@@ -24,28 +24,28 @@
 - Google Actualités [pt-PT] — Emploi et recrutement international : **OK** — 1 résultat(s)
 - Google Actualités [de-DE] — Emploi et recrutement international : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités [en-US] — Agriculture et travail saisonnier : **OK** — 4 résultat(s)
+- Google Actualités [en-US] — Agriculture et travail saisonnier : **OK** — 5 résultat(s)
 - Google Actualités [it-IT] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
-- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 2 résultat(s)
+- Google Actualités [es-ES] — Agriculture et travail saisonnier : **OK** — 1 résultat(s)
 - Google Actualités [pt-PT] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Agriculture et travail saisonnier : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [fr-SN] — Usines, logistique et services : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Usines, logistique et services : **OK** — 5 résultat(s)
 - Google Actualités [it-IT] — Usines, logistique et services : **OK** — 19 résultat(s)
-- Google Actualités [es-ES] — Usines, logistique et services : **OK** — 19 résultat(s)
+- Google Actualités [es-ES] — Usines, logistique et services : **OK** — 21 résultat(s)
 - Google Actualités [pt-PT] — Usines, logistique et services : **OK** — 30 résultat(s)
 - Google Actualités [de-DE] — Usines, logistique et services : **OK** — 1 résultat(s)
-- Google Actualités [fr-SN] — Formations, études et bourses : **OK** — 4 résultat(s)
-- Google Actualités [en-US] — Formations, études et bourses : **OK** — 15 résultat(s)
-- Google Actualités [it-IT] — Formations, études et bourses : **OK** — 19 résultat(s)
-- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 17 résultat(s)
+- Google Actualités [fr-SN] — Formations, études et bourses : **OK** — 6 résultat(s)
+- Google Actualités [en-US] — Formations, études et bourses : **OK** — 18 résultat(s)
+- Google Actualités [it-IT] — Formations, études et bourses : **OK** — 20 résultat(s)
+- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 16 résultat(s)
 - Google Actualités [pt-PT] — Formations, études et bourses : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Formations, études et bourses : **OK** — 2 résultat(s)
 - Google Actualités [fr-SN] — Financements et appels à projets : **OK** — 4 résultat(s)
-- Google Actualités [en-US] — Financements et appels à projets : **OK** — 29 résultat(s)
+- Google Actualités [en-US] — Financements et appels à projets : **OK** — 27 résultat(s)
 - Google Actualités [it-IT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [es-ES] — Financements et appels à projets : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 29 résultat(s)
+- Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 28 résultat(s)
 - Google Actualités [de-DE] — Financements et appels à projets : **OK** — 7 résultat(s)
 - Google Actualités [fr-SN] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
@@ -105,6 +105,54 @@
 
 
 ## Dernières pistes récentes
+
+### Luxembourg introduces new work permit rules, cutting processing time to 90 days - The Economic Times
+- Domaine : Immigration et visas
+- Éditeur : The Economic Times
+- Source : agrégateur de presse
+- Date : 2026-12-07T07:19:58+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVmpwdGdCOC1YbDM3T2luRWhIQXRZLXhMblRwVFBNOE5ycGhtR2ZWNjNGTU9SWmF3dmNfM1JvN0U4amRBVDh4b0V5Vk0yM3NCSVFWS1dkX0FIdGV0SzViRUhvd2VKQWxQUXQ4S1liVFdZMnkwbWswY3VqNjk2d0VtNWFHN0lJMzllM3loRXVnWUpweFVpb0hweWtFY3FlQjV4S2Y1TDRZejIyNWJOT0JPTVlPaDdwUzFHVlpVVi1DVmc2NldwOS1aZXh0RV9ZRkFfMmRqZGlCcHXSAd4BQVVfeXFMUFhKZ1g2TGJ0WDEtcVB2OFZPNDhnbzY3UktSUXpjN0dIRUpFQ05OOWhETnZUT0s3cmE4X2JvTkVEV2xTSF9ObWFKaWVHdGpCdlhNWVBlb0JaM3I0SGlQOC1kdzB4emdlS3hjZjZCdjhnaW1WbUE0MTNNZUVWR1BVQVNBZlhPWW96Vlllb1RKYjVSSW8tNUQ1TmhlbEN4YzI5dEdtUUpHR0pyWmcydFZ1QzBFUG9aaUVEU0hVTS1QQWVlZHFFang0Szc2MnR1ckNYQlJVXzhIcHdsRjBtYTBn?oc=5
+
+### Study Abroad Scholarships 2027: Key UK Funding Opportunities for Students - SMEStreet
+- Domaine : Formations, études et bourses
+- Éditeur : SMEStreet
+- Source : agrégateur de presse
+- Date : 2026-12-07T06:32:36+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGt0M252OTg4Ti1IZkhGYzd3bTY2anl6Ym0wSkVRR2VNdm5vYnJ4Y1hRS1hZcDhBXzVSMmpWWmVCRHVWY0twamVqSzRrTVJwcklzeDhHRldnd3RGQXB3d251QWF6a01LYi01UVpxLXVIRVcwZGd1d3Z1eTNKLW51QXNkbjlBTWpYRUhBWDRFVU5SOEZxMEhpadIBmAFBVV95cUxNRGt0M252OTg4Ti1IZkhGYzd3bTY2anl6Ym0wSkVRR2VNdm5vYnJ4Y1hRS1hZcDhBXzVSMmpWWmVCRHVWY0twamVqSzRrTVJwcklzeDhHRldnd3RGQXB3d251QWF6a01LYi01UVpxLXVIRVcwZGd1d3Z1eTNKLW51QXNkbjlBTWpYRUhBWDRFVU5SOEZxMEhpaQ?oc=5
+
+### Decreto Flussi 2027: oggi, 7 dicembre, ultimo giorno per precompilare le domande - Stranieri in Italia
+- Domaine : Immigration et visas
+- Éditeur : Stranieri in Italia
+- Source : agrégateur de presse
+- Date : 2026-12-07T05:47:04+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMivgFBVV95cUxNT1M4dU5lSWp2b2s4Rkt4dXBZQVVTUWNSZkxrWG05Tjc1SExOd1lCSmN1MzVaTS1DTnNSQUJoUlFDeWdXdlVmQmZGanJtSno1QThST0FPWUw3UVc1TGp6RFRxeDZOM3h1LS1yOUZIY1JHU05mbkk3aUdhVnBxajhpYzRuQW10M1dpVGZOLVZYZzA4VlFKUzNRWTUtZXl4aEJQM3I2MWRvYm5BWWc5RlVRUlZmOTA2enYxMWlZNTZ3?oc=5
+
+### Estados Unidos está auditando el programa de visas H-1B y el programa PERM para prevenir el fraude. - Vietnam.vn
+- Domaine : Immigration et visas
+- Éditeur : Vietnam.vn
+- Source : agrégateur de presse
+- Date : 2026-12-07T05:41:23+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1hGaTltTWVNazl2aHRlSzZ1bUw2THZ6OGlDWFlHQkxDM2dKRm8tQm1jbjZzUmJGbk83OG5rUHVtRGFRZ3BINmZYVTFrRlI1NmpwMWEwTDBSUnlnMGRvVGJTVFNwSjMxeFBGS0owNnBrR2VXdl9xX1F4TlQ0amx6WXRRMUd2QUNQQm9vSlBzTTdMTlBBWEtSVA?oc=5
+
+### Die USA prüfen das H-1B-Visaprogramm und das PERM-Verfahren, um Betrug vorzubeugen. - Vietnam.vn
+- Domaine : Immigration et visas
+- Éditeur : Vietnam.vn
+- Source : agrégateur de presse
+- Date : 2026-12-07T04:13:41+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxNNnBLNTJDM1kwUjR2NzNRUHVBOTBFX2FXMXIxMGJCVUNobnJWWnJZMk1OV2RHdWYtcVVfSFRncDNobWFPNUlBaHdJVEFsU25jN2RoN3Y0Y1RFSE9SMzhINVFWNkJ0NlZ5LVRBR01rWU1RcktOT3Nyd09tUGFrcnJHYmVlLTdBWWFlZnZ1VVVfX2ttVDNUbmlpOA?oc=5
+
+### Dopo oltre 50 candidature, uno studente di Can Tho ha realizzato il suo sogno di conseguire un dottorato di ricerca, ottenendo una borsa di studio dall'Unione Europea. - Vietnam.vn
+- Domaine : Formations, études et bourses
+- Éditeur : Vietnam.vn
+- Source : agrégateur de presse
+- Date : 2026-12-07T00:16:42+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVhfNlBITGFRZHBGbnJiU25PeldhNmFyd1RyRU9faVA3bTEzOFJ6SnF5bkx0NzMxak8wTllKanFhbEQwLVFyVEs1Y0ZMRlBfd0Jyd2NXUUs3LVlvYk44M1JrMHJYMGp0U3ZGOUVJRXcyUEh5aURDYlNvaWpJNEJhenMyS3YyZlphM1FOZFkzdGFsX2drVkZwNXZiczJGOER1a3JFM0U3YktveTRGZHFMOHVGZzhiWFNNWmc?oc=5
 
 ### Bando energia in Friuli-Venezia Giulia: scadenza il 29 dicembre e nuova misura per chi ha già investito - Diario FVG
 - Domaine : Financements et appels à projets
@@ -191,7 +239,7 @@
 - Éditeur : BOMBA BOMBA
 - Source : agrégateur de presse
 - Date : 2026-12-05T15:25:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3p4RDJDdjVHTnhSUWZONlpYeTJLcDctay1NS1k2cFY4QnhwcF8yWEtrenZaeENETVo0dkhqOHRHRFV4TWhpMEVOR1pHZ2kxQTJxeGd2ckpoNVF6NW9fWndnaGpDay1jZl9QOUN4aEZKOGpiRWJaUFc0Wl9ab3BUNzg2Q254bmhQekJ5V0VwZjl1ekJCTTV6OXI4TEp5RzdFRXJRTGF1RjY2STRZWTNEWlhZbnVhMkVBZkRVRmJwb3ZwRlFkM1BEWlNPWXlsUnlW?oc=5
 
 ### Perdre son emploi au Luxembourg : les Marocains pourront conserver leur titre de séjour jusqu'à six mois - Bladi.net
@@ -233,6 +281,14 @@
 - Date : 2026-12-05T08:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVdhSnNOS1k3amY3TnRpcVkzSENPMklTNEc5dEdXNktubXVsNFdrYklDNFF4WVJUb1ZRNHpIallaS0NBOU1YR3NnNGFISjFIblU1SU9UbC1WeW5rallyODY4aEZoSW5GeGRzMjlrZ0NmOFdlMnpjX3ZRbE14OW1xbjA4V1NFMDdISVhUYmE2WU1FMGZ6bk5aMTNfeURuYWZmU0toZWZycE9MMWVvUzkzUjBLQjRJdDRubW5DX2YyNDJwMS04TnkxWGRDSExRLWtlb2ltWjhZdnh3a3VsTjNmQ2JDT1ppdi1PUW12Y2VsWQ?oc=5
+
+### Ouverture de possibilités d'apprentissage international pour les étudiants en foresterie - Université nationale de foresterie du Vietnam - Vietnam.vn
+- Domaine : Formations, études et bourses
+- Éditeur : Vietnam.vn
+- Source : agrégateur de presse
+- Date : 2026-12-05T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2hGUUkwbmJISkwzaFVyMVVTbXNpSTVnRTUwSUxUU2VBRm1aN1U0OTJZbEVVS1VGRlRSWGxaSHNHdWI2X0JqbkduQ05lSEowQnBscDRrcU5CbWtEb3JjSjAwZkU0RnhzVHZSdkpLRDRZeFlCQTlYZ0YwYl82ODNsZUJLNlZSdVpLMkF4aHVURDFucDB1dmNYdi1mYXhuQlJ1UUFOQg?oc=5
 
 ### Erasmus+ 2027 Opportunities for Zimbabwe and Sub-Saharan Africa: New Funding Calls for Organisations and Institutions - Global South Opportunities
 - Domaine : Financements et appels à projets
@@ -346,6 +402,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMirwFBVV95cUxQa0hhZHE1ajQyQ0I2RjJPWDlrbmVlemJHOHd0ZmRrREdsVFRoa1lMTDJIT1hhUE5wT1lySnVRbV96NUtuMHM2anY3TERjTmw2X0FLNzRwSm9LVHh3bGJ5WFcxWE1jSVhQRXo1S0w0ME9aTGlOOERSQXRIaDN1ZUJHVmoybWhKOFJOcV9GcmNHbFRCQTcyaTBPX0ZuZmRxTmhMZ01UdmJadi0zVGlIUlA0?oc=5
 
+### Projeto amplia prazo mínimo entre edital e primeira prova de concurso público no DF - Câmara Legislativa do Distrito Federal - CLDF
+- Domaine : Financements et appels à projets
+- Éditeur : Câmara Legislativa do Distrito Federal - CLDF
+- Source : agrégateur de presse
+- Date : 2026-12-03T18:23:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEZJRzNLWGRicnhtakF2ejAwc0YtX3EzaUlwSGpwaGVGaFRvaUp3c0lQQThxMDNUU1EzaDFwc3Bfck02WHFncjRFQTNpUS13VDFPcFVnYV9Hc2Z6UGVHUUl3Ty1JWmlBNWF6QVR2UXdUTzZqZXN4N1lXWmtKMnFKTGlrWUpjclV4cDZTdS1UQUVuZnpocGNNa2lCek83UDUta3o2ZkxRdnVONUdQekdB?oc=5
+
 ### Fim da escala 6×1 preocupa empresas de limpeza urbana - Diário da Manhã
 - Domaine : Usines, logistique et services
 - Éditeur : Diário da Manhã
@@ -367,7 +431,7 @@
 - Éditeur : Vietnam.vn
 - Source : agrégateur de presse
 - Date : 2026-12-03T13:58:30+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMikwFBVV95cUxPUk9jMzhHNDFQdURIelNBdFNEY2llUmZaS3ozWC1ka0pSc0tMZ1g1XzFabmkxekxIRWprLUVpRjA0ejdHVzliTG95QnAwZ1NqUGJ3MXlhVTcwR2htLTNMTGpUbkJoenl2bG1JdnB5NHRfSzRQeXJGWG13LXFQd2MzZlFjb2hISlhXSXlyVlJXTWFaMXM?oc=5
 
 ### SITA reclama más trabajadores y recuperar las brigadas de limpieza de Servilimpce - Ceuta Televisión
@@ -515,7 +579,7 @@
 - Lien : https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHVsRWhIZE9HeDRULXJuaGZUMnZ2bTFva0FrdjVza1ZMc21wcno1VzBRSE4zVHA1NlM1M21qSFVtc1lSWFVFdEpkTUI3WERBU3NNM2plUWVXN1BadnBUekd0OWlNYlRDY19Ja0FYWHdVUWVhaUxCV1RlSWpXWVpRQUhOYmlhWDdWcnZ1aG50Ym1FeTU2M3pfWkFIVXJ2bW5nMzV2MFppQm9DR3NnQ0hxMDlnOFdQZ9IBuwFBVV95cUxQd3cxV3JoNVhJRFpPWVM2VnFOcE1jT2ktNl9pVklVbDRQalhHdVZfaDJGOThqZldraEtNQ2RCR2xmR3FyRTY2MzFKaWVKX0hxYm4xVEYzbWstQnNzNjVBT1lSd0JPZEFxUHppVTBvOUhoMmxLRVpsZUpyOWZIUmJjNzRZVFZwV1Q5Y0tJcUx0U0lqXzczV21LOHM5VmpGTlhZNXlaVlpDcjBjNzE0TTJfTFlBeXVCbmJYQU9v?oc=5
 
 ### Lavoratori stranieri in Italia: una nuova guida per assumere nel rispetto delle regole e dei diritti - Stranieri in Italia
-- Domaine : Immigration et visas
+- Domaine : Emploi et recrutement international
 - Éditeur : Stranieri in Italia
 - Source : agrégateur de presse
 - Date : 2026-12-02T10:46:38+00:00
@@ -658,6 +722,14 @@
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMifkFVX3lxTE41TXJYdldabDc4alYyX3ZqYlpnOElhRmJkdEdoN1lsU0lpZml1RVMtSzhBazZzV2t6WlBHVFR3ZUZqNmxJMXNBTWlmeklMOThieGZzd1lOMzI3MXQwTmMySjBISWxnR0pNQWVtV1FQRm1PVDhKT2hWQ3JIVnVvZw?oc=5
 
+### Bourse ARES : conditions, pays éligibles et candidature pour étudier en Belgique - Mes Aides Financières
+- Domaine : Formations, études et bourses
+- Éditeur : Mes Aides Financières
+- Source : agrégateur de presse
+- Date : 2026-12-01T08:00:00+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVTY3Q3lpeWc4OG0zWDlqZWxfOXJuWE03dFNLSUFKcjZZSXVLMG14RXhtZ3pZWDAxNW92RDk5WEhZaXppOGYybTFacXo4aGdwSk41RnhFaXJ1YzdhN1pab3Nraw?oc=5
+
 ### Southwest Florida farms depend heavily on seasonal workers - Gulfshore Business
 - Domaine : Agriculture et travail saisonnier
 - Éditeur : Gulfshore Business
@@ -681,6 +753,14 @@
 - Date : 2026-11-30T13:00:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmhrUU9KRWxSa3FicmlPaUJBSjJGOUZjT1FVaWNsZnE5TEwzdVZRMmEybHFpU01uMS1hQW9RYkg3SFpWMXZCT1BucUI3TmFFYlQzT3NaZjNYTDNsR3JfWUdWWjZhTlYzSUZJUF9aZkM5YlBfX2dva2trMnJHQWk1Vmx3SlJoRExSMHk2MnM1aFQ1RWhDWk5TQ1FB?oc=5
+
+### La fruticultura chilena necesita más trabajadores y busca flexibilizar su contratación - AgroLatam
+- Domaine : Emploi et recrutement international
+- Éditeur : AgroLatam
+- Source : agrégateur de presse
+- Date : 2026-11-30T12:27:46+00:00
+- Statut : **À CONFIRMER** — nouvelle détection
+- Lien : https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ0ljUzFaR1RfUkZjOXpfRk1HdlZ4LWF0OXVmbDlDYUlEQUZrVDZyVDF6Y05sZmh0bURReXJ3d2pCZWstU0lJSnl0ZkcwRHpGWUNENFNXajJlNmZHTEpFZHhpOUFVNUUzSldZaG1iR3Eyc05JaGtzek9nZjZsNHo1TDhRMFlpajViX3VVN1pTdmNoUTIxVERkdDNfYzFnSFc1czN2SkZyYWRGd213X2VLdHNDRGRERWRPN2VkWWRTYmN2RDUtVS1Pb1BXR2ZrRjhwSW1r?oc=5
 
 ### Bando CRUI per 22 tirocini curriculari al Quirinale - scadenza domande 9/12/2026 - Informagiovani Parma
 - Domaine : Financements et appels à projets
@@ -825,86 +905,6 @@
 - Date : 2026-11-26T15:07:00+00:00
 - Statut : **À CONFIRMER**
 - Lien : https://www.gov.uk/government/news/how-the-government-has-gripped-the-migration-system-in-6-charts
-
-### Is that job offer really safe? How to spot a quality job before you sign
-- Domaine : Emploi et recrutement international
-- Éditeur : EURES — réseau européen des services de l'emploi
-- Source : institution officielle
-- Date : 2026-11-26T14:26:49+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://eures.europa.eu/job-offer-really-safe-how-spot-quality-job-you-sign-2026-11-09_en
-
-### Edital nº 66/2026/PROPPG - Seleção interna de candidaturas a bolsas no exterior (capacitação e professor visitante sênior) para 2027/2, CAPES-Global.edu - UFTM — Universidade Federal do Triângulo Mineiro
-- Domaine : Financements et appels à projets
-- Éditeur : UFTM — Universidade Federal do Triângulo Mineiro
-- Source : agrégateur de presse
-- Date : 2026-11-26T12:00:40+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CM0owQmRHRE9ySkhvSHpCcHItdDEtR1F0WFNoUVJSQ0p5cjBXbmdqZ0hrVUg3NmpuYThOTjlVeG13X2JVcFJlQU93?oc=5
-
-### Cambian las tarifas de la visa EB-5 para inversores extranjeros: cuándo aumentan y cuánto costarán - Infobae
-- Domaine : Immigration et visas
-- Éditeur : Infobae
-- Source : agrégateur de presse
-- Date : 2026-11-26T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT25EdUFOZG9VTHZwV3hObzRoSFlCajViNTlKZTFGQUI3Yi1CaFlLdnFhV1FXeEp6OFhPTHN5ekZsTjBDbzVoaFduY1A3cF9XUnFXczZjR1lPcEtEOG5HaFI0UkNHQmxhNDRidjBLVHlremNPd0IxTEpqX1BMYmlZV1B3NDk5dXFCbi1SbkgwWVgzbEprWXYzUnRBa2gtS2tqaU9lZW9PcmN5X20teGJmOU5tX21vZGp6czJlUjctazMwTGNXREdIVW4tWjNLMUUya1ZaLUFuSWVMRnBJM0U2U0tB0gH8AUFVX3lxTE14MVJkRW0tOVVIYXJmS3gyMkZuQ2pNRF9KckJ3dk9MaEpuam9rZWROM2JiNUdTbFRaWFpvZXlZZkhSRDhsaG1IX1hTLWU3NE83MWFuNVJpR2pVTVRtT0FHLUFpWkg4MGQ1RVZDT0pKU0l0WFlmVW5MQkNrTlVDREJfSlNQUUMtWGJxZ2R0MkVFR2ZLYXJWLTVSRnBMaXp0bEpKYWJWLXZidUtQUDdiTE5Id1V1clpXMWdjamFtamJnb0FCN01vVW9xM2E4MU9ndUFVQW9NTmFBdmNiZno2YllsdWVVWEZXYWhmRGExNURLY0ZFd0xTT1U5RmxkWA?oc=5
-
-### Call for Applications: WomenStrong International 2026 Grants for Women-Led Organisations (Up to $50,000 in Grants) - MSME Africa
-- Domaine : Financements et appels à projets
-- Éditeur : MSME Africa
-- Source : agrégateur de presse
-- Date : 2026-11-26T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRHAzUUJ5UmVHTWZjQS13VDNNWlJkQVBBRXFjbUwwWkRVSVJHNmJhdjE0cWVoajVBQ1Z1VFlqTkJUVHFvT0k1T1lwaFo4bzNCbUF5RHliWGdJY0FZVThNc29taHBqdklTMF9Kd0IzUDZNZEhpeW1OQ2hpWHlwbWtsYTM0am1KcFBWcU5oYkRmNkN2YTZBMVBJdTZHaUdKcGVhd0ZwRktWOEZscWJuaUdfWUhONXlmc01ZR1QyZjF1VDZNRlFBZkVIUmpqSjRIazFmd0tiR3VR?oc=5
-
-### Study abroad without heavy loans: Government scholarships in South Korea, Hungary and Italy, and where ea - The Times of India
-- Domaine : Formations, études et bourses
-- Éditeur : The Times of India
-- Source : agrégateur de presse
-- Date : 2026-11-25T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiuAJBVV95cUxNM3pkbmNYb21tSGpaNkVkQXA2UU1fXzlvV2ZmeTFfMnB1eVhjNVdhRWZXV1ZmcUVzVmhkRWVJMzA4ajBkeWhOLWRoRlppTmJ6Ykt3cEVLOFBBb1B6dEVTUHNyOFlkVTA2dkhwcGZFR2Q3VDVUdkJNaTVVMGtEM3F5aHRWSVlPS2xtNkY0MEtRYjVMZGlDUDdKQzFIVFRQWXRqemtwVkt2bXdrWEJ1dHFXb1NEVWdxVmUzZURYTG5ua0N1OGk4b0FkX2Z4RVJKUGxwRzNXMFNrdVJld2NLNWZFdjl1ZHdCVVRBbkJjbjF5YjEweFNWbXJrcGJoUUlXbWRkNzhUcVhjR3JPUEVYclNfUkZCYVc1Ynd1MFpfSkJFNm9QRHlST0NGZ2FNV1RYV3BXRUNSTDc4T2vSAb4CQVVfeXFMTkxFaGd4eDVucnBEY3Q2S2drYkdlbFdvNDZCdEVlZzdqUkVwM184NG1JQnJTUFR6M0xhbF9ySXZtUjRuVW0xR3ZGMUZSTHlnMm05SXBhZzdrRHBRTmZub3UzTHFqUmJUazA5UkhjaUlmN1FTNEYwbGtUS1J6Ujl5Y20wUi1tcGVhOTBZaFlGSEtwZ3M5Um44cjBCTmlDOUtJQWtaUFZtTldidW5iY2stc0lodGkydFRzaVh2UGZKWm4tY0I2Uzg2Wm8yVFNMTkVUMTBVNEllcWxsZDFaY2FPcllvbnpNaVgzSGhGM3hjTS1QU0lrXzE0UlRhMHRONDlJVGp4bW1nTjE2RzV5UExBb0llbHVUY19aZ0prZ3UxOXczRklvMlZmUnItM1prTW5LUF9RdXNrXzRRa3IxLUt3?oc=5
-
-### Inscrições para PSS de recenseador do IBGE são prorrogadas até o dia 30 de novembro - Agência de Notícias - IBGE
-- Domaine : Financements et appels à projets
-- Éditeur : Agência de Notícias - IBGE
-- Source : agrégateur de presse
-- Date : 2026-11-25T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiigJBVV95cUxNa3JSQWEwck9pTDFvcElIQ2piWm1STnlkdlFuUEdLak1lanVObk9oUXMzdGlKOXRvdWg1YTBEd2hiOVQwR1k0UlRzS1B2QzRpaEEzbzRPTnQ2eXR3S1dSeDJWbS1KVWN1eUtJREtiWHRRa0FSSWNFbW0zOEE4Z2VCV0xzcHJiNVVYRU5ycmJLV3p2MmhnQzl5TE1LUUw0TUJiYzItUmJ2Q3YwT2xEaDFCOW84dTZ3MFdKdXpVLVFoYjdnT1p0bHJmOUxYSXl3YXZxSGRBNTFpNW9haDU1Q3Zwa0FTRnFlRm43eTZ1aEhBc00ySklSOTB6dW1PWnlGdkFId3FxUlBtX2lqQQ?oc=5
-
-### Randstad cerca 4.000 lavoratori per Natale: opportunità in Gdo, logistica e ristorazione - Industria Italiana
-- Domaine : Usines, logistique et services
-- Éditeur : Industria Italiana
-- Source : agrégateur de presse
-- Date : 2026-11-25T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMilwFBVV95cUxOMk9VdkpHcG9XUVh4SmZ4dlp4c2JJRHcyZlBHMjhHZWxhVnJ2Y3pOZG1lX211RHNvWmxQd3dUN25FbFhyOWRRdVo5bGVidUZaOGJfWThMUzdPdjhkbzdVeWdjaWJ1WW5pOEhKZGhGamJrTmFlZnRxc0dNelVTRXlMbzVUQ0tvNlFmWDZQTnQzeUNpbzFVWWRr?oc=5
-
-### VIDEO | Ministerio de Trabajo anuncia empleos en Canadá con visas de hasta un año - elsalvador.com
-- Domaine : Immigration et visas
-- Éditeur : elsalvador.com
-- Source : agrégateur de presse
-- Date : 2026-11-24T21:29:43+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2R2T0szOGlmU3lFVjlBYTV3a3FHSU5XQkNGemlNR0pwM3RZUlJydnktWkV6ZGpVc2JucnRWTEE4LWgtQjVJekFPc1M2Zno1bEkyRkRHT1BtVzh1M3pDdFYzVFRKQlZibGZUOENsVlV1OVdmb3V3RHlyMXhNNWZ1ZW9CVHR1SkVId3RINThTTkM1Rjc1c09CaE5oR0RoOGtpRW50dG81ZEpmNlk?oc=5
-
-### La Unión Europea ofrece becas de 1.400 euros al mes para estudiar un máster en el extranjero - Business Insider España
-- Domaine : Formations, études et bourses
-- Éditeur : Business Insider España
-- Source : agrégateur de presse
-- Date : 2026-11-24T11:54:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMizAFBVV95cUxNdU81dUEwZmVBZ3VHcF9ya1E5TDNWSFA0NnpRZTlncEpCU1BVWHZTNjZ1OVVyUU8zUVZYUDRFNVhXemZzSFdNTnhTem9JVEtSREI1bXpWQWFTMjdmRjVhbVUtQVN6VUFiMHl6RjhOYmg3dUY1YWl6WW54OEtQRHlLaExya3d5Mk80V2VBYmFnYVBDTG5uMkhlSktveWpacjBfd3dGLTE3ek5XaHplQTM3R1lCcl9ZS2pXRnZ5U2puSGQwQlZWNWw0ZE9mUGLSAdIBQVVfeXFMT2d2LWRvc0owd0loVXoxSS1BeERwM3dMNDZvc3RvYlJFb2dvWGdNTXQxTEJiSHNYcktwNTVtMzloakxNbEI4MVl2Z09CTV9ELUt5TTUxVTV6a2xVdUE0SmhMUW5DTlk2ejZ6T0FpNzVJeG1MZmNtMGh1dnhVYkNua2RpekROWHdMYjZ6SlJuMzRHZ2p0Q2xnX2lmaHRhdnh3MmxyRHVla3p2aDBIdHlfZnBBazRjZW0wVmdwenlxQTdyN0NlWGF2eTA0SkhjNFpjTlRR?oc=5
-
-### Estados Unidos propone nuevas reglas para contratar trabajadores extranjeros: así cambiaría el programa - Inmigración y Visas
-- Domaine : Immigration et visas
-- Éditeur : Inmigración y Visas
-- Source : agrégateur de presse
-- Date : 2026-11-24T08:00:00+00:00
-- Statut : **À CONFIRMER**
-- Lien : https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTBzV2E2VVVvSWVPcHlyRDhVS1RyREhSTkVGaVExYUdLM1hzU3BkT1pGQ05ENG0tdkRFYy1TUDlSTDM1aDIwNWlYLTN4aHUzWDBUdFlvQ0VmZ2JicTk5RllUTmRMX2ZGblQ2amNYQTBJTTZHeUFCdUl2TVpqcHFyaENXMkRqa0p3STlWaXlRWkI3ZzU3azBFeXlLeEtNQnAwRnpBVEExNjV2al8wQVE?oc=5
 
 ## Erreurs de collecte
 

@@ -35,7 +35,13 @@ def request_with_retry(url: str, params: dict | None = None, attempts: int = 3, 
     """Reprend automatiquement les réponses temporaires 429 et 5xx."""
     response = None
     for attempt in range(attempts):
-        response = requests.get(url, params=params, headers=HEADERS, timeout=timeout)
+        try:
+            response = requests.get(url, params=params, headers=HEADERS, timeout=timeout)
+        except requests.RequestException:
+            if attempt >= attempts - 1:
+                raise
+            time.sleep(min(3.0 * (attempt + 1), 10.0))
+            continue
         if response.status_code == 429 or response.status_code in (500, 502, 503, 504):
             if attempt < attempts - 1:
                 retry_after = response.headers.get("Retry-After", "")
@@ -336,19 +342,33 @@ def collect_greenhouse_board(board: dict, agent: dict, max_age_days: int) -> lis
     response = request_with_retry(url, params={"content": "true"})
     payload = response.json()
     jobs = payload.get("jobs", []) if isinstance(payload, dict) else []
+    if not isinstance(jobs, list):
+        raise ValueError(f"Réponse Greenhouse inattendue pour {token}: liste d'offres absente")
     return _normalise_ats_jobs(jobs, board, agent, max_age_days, "greenhouse")
 
 
 def collect_lever_board(board: dict, agent: dict, max_age_days: int) -> list[dict]:
     """Lit les offres publiques Lever, sans utiliser l'API privée de candidature."""
     token = board["token"]
-    region = board.get("region", "global")
-    host = "api.eu.lever.co" if region == "eu" else "api.lever.co"
-    url = f"https://{host}/v0/postings/{quote(token, safe='')}"
-    response = request_with_retry(url, params={"mode": "json"})
-    payload = response.json()
-    jobs = payload if isinstance(payload, list) else payload.get("data", [])
-    return _normalise_ats_jobs(jobs, board, agent, max_age_days, "lever")
+    # La région des offres ("Europe") ne détermine pas l'hébergement du tenant Lever.
+    # On respecte api_region si fourni, puis on essaie l'autre endpoint en cas de 404.
+    preferred = "eu" if str(board.get("api_region", "")).lower() in ("eu", "europe") else "global"
+    hosts = ["api.eu.lever.co", "api.lever.co"] if preferred == "eu" else ["api.lever.co", "api.eu.lever.co"]
+    last_error = None
+    for host in hosts:
+        url = f"https://{host}/v0/postings/{quote(token, safe='')}"
+        try:
+            response = request_with_retry(url, params={"mode": "json"})
+            payload = response.json()
+            jobs = payload if isinstance(payload, list) else payload.get("data", []) if isinstance(payload, dict) else []
+            if not isinstance(jobs, list):
+                raise ValueError(f"Réponse Lever inattendue pour {token}: liste d'offres absente")
+            return _normalise_ats_jobs(jobs, board, agent, max_age_days, "lever")
+        except requests.HTTPError as exc:
+            last_error = exc
+            if getattr(exc.response, "status_code", None) != 404 or host == hosts[-1]:
+                raise
+    raise last_error or RuntimeError(f"Impossible de joindre le tableau Lever {token}")
 
 
 def _normalise_ats_jobs(jobs: list[dict], board: dict, agent: dict, max_age_days: int, provider: str) -> list[dict]:
@@ -417,8 +437,12 @@ def load_history() -> dict[str, dict]:
     try:
         raw = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
         return {item["id"]: item for item in raw if isinstance(item, dict) and item.get("id")}
-    except (json.JSONDecodeError, OSError, TypeError):
-        return {}
+    except (json.JSONDecodeError, OSError, TypeError) as exc:
+        # Ne jamais transformer une erreur de lecture en historique vide :
+        # cela écraserait les données au prochain cycle.
+        raise RuntimeError(
+            f"Historique illisible ({HISTORY_PATH}); fichier préservé, aucune écriture effectuée: {exc}"
+        ) from exc
 
 
 def make_report(items: list[dict], new_ids: set[str], errors: list[str], checked_at: str, max_age_days: int, source_health: list[dict], portal_guides: list[dict] | None = None, email_alerts_configured: bool = False) -> str:
@@ -530,9 +554,10 @@ def run_cycle() -> int:
                 history[item["id"]] = item
             else:
                 old = history[item["id"]]
-                old["status"] = item["status"]
-                old["deadline_detected"] = item["deadline_detected"]
-                old["source_type"] = item.get("source_type", old.get("source_type", "news_aggregator"))
+                first_seen = old.get("first_seen") or item.get("first_seen")
+                old.update(item)
+                old["first_seen"] = first_seen
+                old["last_seen"] = datetime.now(timezone.utc).isoformat()
 
     for agent in agents:
         profiles = configured_search_profiles(agent, config.get("region", "SN"), config.get("language", "fr"))
@@ -652,7 +677,9 @@ def run_cycle() -> int:
         key=lambda x: x.get("published_at") or x.get("first_seen") or "",
         reverse=True,
     )[: int(config.get("history_limit", 2500))]
-    HISTORY_PATH.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    history_tmp = HISTORY_PATH.with_suffix(".json.tmp")
+    history_tmp.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    history_tmp.replace(HISTORY_PATH)
     report = make_report(ordered, new_ids, errors, checked_at, max_age_days, source_health, config.get("portal_guides", []), email_alerts_configured())
     LATEST_PATH.write_text(report, encoding="utf-8")
     source_watermarks = {}
@@ -691,7 +718,12 @@ def run_cycle() -> int:
         except Exception as exc:
             print(f"Échec de l'alerte e-mail : {exc}", file=sys.stderr)
 
+    attempted_sources = len(source_health)
+    failed_sources = sum(1 for source in source_health if source.get("status") == "ERREUR")
     print(f"Collecte terminée : {len(new_ids)} nouveau(x), {len(ordered)} conservé(s), {len(errors)} erreur(s).")
+    # Un cycle entièrement en échec doit remonter comme échec à GitHub Actions.
+    if attempted_sources > 0 and failed_sources == attempted_sources:
+        return 1
     return 0
 
 

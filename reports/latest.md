@@ -1,8 +1,8 @@
 # Rapport de veille automatisée
 
-- Dernière collecte : **2026-12-07T08:08:41.297447+00:00**
-- Résultats conservés : **463**
-- Nouveaux résultats détectés : **16**
+- Dernière collecte : **2026-12-07T08:10:16.536391+00:00**
+- Résultats conservés : **464**
+- Nouveaux résultats détectés : **1**
 - Sources en erreur : **0**
 
 > Les résultats sont des pistes de recherche, pas des offres validées. Vérifiez toujours la page d'origine, l'employeur, les dates et les conditions de visa.
@@ -38,14 +38,14 @@
 - Google Actualités [fr-SN] — Formations, études et bourses : **OK** — 6 résultat(s)
 - Google Actualités [en-US] — Formations, études et bourses : **OK** — 18 résultat(s)
 - Google Actualités [it-IT] — Formations, études et bourses : **OK** — 20 résultat(s)
-- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 16 résultat(s)
+- Google Actualités [es-ES] — Formations, études et bourses : **OK** — 17 résultat(s)
 - Google Actualités [pt-PT] — Formations, études et bourses : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [de-DE] — Formations, études et bourses : **OK** — 2 résultat(s)
 - Google Actualités [fr-SN] — Financements et appels à projets : **OK** — 4 résultat(s)
 - Google Actualités [en-US] — Financements et appels à projets : **OK** — 27 résultat(s)
 - Google Actualités [it-IT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [es-ES] — Financements et appels à projets : **OK_SANS_RESULTAT** — 0 résultat(s)
-- Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 28 résultat(s)
+- Google Actualités [pt-PT] — Financements et appels à projets : **OK** — 30 résultat(s)
 - Google Actualités [de-DE] — Financements et appels à projets : **OK** — 7 résultat(s)
 - Google Actualités [fr-SN] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
 - Google Actualités [en-US] — Programmes publics et annonces officielles : **OK_SANS_RESULTAT** — 0 résultat(s)
@@ -111,7 +111,7 @@
 - Éditeur : The Economic Times
 - Source : agrégateur de presse
 - Date : 2026-12-07T07:19:58+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVmpwdGdCOC1YbDM3T2luRWhIQXRZLXhMblRwVFBNOE5ycGhtR2ZWNjNGTU9SWmF3dmNfM1JvN0U4amRBVDh4b0V5Vk0yM3NCSVFWS1dkX0FIdGV0SzViRUhvd2VKQWxQUXQ4S1liVFdZMnkwbWswY3VqNjk2d0VtNWFHN0lJMzllM3loRXVnWUpweFVpb0hweWtFY3FlQjV4S2Y1TDRZejIyNWJOT0JPTVlPaDdwUzFHVlpVVi1DVmc2NldwOS1aZXh0RV9ZRkFfMmRqZGlCcHXSAd4BQVVfeXFMUFhKZ1g2TGJ0WDEtcVB2OFZPNDhnbzY3UktSUXpjN0dIRUpFQ05OOWhETnZUT0s3cmE4X2JvTkVEV2xTSF9ObWFKaWVHdGpCdlhNWVBlb0JaM3I0SGlQOC1kdzB4emdlS3hjZjZCdjhnaW1WbUE0MTNNZUVWR1BVQVNBZlhPWW96Vlllb1RKYjVSSW8tNUQ1TmhlbEN4YzI5dEdtUUpHR0pyWmcydFZ1QzBFUG9aaUVEU0hVTS1QQWVlZHFFang0Szc2MnR1ckNYQlJVXzhIcHdsRjBtYTBn?oc=5
 
 ### Study Abroad Scholarships 2027: Key UK Funding Opportunities for Students - SMEStreet
@@ -119,7 +119,7 @@
 - Éditeur : SMEStreet
 - Source : agrégateur de presse
 - Date : 2026-12-07T06:32:36+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGt0M252OTg4Ti1IZkhGYzd3bTY2anl6Ym0wSkVRR2VNdm5vYnJ4Y1hRS1hZcDhBXzVSMmpWWmVCRHVWY0twamVqSzRrTVJwcklzeDhHRldnd3RGQXB3d251QWF6a01LYi01UVpxLXVIRVcwZGd1d3Z1eTNKLW51QXNkbjlBTWpYRUhBWDRFVU5SOEZxMEhpadIBmAFBVV95cUxNRGt0M252OTg4Ti1IZkhGYzd3bTY2anl6Ym0wSkVRR2VNdm5vYnJ4Y1hRS1hZcDhBXzVSMmpWWmVCRHVWY0twamVqSzRrTVJwcklzeDhHRldnd3RGQXB3d251QWF6a01LYi01UVpxLXVIRVcwZGd1d3Z1eTNKLW51QXNkbjlBTWpYRUhBWDRFVU5SOEZxMEhpaQ?oc=5
 
 ### Decreto Flussi 2027: oggi, 7 dicembre, ultimo giorno per precompilare le domande - Stranieri in Italia
@@ -127,7 +127,7 @@
 - Éditeur : Stranieri in Italia
 - Source : agrégateur de presse
 - Date : 2026-12-07T05:47:04+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMivgFBVV95cUxNT1M4dU5lSWp2b2s4Rkt4dXBZQVVTUWNSZkxrWG05Tjc1SExOd1lCSmN1MzVaTS1DTnNSQUJoUlFDeWdXdlVmQmZGanJtSno1QThST0FPWUw3UVc1TGp6RFRxeDZOM3h1LS1yOUZIY1JHU05mbkk3aUdhVnBxajhpYzRuQW10M1dpVGZOLVZYZzA4VlFKUzNRWTUtZXl4aEJQM3I2MWRvYm5BWWc5RlVRUlZmOTA2enYxMWlZNTZ3?oc=5
 
 ### Estados Unidos está auditando el programa de visas H-1B y el programa PERM para prevenir el fraude. - Vietnam.vn
@@ -135,7 +135,7 @@
 - Éditeur : Vietnam.vn
 - Source : agrégateur de presse
 - Date : 2026-12-07T05:41:23+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1hGaTltTWVNazl2aHRlSzZ1bUw2THZ6OGlDWFlHQkxDM2dKRm8tQm1jbjZzUmJGbk83OG5rUHVtRGFRZ3BINmZYVTFrRlI1NmpwMWEwTDBSUnlnMGRvVGJTVFNwSjMxeFBGS0owNnBrR2VXdl9xX1F4TlQ0amx6WXRRMUd2QUNQQm9vSlBzTTdMTlBBWEtSVA?oc=5
 
 ### Die USA prüfen das H-1B-Visaprogramm und das PERM-Verfahren, um Betrug vorzubeugen. - Vietnam.vn
@@ -143,7 +143,7 @@
 - Éditeur : Vietnam.vn
 - Source : agrégateur de presse
 - Date : 2026-12-07T04:13:41+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMimAFBVV95cUxNNnBLNTJDM1kwUjR2NzNRUHVBOTBFX2FXMXIxMGJCVUNobnJWWnJZMk1OV2RHdWYtcVVfSFRncDNobWFPNUlBaHdJVEFsU25jN2RoN3Y0Y1RFSE9SMzhINVFWNkJ0NlZ5LVRBR01rWU1RcktOT3Nyd09tUGFrcnJHYmVlLTdBWWFlZnZ1VVVfX2ttVDNUbmlpOA?oc=5
 
 ### Dopo oltre 50 candidature, uno studente di Can Tho ha realizzato il suo sogno di conseguire un dottorato di ricerca, ottenendo una borsa di studio dall'Unione Europea. - Vietnam.vn
@@ -151,7 +151,7 @@
 - Éditeur : Vietnam.vn
 - Source : agrégateur de presse
 - Date : 2026-12-07T00:16:42+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVhfNlBITGFRZHBGbnJiU25PeldhNmFyd1RyRU9faVA3bTEzOFJ6SnF5bkx0NzMxak8wTllKanFhbEQwLVFyVEs1Y0ZMRlBfd0Jyd2NXUUs3LVlvYk44M1JrMHJYMGp0U3ZGOUVJRXcyUEh5aURDYlNvaWpJNEJhenMyS3YyZlphM1FOZFkzdGFsX2drVkZwNXZiczJGOER1a3JFM0U3YktveTRGZHFMOHVGZzhiWFNNWmc?oc=5
 
 ### Bando energia in Friuli-Venezia Giulia: scadenza il 29 dicembre e nuova misura per chi ha già investito - Diario FVG
@@ -287,7 +287,7 @@
 - Éditeur : Vietnam.vn
 - Source : agrégateur de presse
 - Date : 2026-12-05T08:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2hGUUkwbmJISkwzaFVyMVVTbXNpSTVnRTUwSUxUU2VBRm1aN1U0OTJZbEVVS1VGRlRSWGxaSHNHdWI2X0JqbkduQ05lSEowQnBscDRrcU5CbWtEb3JjSjAwZkU0RnhzVHZSdkpLRDRZeFlCQTlYZ0YwYl82ODNsZUJLNlZSdVpLMkF4aHVURDFucDB1dmNYdi1mYXhuQlJ1UUFOQg?oc=5
 
 ### Erasmus+ 2027 Opportunities for Zimbabwe and Sub-Saharan Africa: New Funding Calls for Organisations and Institutions - Global South Opportunities
@@ -407,7 +407,7 @@
 - Éditeur : Câmara Legislativa do Distrito Federal - CLDF
 - Source : agrégateur de presse
 - Date : 2026-12-03T18:23:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEZJRzNLWGRicnhtakF2ejAwc0YtX3EzaUlwSGpwaGVGaFRvaUp3c0lQQThxMDNUU1EzaDFwc3Bfck02WHFncjRFQTNpUS13VDFPcFVnYV9Hc2Z6UGVHUUl3Ty1JWmlBNWF6QVR2UXdUTzZqZXN4N1lXWmtKMnFKTGlrWUpjclV4cDZTdS1UQUVuZnpocGNNa2lCek83UDUta3o2ZkxRdnVONUdQekdB?oc=5
 
 ### Fim da escala 6×1 preocupa empresas de limpeza urbana - Diário da Manhã
@@ -727,7 +727,7 @@
 - Éditeur : Mes Aides Financières
 - Source : agrégateur de presse
 - Date : 2026-12-01T08:00:00+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVTY3Q3lpeWc4OG0zWDlqZWxfOXJuWE03dFNLSUFKcjZZSXVLMG14RXhtZ3pZWDAxNW92RDk5WEhZaXppOGYybTFacXo4aGdwSk41RnhFaXJ1YzdhN1pab3Nraw?oc=5
 
 ### Southwest Florida farms depend heavily on seasonal workers - Gulfshore Business
@@ -759,7 +759,7 @@
 - Éditeur : AgroLatam
 - Source : agrégateur de presse
 - Date : 2026-11-30T12:27:46+00:00
-- Statut : **À CONFIRMER** — nouvelle détection
+- Statut : **À CONFIRMER**
 - Lien : https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ0ljUzFaR1RfUkZjOXpfRk1HdlZ4LWF0OXVmbDlDYUlEQUZrVDZyVDF6Y05sZmh0bURReXJ3d2pCZWstU0lJSnl0ZkcwRHpGWUNENFNXajJlNmZHTEpFZHhpOUFVNUUzSldZaG1iR3Eyc05JaGtzek9nZjZsNHo1TDhRMFlpajViX3VVN1pTdmNoUTIxVERkdDNfYzFnSFc1czN2SkZyYWRGd213X2VLdHNDRGRERWRPN2VkWWRTYmN2RDUtVS1Pb1BXR2ZrRjhwSW1r?oc=5
 
 ### Bando CRUI per 22 tirocini curriculari al Quirinale - scadenza domande 9/12/2026 - Informagiovani Parma
